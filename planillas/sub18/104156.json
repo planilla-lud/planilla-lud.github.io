@@ -1,0 +1,292 @@
+{
+ "id": "104156",
+ "categoria": "sub18",
+ "serie": "18O",
+ "fecha": 7,
+ "fechaHora": "2026-11-29 15:30:00",
+ "cancha": "OLD CHRISTIANS CLUB",
+ "local": "OLD CHRISTIANS CLUB",
+ "visitante": "MARISTAS DEPORTIVO",
+ "gl": 2,
+ "gv": 1,
+ "detalle": {
+  "nro_partido": "370",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB 18 ",
+  "categoria": "SUB 18 MASCULINO",
+  "rueda": "3",
+  "Divisional": "SUB18 ORO",
+  "Cancha": "OLD CHRISTIANS CLUB",
+  "Fecha_Inicio": "2026-11-29 15:15:00",
+  "Fecha_fin": "2026-11-29 15:15:00",
+  "Locatario": "OLD CHRISTIANS CLUB",
+  "goles_locatario": "2",
+  "puntos_locatario": "3",
+  "Visitante": "MARISTAS DEPORTIVO",
+  "goles_visitante": "1",
+  "puntos_visitante": "0",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "68857",
+   "Nombre": "FRANCISCO PINTOS",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "60737",
+   "Nombre": "SANTIAGO ROSPIDE",
+   "camiseta": "71",
+   "Capitan": ""
+  },
+  {
+   "carne": "60581",
+   "Nombre": "JUAN IGNACIO PIRES",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "60574",
+   "Nombre": "AGUSTIN CASANOVA",
+   "camiseta": "0",
+   "Capitan": ""
+  },
+  {
+   "carne": "60738",
+   "Nombre": "ALFONSO RUVIRA",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "62469",
+   "Nombre": "TEO VALENTE",
+   "camiseta": "7",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "61201",
+   "Nombre": "EMILIANO MAGLIONE",
+   "camiseta": "35",
+   "Capitan": ""
+  },
+  {
+   "carne": "57496",
+   "Nombre": "TOMAS FERNANDEZ",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "56128",
+   "Nombre": "FRANCESCO SETTIN",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "57486",
+   "Nombre": "AGUSTIN TORRES",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "60563",
+   "Nombre": "LORENZO HUGHES",
+   "camiseta": "11",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "62933",
+   "Nombre": "JUAN DIEGO ACOSTA",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "67545",
+   "Nombre": "JOAQUIN TEO FUSTES",
+   "camiseta": "37",
+   "Capitan": ""
+  },
+  {
+   "carne": "59055",
+   "Nombre": "JUAN PABLO MIGUEZ",
+   "camiseta": "35",
+   "Capitan": ""
+  },
+  {
+   "carne": "62908",
+   "Nombre": "MATHEUS JOSE DE MORAES",
+   "camiseta": "26",
+   "Capitan": ""
+  },
+  {
+   "carne": "66011",
+   "Nombre": "FRANCO MARTIN REY",
+   "camiseta": "33",
+   "Capitan": ""
+  },
+  {
+   "carne": "60829",
+   "Nombre": "SANTIAGO MORALES",
+   "camiseta": "27",
+   "Capitan": ""
+  },
+  {
+   "carne": "59049",
+   "Nombre": "SANTIAGO CABRERA",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "68860",
+   "Nombre": "IGNACIO DUARTE",
+   "camiseta": "34",
+   "Capitan": ""
+  },
+  {
+   "carne": "60754",
+   "Nombre": "FELIPE DIAZ",
+   "camiseta": "43",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "58923",
+   "Nombre": "MATEO CORREA",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "66431",
+   "Nombre": "IGNACIO CAILLABET",
+   "camiseta": "40",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "60737",
+   "Jug_Sale": "SANTIAGO ROSPIDE",
+   "CarneEntra": "57500",
+   "Jug_Entra": "TOMAS FESTA",
+   "camiseta": "6",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "60581",
+   "Jug_Sale": "JUAN IGNACIO PIRES",
+   "CarneEntra": "57481",
+   "Jug_Entra": "FACUNDO CONEN",
+   "camiseta": "12",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "57486",
+   "Jug_Sale": "AGUSTIN TORRES",
+   "CarneEntra": "62999",
+   "Jug_Entra": "LUCAS GURMENDEZ",
+   "camiseta": "31",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "56128",
+   "Jug_Sale": "FRANCESCO SETTIN",
+   "CarneEntra": "68039",
+   "Jug_Entra": "SANTINO BORRAZAS",
+   "camiseta": "77",
+   "minutos": "80"
+  },
+  {
+   "CarneSale": "60738",
+   "Jug_Sale": "ALFONSO RUVIRA",
+   "CarneEntra": "62096",
+   "Jug_Entra": "APARICIO SUAREZ",
+   "camiseta": "4",
+   "minutos": "80"
+  },
+  {
+   "CarneSale": "60563",
+   "Jug_Sale": "LORENZO HUGHES",
+   "CarneEntra": "60203",
+   "Jug_Entra": "SANTINO PRATTO",
+   "camiseta": "28",
+   "minutos": "90"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "58923",
+   "Jug_Sale": "MATEO CORREA",
+   "CarneEntra": "68381",
+   "Jug_Entra": "FRANCO VALENTIN LIMA",
+   "camiseta": "38",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "68860",
+   "Jug_Sale": "IGNACIO DUARTE",
+   "CarneEntra": "60168",
+   "Jug_Entra": "RAFAEL DELGADO",
+   "camiseta": "36",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "59049",
+   "Jug_Sale": "SANTIAGO CABRERA",
+   "CarneEntra": "60754",
+   "Jug_Entra": "FELIPE DIAZ",
+   "camiseta": "43",
+   "minutos": "75"
+  },
+  {
+   "CarneSale": "67545",
+   "Jug_Sale": "JOAQUIN TEO FUSTES",
+   "CarneEntra": "68722",
+   "Jug_Entra": "FABRICIO MANUEL RABELA",
+   "camiseta": "29",
+   "minutos": "88"
+  },
+  {
+   "CarneSale": "66011",
+   "Jug_Sale": "FRANCO MARTIN REY",
+   "CarneEntra": "67689",
+   "Jug_Entra": "FELIPE FAHRADJIAN",
+   "camiseta": "28",
+   "minutos": "90"
+  },
+  {
+   "CarneSale": "60754",
+   "Jug_Sale": "FELIPE DIAZ",
+   "CarneEntra": "62890",
+   "Jug_Entra": "BAUTISTA ALBERTO SPENCER",
+   "camiseta": "41",
+   "minutos": "45"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "57486",
+   "Nombre": "AGUSTIN TORRES",
+   "minutos": "44",
+   "EnContra": "0"
+  },
+  {
+   "carne": "60563",
+   "Nombre": "LORENZO HUGHES",
+   "minutos": "54",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "60754",
+   "Nombre": "FELIPE DIAZ",
+   "minutos": "10",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

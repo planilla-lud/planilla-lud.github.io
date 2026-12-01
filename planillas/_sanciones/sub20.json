@@ -8058,5 +8058,44 @@
   "fechas": 2,
   "detalle": "F:2 - UR:0",
   "texto": "Art. 135 del C.P"
+ },
+ {
+  "tipo": "automatica",
+  "fecha": "2026-11-28",
+  "partido": "5",
+  "serie": "20THS",
+  "carne": "56489",
+  "nombre": "JOAQUIN MUNIZ",
+  "club": "ISASA UNIVERSITARIO",
+  "sancion": "SANCIÓN AUTOMÁTICA",
+  "fechas": 1,
+  "detalle": "F:1 - UR:0",
+  "texto": "Sanción generada automáticamente por expulsión en el partido"
+ },
+ {
+  "tipo": "automatica",
+  "fecha": "2026-11-28",
+  "partido": "5",
+  "serie": "20THS",
+  "carne": "59446",
+  "nombre": "SANTIAGO SARTI",
+  "club": "CARRASCO POLO CLUB",
+  "sancion": "SANCIÓN AUTOMÁTICA",
+  "fechas": 1,
+  "detalle": "F:1 - UR:0",
+  "texto": "Sanción generada automáticamente por expulsión en el partido"
+ },
+ {
+  "tipo": "automatica",
+  "fecha": "2026-11-28",
+  "partido": "6",
+  "serie": "20THS",
+  "carne": "62530",
+  "nombre": "ELIAN SHARIM TEJERIA",
+  "club": "COLEGIO SANTA ELENA",
+  "sancion": "SANCIÓN AUTOMÁTICA",
+  "fechas": 1,
+  "detalle": "F:1 - UR:0",
+  "texto": "Sanción generada automáticamente por expulsión en el partido"
  }
 ]

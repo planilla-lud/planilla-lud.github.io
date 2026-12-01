@@ -1,0 +1,231 @@
+{
+ "id": "104151",
+ "categoria": "sub18",
+ "serie": "18B",
+ "fecha": 7,
+ "fechaHora": "2026-11-29 15:30:00",
+ "cancha": "COMPLEJO WOODLANDS SCHOOL",
+ "local": "OLD WOODLANDS CLUB",
+ "visitante": "LA ESCALINATA",
+ "gl": 2,
+ "gv": 3,
+ "detalle": {
+  "nro_partido": "427",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB 18 ",
+  "categoria": "SUB 18 MASCULINO",
+  "rueda": "3",
+  "Divisional": "SUB18 BRONCE",
+  "Cancha": "COMPLEJO WOODLANDS SCHOOL",
+  "Fecha_Inicio": "2026-11-29 17:20:00",
+  "Fecha_fin": "2026-11-29 17:20:00",
+  "Locatario": "OLD WOODLANDS CLUB",
+  "goles_locatario": "2",
+  "puntos_locatario": "0",
+  "Visitante": "LA ESCALINATA",
+  "goles_visitante": "3",
+  "puntos_visitante": "3",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "63283",
+   "Nombre": "NICOLAS PINTOS",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "62184",
+   "Nombre": "JUAN BODEGA",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "60819",
+   "Nombre": "RODRIGO DI BELLO",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "66128",
+   "Nombre": "FRANCISCO MARTINEZ",
+   "camiseta": "42",
+   "Capitan": ""
+  },
+  {
+   "carne": "62189",
+   "Nombre": "FELIPE MONTERROSO",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "62378",
+   "Nombre": "SANTINO FINOZZI",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "62204",
+   "Nombre": "JUAN MARTIN GALINDEZ",
+   "camiseta": "7",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "62191",
+   "Nombre": "NICOLAS PIRIZ",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "64998",
+   "Nombre": "FEDERICO DONNANGELO",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "60450",
+   "Nombre": "MATEO AURRECOCHEA",
+   "camiseta": "0",
+   "Capitan": ""
+  },
+  {
+   "carne": "60458",
+   "Nombre": "SANTIAGO SOTO",
+   "camiseta": "77",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "68449",
+   "Nombre": "JHOAN ELIEN GOPAR",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "62795",
+   "Nombre": "AGUSTIN PIZZORNO",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "62117",
+   "Nombre": "EMILIO SANCHEZ",
+   "camiseta": "90",
+   "Capitan": ""
+  },
+  {
+   "carne": "68776",
+   "Nombre": "JOAQUIN GOMEZ",
+   "camiseta": "48",
+   "Capitan": ""
+  },
+  {
+   "carne": "60301",
+   "Nombre": "FEDERICO JAVIER AMILIVIA",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "68979",
+   "Nombre": "GERONIMO CAJA",
+   "camiseta": "39",
+   "Capitan": ""
+  },
+  {
+   "carne": "58818",
+   "Nombre": "MAXIMILIANO BORDOLLI",
+   "camiseta": "6",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "58820",
+   "Nombre": "ARAM MOURADIAN",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "62900",
+   "Nombre": "FACUNDO FERREYRA",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "58821",
+   "Nombre": "MATEO BERTOLA",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "67974",
+   "Nombre": "GIANLUCA PEÑA",
+   "camiseta": "17",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "64998",
+   "Jug_Sale": "FEDERICO DONNANGELO",
+   "CarneEntra": "62195",
+   "Jug_Entra": "FRANCO MORELLI",
+   "camiseta": "29",
+   "minutos": "55"
+  },
+  {
+   "CarneSale": "62189",
+   "Jug_Sale": "FELIPE MONTERROSO",
+   "CarneEntra": "62206",
+   "Jug_Entra": "MATEO ALONSO",
+   "camiseta": "71",
+   "minutos": "55"
+  },
+  {
+   "CarneSale": "62184",
+   "Jug_Sale": "JUAN BODEGA",
+   "CarneEntra": "64320",
+   "Jug_Entra": "PEDRO RESTANO",
+   "camiseta": "20",
+   "minutos": "75"
+  }
+ ],
+ "cambiosV": [],
+ "golesL": [
+  {
+   "carne": "60458",
+   "Nombre": "SANTIAGO SOTO",
+   "minutos": "59",
+   "EnContra": "0"
+  },
+  {
+   "carne": "62191",
+   "Nombre": "NICOLAS PIRIZ",
+   "minutos": "90",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "58820",
+   "Nombre": "ARAM MOURADIAN",
+   "minutos": "19",
+   "EnContra": "1"
+  },
+  {
+   "carne": "67974",
+   "Nombre": "GIANLUCA PEÑA",
+   "minutos": "46",
+   "EnContra": "1"
+  },
+  {
+   "carne": "68979",
+   "Nombre": "GERONIMO CAJA",
+   "minutos": "69",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

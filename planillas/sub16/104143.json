@@ -18,8 +18,8 @@
   "rueda": "3",
   "Divisional": "SUB16 PLATA",
   "Cancha": "COMPLEJO URUNDAY UNIVERSITARIO",
-  "Fecha_Inicio": "2026-11-29 15:00:00",
-  "Fecha_fin": "2026-11-29 15:00:00",
+  "Fecha_Inicio": "2026-11-29 15:20:00",
+  "Fecha_fin": "2026-11-29 15:20:00",
   "Locatario": "URUNDAY UNIVERSITARIO",
   "goles_locatario": "13",
   "puntos_locatario": "3",
@@ -29,11 +29,305 @@
   "walk_over": "0",
   "observaciones": null
  },
- "titularesL": [],
- "titularesV": [],
- "cambiosL": [],
+ "titularesL": [
+  {
+   "carne": "67901",
+   "Nombre": "MATEO CHAVES",
+   "camiseta": "0",
+   "Capitan": ""
+  },
+  {
+   "carne": "62257",
+   "Nombre": "EMILIANO GARCIA",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "67902",
+   "Nombre": "JUAN BAUTISTA GONZALEZ",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "68809",
+   "Nombre": "SANTIAGO BENITEZ",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "67898",
+   "Nombre": "MATHIAS MANUEL SALDAÑA",
+   "camiseta": "74",
+   "Capitan": ""
+  },
+  {
+   "carne": "65248",
+   "Nombre": "TIZIANO RAMOS",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "68525",
+   "Nombre": "ADIP NASSER",
+   "camiseta": "32",
+   "Capitan": ""
+  },
+  {
+   "carne": "66828",
+   "Nombre": "JUAN MARTIN BELLO",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "67900",
+   "Nombre": "NICOLAS CAPORALE",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "62252",
+   "Nombre": "SANTIAGO GONZALEZ",
+   "camiseta": "10",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "64456",
+   "Nombre": "GIANLUCA IORLANO",
+   "camiseta": "34",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "67833",
+   "Nombre": "EMILIANO COR",
+   "camiseta": "94",
+   "Capitan": ""
+  },
+  {
+   "carne": "66754",
+   "Nombre": "MARCO BRUNO MORGUILLO",
+   "camiseta": "95",
+   "Capitan": ""
+  },
+  {
+   "carne": "67213",
+   "Nombre": "JUAN MANUEL PALEO",
+   "camiseta": "20",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "66914",
+   "Nombre": "VICENTE BERRIEL",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "66756",
+   "Nombre": "BAUTISTA FUENTES",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "66753",
+   "Nombre": "ISMAEL ALEJANDRO IFRAN",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "67219",
+   "Nombre": "TOMAS RAMA",
+   "camiseta": "71",
+   "Capitan": ""
+  },
+  {
+   "carne": "66750",
+   "Nombre": "EMILIANO MOLINA",
+   "camiseta": "67",
+   "Capitan": ""
+  },
+  {
+   "carne": "66917",
+   "Nombre": "JUAN IGNACIO ADORIAN",
+   "camiseta": "76",
+   "Capitan": ""
+  },
+  {
+   "carne": "66918",
+   "Nombre": "SIMON BADIA",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "67829",
+   "Nombre": "MANUEL RAMIREZ",
+   "camiseta": "7",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "64456",
+   "Jug_Sale": "GIANLUCA IORLANO",
+   "CarneEntra": "65243",
+   "Jug_Entra": "BAUTISTA LABORDE",
+   "camiseta": "9",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "66828",
+   "Jug_Sale": "JUAN MARTIN BELLO",
+   "CarneEntra": "67896",
+   "Jug_Entra": "MATEO HERNANDEZ",
+   "camiseta": "66",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "65248",
+   "Jug_Sale": "TIZIANO RAMOS",
+   "CarneEntra": "65450",
+   "Jug_Entra": "RAMIRO BOO",
+   "camiseta": "18",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "62257",
+   "Jug_Sale": "EMILIANO GARCIA",
+   "CarneEntra": "68277",
+   "Jug_Entra": "VALENTINO LOPEZ",
+   "camiseta": "11",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "67901",
+   "Jug_Sale": "MATEO CHAVES",
+   "CarneEntra": "60587",
+   "Jug_Entra": "LEONEL GERONIMO SINFUENTES",
+   "camiseta": "89",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "67902",
+   "Jug_Sale": "JUAN BAUTISTA GONZALEZ",
+   "CarneEntra": "62483",
+   "Jug_Entra": "JUAN IGNACIO FREGUEIRO",
+   "camiseta": "15",
+   "minutos": "50"
+  },
+  {
+   "CarneSale": "68809",
+   "Jug_Sale": "SANTIAGO BENITEZ",
+   "CarneEntra": "67845",
+   "Jug_Entra": "BENJAMIN TORRES",
+   "camiseta": "50",
+   "minutos": "50"
+  },
+  {
+   "CarneSale": "67900",
+   "Jug_Sale": "NICOLAS CAPORALE",
+   "CarneEntra": "67897",
+   "Jug_Entra": "SANTINO DE PATTI",
+   "camiseta": "29",
+   "minutos": "50"
+  },
+  {
+   "CarneSale": "67898",
+   "Jug_Sale": "MATHIAS MANUEL SALDAÑA",
+   "CarneEntra": "62250",
+   "Jug_Entra": "JUSTINO QUINTERO",
+   "camiseta": "14",
+   "minutos": "50"
+  },
+  {
+   "CarneSale": "68525",
+   "Jug_Sale": "ADIP NASSER",
+   "CarneEntra": "66828",
+   "Jug_Entra": "JUAN MARTIN BELLO",
+   "camiseta": "17",
+   "minutos": "63"
+  }
+ ],
  "cambiosV": [],
- "golesL": [],
+ "golesL": [
+  {
+   "carne": "62252",
+   "Nombre": "SANTIAGO GONZALEZ",
+   "minutos": "25",
+   "EnContra": "0"
+  },
+  {
+   "carne": "65243",
+   "Nombre": "BAUTISTA LABORDE",
+   "minutos": "52",
+   "EnContra": "0"
+  },
+  {
+   "carne": "66828",
+   "Nombre": "JUAN MARTIN BELLO",
+   "minutos": "27",
+   "EnContra": "0"
+  },
+  {
+   "carne": "66828",
+   "Nombre": "JUAN MARTIN BELLO",
+   "minutos": "43",
+   "EnContra": "0"
+  },
+  {
+   "carne": "66828",
+   "Nombre": "JUAN MARTIN BELLO",
+   "minutos": "80",
+   "EnContra": "0"
+  },
+  {
+   "carne": "67845",
+   "Nombre": "BENJAMIN TORRES",
+   "minutos": "71",
+   "EnContra": "0"
+  },
+  {
+   "carne": "67845",
+   "Nombre": "BENJAMIN TORRES",
+   "minutos": "75",
+   "EnContra": "0"
+  },
+  {
+   "carne": "67845",
+   "Nombre": "BENJAMIN TORRES",
+   "minutos": "78",
+   "EnContra": "0"
+  },
+  {
+   "carne": "67898",
+   "Nombre": "MATHIAS MANUEL SALDAÑA",
+   "minutos": "44",
+   "EnContra": "0"
+  },
+  {
+   "carne": "67898",
+   "Nombre": "MATHIAS MANUEL SALDAÑA",
+   "minutos": "46",
+   "EnContra": "0"
+  },
+  {
+   "carne": "67900",
+   "Nombre": "NICOLAS CAPORALE",
+   "minutos": "20",
+   "EnContra": "0"
+  },
+  {
+   "carne": "67900",
+   "Nombre": "NICOLAS CAPORALE",
+   "minutos": "32",
+   "EnContra": "0"
+  },
+  {
+   "carne": "68525",
+   "Nombre": "ADIP NASSER",
+   "minutos": "57",
+   "EnContra": "0"
+  }
+ ],
  "golesV": [],
  "expulsadosL": [],
  "expulsadosV": []

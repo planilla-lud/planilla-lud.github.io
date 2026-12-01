@@ -14,102 +14,11 @@
   "visitante": "JUAN XXIII"
  },
  {
-  "serie": "18C",
-  "fechaHora": "2026-11-27 20:00:00",
-  "cancha": "PARQUE CUPRA - CLUB SEMINARIO",
-  "local": "SEMINARIO UNIVERSITARIO",
-  "visitante": "TENIS EL PINAR"
- },
- {
-  "serie": "18A",
-  "fechaHora": "2026-11-29 11:15:00",
-  "cancha": "CAMPO DEP. COLEGIO INGLES",
-  "local": "COLEGIO Y LICEO INGLES",
-  "visitante": "LA BLANQUEADA"
- },
- {
-  "serie": "18O",
-  "fechaHora": "2026-11-29 15:30:00",
-  "cancha": "PARQUE CUPRA - CLUB SEMINARIO",
-  "local": "CLUB SEMINARIO",
-  "visitante": "SAN JUAN BAUTISTA"
- },
- {
-  "serie": "18O",
-  "fechaHora": "2026-11-29 15:30:00",
-  "cancha": "MONTE VI \"LOS CEIBOS\"",
-  "local": "CEIBOS CLUB",
-  "visitante": "OLD BRENDANS CLUB"
- },
- {
-  "serie": "18O",
-  "fechaHora": "2026-11-29 15:30:00",
-  "cancha": "OLD CHRISTIANS CLUB",
-  "local": "OLD CHRISTIANS CLUB",
-  "visitante": "MARISTAS DEPORTIVO"
- },
- {
-  "serie": "18P",
-  "fechaHora": "2026-11-29 15:30:00",
-  "cancha": "COMPLEJO DEPORTIVO ARRAYANES",
-  "local": "COLEGIO SANTA ELENA",
-  "visitante": "OLD BOYS CLUB"
- },
- {
-  "serie": "18P",
-  "fechaHora": "2026-11-29 15:30:00",
-  "cancha": "ELF (LICEO FRANCES)",
-  "local": "E.L.F.",
-  "visitante": "DEPORTIVO MORON"
- },
- {
-  "serie": "18B",
-  "fechaHora": "2026-11-29 15:30:00",
-  "cancha": "LA MENNAIS",
-  "local": "J.M.L.M",
-  "visitante": "CIRCULO DE TENIS MONTEVIDEO"
- },
- {
-  "serie": "18B",
-  "fechaHora": "2026-11-29 15:30:00",
-  "cancha": "COMPLEJO WOODLANDS SCHOOL",
-  "local": "OLD WOODLANDS CLUB",
-  "visitante": "LA ESCALINATA"
- },
- {
-  "serie": "18C",
-  "fechaHora": "2026-11-29 15:30:00",
-  "cancha": "COMPLEJO DEP. y SAL, EL RINCON",
-  "local": "UNIVERSITARIO VERONES",
-  "visitante": "LATINO FUTBOL CLUB"
- },
- {
-  "serie": "18F",
-  "fechaHora": "2026-11-29 15:30:00",
-  "cancha": "CAM. DEP. ASOC. HEBRAICA Y MAC",
-  "local": "HEBRAICA UNIVERSITARIO",
-  "visitante": "A.E.B.U"
- },
- {
   "serie": "18F",
   "fechaHora": "2026-11-29 15:30:00",
   "cancha": "CAMPO DEP. INSTITUTO CRANDON",
   "local": "CRANDON UNIVERSITARIO",
   "visitante": "ISASA UNIVERSITARIO"
- },
- {
-  "serie": "18A",
-  "fechaHora": "2026-11-29 15:30:00",
-  "cancha": "COM. DEP. CLUB TROUVILLE",
-  "local": "TROUVILLE UNIVERSITARIO",
-  "visitante": "NUMA TURCATTI"
- },
- {
-  "serie": "18A",
-  "fechaHora": "2026-12-01 00:00:00",
-  "cancha": "CANCHA A FIJAR",
-  "local": "ACADEMIA FRM",
-  "visitante": "ARQUITECTURA JRS."
  },
  {
   "serie": "18A",
@@ -127,8 +36,15 @@
  },
  {
   "serie": "18A",
-  "fechaHora": "2026-12-01 15:30:00",
-  "cancha": "COMPLEJO ALCOBENDAS",
+  "fechaHora": "2026-12-01 19:00:00",
+  "cancha": "COMPLEJO LOS NOGALES",
+  "local": "ACADEMIA FRM",
+  "visitante": "ARQUITECTURA JRS."
+ },
+ {
+  "serie": "18A",
+  "fechaHora": "2026-12-01 20:00:00",
+  "cancha": "COMPLEJO LOS NOGALES",
   "local": "NACIONAL UNIVERSITARIO",
   "visitante": "NUMA TURCATTI"
  },
@@ -140,81 +56,25 @@
   "visitante": "PERRY SEXTA UNIVERSITARIO"
  },
  {
+  "serie": "18F",
+  "fechaHora": "2026-12-02 20:00:00",
+  "cancha": "COMPLEJO SCHIAFFINO (LAVALLEJA",
+  "local": "NAUTICO CARRASCO Y PUNTA GORDA",
+  "visitante": "DEP.de la C. ARETEIA BIMBULLY"
+ },
+ {
+  "serie": "18B",
+  "fechaHora": "2026-12-02 21:00:00",
+  "cancha": "PICHINCHA",
+  "local": "LA ESCALINATA",
+  "visitante": "SAN PABLO UNIVERSITARIO"
+ },
+ {
   "serie": "18A",
   "fechaHora": "2026-12-04 20:00:00",
   "cancha": "COMPLEJO LOS NOGALES",
   "local": "NACIONAL UNIVERSITARIO",
   "visitante": "TROUVILLE UNIVERSITARIO"
- },
- {
-  "serie": "18P",
-  "fechaHora": "2026-12-06 00:00:00",
-  "cancha": "CANCHA A FIJAR",
-  "local": "HCA UNIVERSITARIO",
-  "visitante": "SAGRADA FAMILIA UNIVERSITARIO"
- },
- {
-  "serie": "18P",
-  "fechaHora": "2026-12-06 00:00:00",
-  "cancha": "CANCHA A FIJAR",
-  "local": "COLEGIO SANTA ELENA",
-  "visitante": "URUNDAY UNIVERSITARIO"
- },
- {
-  "serie": "18B",
-  "fechaHora": "2026-12-06 00:00:00",
-  "cancha": "CANCHA A FIJAR",
-  "local": "LA ESCALINATA",
-  "visitante": "SAN PABLO UNIVERSITARIO"
- },
- {
-  "serie": "18B",
-  "fechaHora": "2026-12-06 00:00:00",
-  "cancha": "CANCHA A FIJAR",
-  "local": "JUAN XXIII",
-  "visitante": "OLD WOODLANDS CLUB"
- },
- {
-  "serie": "18B",
-  "fechaHora": "2026-12-06 00:00:00",
-  "cancha": "CANCHA A FIJAR",
-  "local": "J.M.L.M",
-  "visitante": "ALEMAN UNIVERSITARIO"
- },
- {
-  "serie": "18C",
-  "fechaHora": "2026-12-06 00:00:00",
-  "cancha": "CANCHA A FIJAR",
-  "local": "ELBIO FERNANDEZ",
-  "visitante": "SEMINARIO UNIVERSITARIO"
- },
- {
-  "serie": "18C",
-  "fechaHora": "2026-12-06 00:00:00",
-  "cancha": "CANCHA A FIJAR",
-  "local": "TENIS EL PINAR",
-  "visitante": "CLUB JESUS MARIA"
- },
- {
-  "serie": "18C",
-  "fechaHora": "2026-12-06 00:00:00",
-  "cancha": "CANCHA A FIJAR",
-  "local": "UNIVERSITARIO VERONES",
-  "visitante": "SAN AGUSTIN"
- },
- {
-  "serie": "18F",
-  "fechaHora": "2026-12-06 00:00:00",
-  "cancha": "CANCHA A FIJAR",
-  "local": "A.E.B.U",
-  "visitante": "ISASA UNIVERSITARIO"
- },
- {
-  "serie": "18A",
-  "fechaHora": "2026-12-06 00:00:00",
-  "cancha": "CANCHA A FIJAR",
-  "local": "SCUOLA PALERMO",
-  "visitante": "ACADEMIA FRM"
  },
  {
   "serie": "18A",
@@ -261,9 +121,30 @@
  {
   "serie": "18P",
   "fechaHora": "2026-12-06 15:30:00",
+  "cancha": "COMPLEJO NORTHFIELD",
+  "local": "HCA UNIVERSITARIO",
+  "visitante": "SAGRADA FAMILIA UNIVERSITARIO"
+ },
+ {
+  "serie": "18P",
+  "fechaHora": "2026-12-06 15:30:00",
   "cancha": "BRITISH SCHOOL",
   "local": "OLD BOYS CLUB",
   "visitante": "E.L.F."
+ },
+ {
+  "serie": "18P",
+  "fechaHora": "2026-12-06 15:30:00",
+  "cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+  "local": "COLEGIO SANTA ELENA",
+  "visitante": "URUNDAY UNIVERSITARIO"
+ },
+ {
+  "serie": "18B",
+  "fechaHora": "2026-12-06 15:30:00",
+  "cancha": "COMPLEJO JUAN XXIII",
+  "local": "JUAN XXIII",
+  "visitante": "OLD WOODLANDS CLUB"
  },
  {
   "serie": "18B",
@@ -271,6 +152,41 @@
   "cancha": "COMPLEJO JUAN XXIII",
   "local": "CIRCULO DE TENIS MONTEVIDEO",
   "visitante": "ANGLO SCHOOL UNIVERSITARIO"
+ },
+ {
+  "serie": "18B",
+  "fechaHora": "2026-12-06 15:30:00",
+  "cancha": "LA MENNAIS",
+  "local": "J.M.L.M",
+  "visitante": "ALEMAN UNIVERSITARIO"
+ },
+ {
+  "serie": "18C",
+  "fechaHora": "2026-12-06 15:30:00",
+  "cancha": "ELBIO FERNANDEZ",
+  "local": "ELBIO FERNANDEZ",
+  "visitante": "SEMINARIO UNIVERSITARIO"
+ },
+ {
+  "serie": "18C",
+  "fechaHora": "2026-12-06 15:30:00",
+  "cancha": "TENIS EL PINAR",
+  "local": "TENIS EL PINAR",
+  "visitante": "CLUB JESUS MARIA"
+ },
+ {
+  "serie": "18C",
+  "fechaHora": "2026-12-06 15:30:00",
+  "cancha": "COMPLEJO DEP. y SAL, EL RINCON",
+  "local": "UNIVERSITARIO VERONES",
+  "visitante": "SAN AGUSTIN"
+ },
+ {
+  "serie": "18F",
+  "fechaHora": "2026-12-06 15:30:00",
+  "cancha": "ACADEMIA",
+  "local": "A.E.B.U",
+  "visitante": "ISASA UNIVERSITARIO"
  },
  {
   "serie": "18F",
@@ -282,16 +198,16 @@
  {
   "serie": "18F",
   "fechaHora": "2026-12-06 15:30:00",
-  "cancha": "COMPLEJO SCHIAFFINO (LAVALLEJA",
-  "local": "NAUTICO CARRASCO Y PUNTA GORDA",
-  "visitante": "DEP.de la C. ARETEIA BIMBULLY"
- },
- {
-  "serie": "18F",
-  "fechaHora": "2026-12-06 15:30:00",
   "cancha": "SAGRADA FAMILIA",
   "local": "CLUB SOCIAL PIEDRAS BLANCAS",
   "visitante": "CRANDON UNIVERSITARIO"
+ },
+ {
+  "serie": "18A",
+  "fechaHora": "2026-12-06 15:30:00",
+  "cancha": "SCUOLA ITALIANA",
+  "local": "SCUOLA PALERMO",
+  "visitante": "ACADEMIA FRM"
  },
  {
   "serie": "18B",

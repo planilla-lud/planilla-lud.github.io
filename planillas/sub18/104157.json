@@ -1,0 +1,324 @@
+{
+ "id": "104157",
+ "categoria": "sub18",
+ "serie": "18O",
+ "fecha": 7,
+ "fechaHora": "2026-11-29 15:30:00",
+ "cancha": "MONTE VI \"LOS CEIBOS\"",
+ "local": "CEIBOS CLUB",
+ "visitante": "OLD BRENDANS CLUB",
+ "gl": 1,
+ "gv": 6,
+ "detalle": {
+  "nro_partido": "371",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB 18 ",
+  "categoria": "SUB 18 MASCULINO",
+  "rueda": "3",
+  "Divisional": "SUB18 ORO",
+  "Cancha": "MONTE VI \"LOS CEIBOS\"",
+  "Fecha_Inicio": "2026-11-29 17:30:00",
+  "Fecha_fin": "2026-11-29 17:30:00",
+  "Locatario": "CEIBOS CLUB",
+  "goles_locatario": "1",
+  "puntos_locatario": "0",
+  "Visitante": "OLD BRENDANS CLUB",
+  "goles_visitante": "6",
+  "puntos_visitante": "3",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "64872",
+   "Nombre": "FRANCISCO ROSSIGUOLO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "67622",
+   "Nombre": "FRANCISCO FYNN",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "66147",
+   "Nombre": "LEANDRO CAMBÒN",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "61039",
+   "Nombre": "FELIPE SOBRAL",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "65335",
+   "Nombre": "JUAN BAUTISTA RODRIGUEZ",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "62071",
+   "Nombre": "JOAQUIN MARIA BARTOL",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "62224",
+   "Nombre": "PEDRO NARANCIO",
+   "camiseta": "13",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "64697",
+   "Nombre": "FRANCISCO GIMENEZ",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "68046",
+   "Nombre": "CAMILO VERA",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "62671",
+   "Nombre": "JOAQUIN CURBELO",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "60333",
+   "Nombre": "MANUEL LLORENTE",
+   "camiseta": "5",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "57034",
+   "Nombre": "LUCA BURGHI",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "57835",
+   "Nombre": "ALFONSO ZAMBRANO",
+   "camiseta": "36",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "56688",
+   "Nombre": "TOMAS PASSADORE",
+   "camiseta": "34",
+   "Capitan": ""
+  },
+  {
+   "carne": "58427",
+   "Nombre": "FACUNDO FIORE",
+   "camiseta": "25",
+   "Capitan": ""
+  },
+  {
+   "carne": "63255",
+   "Nombre": "JOAQUIN YAGODA",
+   "camiseta": "33",
+   "Capitan": ""
+  },
+  {
+   "carne": "57838",
+   "Nombre": "SANTINO DANTONIO",
+   "camiseta": "55",
+   "Capitan": ""
+  },
+  {
+   "carne": "56510",
+   "Nombre": "JULIO PATRICIO JAKOB",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "57837",
+   "Nombre": "TOMAS ASTIAZARAN",
+   "camiseta": "80",
+   "Capitan": ""
+  },
+  {
+   "carne": "65485",
+   "Nombre": "FRANCISCO CAYAFA",
+   "camiseta": "29",
+   "Capitan": ""
+  },
+  {
+   "carne": "58479",
+   "Nombre": "TOMAS TELLERIA",
+   "camiseta": "26",
+   "Capitan": ""
+  },
+  {
+   "carne": "58004",
+   "Nombre": "TIAGO KAMINIETZKY",
+   "camiseta": "66",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "61039",
+   "Jug_Sale": "FELIPE SOBRAL",
+   "CarneEntra": "57924",
+   "Jug_Entra": "FACUNDO IMANOL OLARREAGA",
+   "camiseta": "6",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "67622",
+   "Jug_Sale": "FRANCISCO FYNN",
+   "CarneEntra": "64871",
+   "Jug_Entra": "TIMOTEO PERRIER",
+   "camiseta": "17",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "68046",
+   "Jug_Sale": "CAMILO VERA",
+   "CarneEntra": "61844",
+   "Jug_Entra": "GERONIMO RODRIGO",
+   "camiseta": "19",
+   "minutos": "71"
+  },
+  {
+   "CarneSale": "62224",
+   "Jug_Sale": "PEDRO NARANCIO",
+   "CarneEntra": "67622",
+   "Jug_Entra": "FRANCISCO FYNN",
+   "camiseta": "4",
+   "minutos": "77"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "63255",
+   "Jug_Sale": "JOAQUIN YAGODA",
+   "CarneEntra": "62978",
+   "Jug_Entra": "LUCAS CAPLIVSCHI",
+   "camiseta": "29",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "58427",
+   "Jug_Sale": "FACUNDO FIORE",
+   "CarneEntra": "56474",
+   "Jug_Entra": "JUAN BAUTISTA PAGANI",
+   "camiseta": "31",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "65485",
+   "Jug_Sale": "FRANCISCO CAYAFA",
+   "CarneEntra": "60472",
+   "Jug_Entra": "SANCHO CONTI",
+   "camiseta": "10",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "58479",
+   "Jug_Sale": "TOMAS TELLERIA",
+   "CarneEntra": "60012",
+   "Jug_Entra": "RODRIGO JOSE CALDERON",
+   "camiseta": "40",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "57837",
+   "Jug_Sale": "TOMAS ASTIAZARAN",
+   "CarneEntra": "57836",
+   "Jug_Entra": "JUAN MANUEL ABELLA",
+   "camiseta": "20",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "58004",
+   "Jug_Sale": "TIAGO KAMINIETZKY",
+   "CarneEntra": "60676",
+   "Jug_Entra": "ANDRES LOPEZ",
+   "camiseta": "18",
+   "minutos": "61"
+  },
+  {
+   "CarneSale": "57838",
+   "Jug_Sale": "SANTINO DANTONIO",
+   "CarneEntra": "59198",
+   "Jug_Entra": "FRANCO TELLERIA",
+   "camiseta": "9",
+   "minutos": "73"
+  },
+  {
+   "CarneSale": "56510",
+   "Jug_Sale": "JULIO PATRICIO JAKOB",
+   "CarneEntra": "59196",
+   "Jug_Entra": "BRUNO PERTMAN",
+   "camiseta": "15",
+   "minutos": "77"
+  },
+  {
+   "CarneSale": "56688",
+   "Jug_Sale": "TOMAS PASSADORE",
+   "CarneEntra": "63173",
+   "Jug_Entra": "NICOLAS ALAZRAKI",
+   "camiseta": "28",
+   "minutos": "77"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "68046",
+   "Nombre": "CAMILO VERA",
+   "minutos": "17",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "58004",
+   "Nombre": "TIAGO KAMINIETZKY",
+   "minutos": "3",
+   "EnContra": "1"
+  },
+  {
+   "carne": "58427",
+   "Nombre": "FACUNDO FIORE",
+   "minutos": "27",
+   "EnContra": "1"
+  },
+  {
+   "carne": "58479",
+   "Nombre": "TOMAS TELLERIA",
+   "minutos": "65",
+   "EnContra": "1"
+  },
+  {
+   "carne": "58479",
+   "Nombre": "TOMAS TELLERIA",
+   "minutos": "13",
+   "EnContra": "1"
+  },
+  {
+   "carne": "62978",
+   "Nombre": "LUCAS CAPLIVSCHI",
+   "minutos": "75",
+   "EnContra": "1"
+  },
+  {
+   "carne": "65485",
+   "Nombre": "FRANCISCO CAYAFA",
+   "minutos": "21",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

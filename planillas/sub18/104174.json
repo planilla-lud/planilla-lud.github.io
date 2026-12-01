@@ -1,0 +1,266 @@
+{
+ "id": "104174",
+ "categoria": "sub18",
+ "serie": "18A",
+ "fecha": 8,
+ "fechaHora": "2026-11-29 10:30:00",
+ "cancha": "COM. DEP. CLUB TROUVILLE",
+ "local": "TROUVILLE UNIVERSITARIO",
+ "visitante": "NUMA TURCATTI",
+ "gl": 3,
+ "gv": 1,
+ "detalle": {
+  "nro_partido": "525",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB 18 ",
+  "categoria": "SUB 18 MASCULINO",
+  "rueda": "3",
+  "Divisional": "SUB18 AMISTAD",
+  "Cancha": "COM. DEP. CLUB TROUVILLE",
+  "Fecha_Inicio": "2026-11-29 12:30:00",
+  "Fecha_fin": "2026-11-29 12:30:00",
+  "Locatario": "TROUVILLE UNIVERSITARIO",
+  "goles_locatario": "3",
+  "puntos_locatario": "3",
+  "Visitante": "NUMA TURCATTI",
+  "goles_visitante": "1",
+  "puntos_visitante": "0",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "68283",
+   "Nombre": "JULIAN CHARLO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "61112",
+   "Nombre": "GUILLERMO BALDOVINO",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "64954",
+   "Nombre": "ENZO LAUTARO DADOMO",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "66224",
+   "Nombre": "BENJAMIN JORGE ROCHA",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "61490",
+   "Nombre": "IGNACIO RODRIGUEZ",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "62979",
+   "Nombre": "LUCIO DAMIANI",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "63830",
+   "Nombre": "GERMAN VEGA",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "59195",
+   "Nombre": "AGUSTIN CERUELO",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "64698",
+   "Nombre": "LORENZO GALEANO",
+   "camiseta": "10",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "61436",
+   "Nombre": "ENZO BESOZZI",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "61628",
+   "Nombre": "TOMAS VAZQUEZ",
+   "camiseta": "14",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "68621",
+   "Nombre": "NICOLAS ONIRA DEVITTA",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "67236",
+   "Nombre": "FACUNDO DUARTE",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "68029",
+   "Nombre": "MARCO VERNASSA",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "56571",
+   "Nombre": "SANTIAGO GUSTAVO ALVAREZ",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "57617",
+   "Nombre": "JUAN IGNACIO ARRILLAGA",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "65681",
+   "Nombre": "NICOLAS IGNACIO LARROSA",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "67174",
+   "Nombre": "MARTIN TIAGO LIMA",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "69187",
+   "Nombre": "MATEO ISMAEL CHARLE FAGUNDEZ",
+   "camiseta": "32",
+   "Capitan": ""
+  },
+  {
+   "carne": "65468",
+   "Nombre": "IVAN LAUTARO MORALES",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "67175",
+   "Nombre": "FACUNDO AGUSTIN DUARTE",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "67233",
+   "Nombre": "RENZO SAMUEL GENTILIO",
+   "camiseta": "0",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "61436",
+   "Jug_Sale": "ENZO BESOZZI",
+   "CarneEntra": "59294",
+   "Jug_Entra": "THIAGO COITIÑO",
+   "camiseta": "9",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "62979",
+   "Jug_Sale": "LUCIO DAMIANI",
+   "CarneEntra": "57629",
+   "Jug_Entra": "FACUNDO VINAGRE",
+   "camiseta": "21",
+   "minutos": "53"
+  },
+  {
+   "CarneSale": "57629",
+   "Jug_Sale": "FACUNDO VINAGRE",
+   "CarneEntra": "62979",
+   "Jug_Entra": "LUCIO DAMIANI",
+   "camiseta": "7",
+   "minutos": "75"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "67174",
+   "Jug_Sale": "MARTIN TIAGO LIMA",
+   "CarneEntra": "65479",
+   "Jug_Entra": "NAHUEL LUCIANO MONTENEGRO",
+   "camiseta": "19",
+   "minutos": "35"
+  },
+  {
+   "CarneSale": "69187",
+   "Jug_Sale": "MATEO ISMAEL CHARLE FAGUNDEZ",
+   "CarneEntra": "67304",
+   "Jug_Entra": "JUAN MANUEL PAZOS",
+   "camiseta": "21",
+   "minutos": "42"
+  },
+  {
+   "CarneSale": "67236",
+   "Jug_Sale": "FACUNDO DUARTE",
+   "CarneEntra": "67174",
+   "Jug_Entra": "MARTIN TIAGO LIMA",
+   "camiseta": "18",
+   "minutos": "55"
+  },
+  {
+   "CarneSale": "56571",
+   "Jug_Sale": "SANTIAGO GUSTAVO ALVAREZ",
+   "CarneEntra": "69187",
+   "Jug_Entra": "MATEO ISMAEL CHARLE FAGUNDEZ",
+   "camiseta": "32",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "65681",
+   "Jug_Sale": "NICOLAS IGNACIO LARROSA",
+   "CarneEntra": "56571",
+   "Jug_Entra": "SANTIAGO GUSTAVO ALVAREZ",
+   "camiseta": "22",
+   "minutos": "82"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "64698",
+   "Nombre": "LORENZO GALEANO",
+   "minutos": "24",
+   "EnContra": "0"
+  },
+  {
+   "carne": "64698",
+   "Nombre": "LORENZO GALEANO",
+   "minutos": "58",
+   "EnContra": "0"
+  },
+  {
+   "carne": "64698",
+   "Nombre": "LORENZO GALEANO",
+   "minutos": "61",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "67175",
+   "Nombre": "FACUNDO AGUSTIN DUARTE",
+   "minutos": "15",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

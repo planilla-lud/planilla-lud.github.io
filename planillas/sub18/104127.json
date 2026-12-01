@@ -18,8 +18,8 @@
   "rueda": "3",
   "Divisional": "SUB18 AMISTAD",
   "Cancha": "COMPLEJO LOS NOGALES",
-  "Fecha_Inicio": "2026-11-27 22:30:00",
-  "Fecha_fin": "2026-11-27 22:30:00",
+  "Fecha_Inicio": "2026-11-27 23:00:00",
+  "Fecha_fin": "2026-11-27 23:00:00",
   "Locatario": "ACADEMIA FRM",
   "goles_locatario": "4",
   "puntos_locatario": "0",
@@ -29,12 +29,342 @@
   "walk_over": "0",
   "observaciones": null
  },
- "titularesL": [],
- "titularesV": [],
- "cambiosL": [],
- "cambiosV": [],
- "golesL": [],
- "golesV": [],
+ "titularesL": [
+  {
+   "carne": "69206",
+   "Nombre": "GUZMAN RUBIO",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "65657",
+   "Nombre": "MATIAS OXANDABARAT",
+   "camiseta": "28",
+   "Capitan": ""
+  },
+  {
+   "carne": "62963",
+   "Nombre": "VALENTIN MANUEL RODRIGUEZ",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "65504",
+   "Nombre": "THIAGO ALVAREZ",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "64806",
+   "Nombre": "JOAQUIN NAHUEL AQUINO",
+   "camiseta": "30",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "62765",
+   "Nombre": "BENJAMIN DELGADO",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "68595",
+   "Nombre": "LAUTARO MARTINEZ",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "65530",
+   "Nombre": "JUAN PABLO ORREGO",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "68127",
+   "Nombre": "ALEJO EZEQUIEL LEFKO",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "63498",
+   "Nombre": "BRUNO SOUZA",
+   "camiseta": "43",
+   "Capitan": ""
+  },
+  {
+   "carne": "60548",
+   "Nombre": "JOAQUIN SCHICKE",
+   "camiseta": "90",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "59057",
+   "Nombre": "LAUTARO ROMAN GALARRAGA",
+   "camiseta": "1",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "64541",
+   "Nombre": "VALENTINO SANCHEZ",
+   "camiseta": "52",
+   "Capitan": ""
+  },
+  {
+   "carne": "64534",
+   "Nombre": "JORDAN SANTIAGO BORBA",
+   "camiseta": "42",
+   "Capitan": ""
+  },
+  {
+   "carne": "68108",
+   "Nombre": "GAEL MARQUEZ",
+   "camiseta": "57",
+   "Capitan": ""
+  },
+  {
+   "carne": "64528",
+   "Nombre": "SANTIAGO COPATTI",
+   "camiseta": "43",
+   "Capitan": ""
+  },
+  {
+   "carne": "62764",
+   "Nombre": "PATRICIO TADEO LARROSA",
+   "camiseta": "63",
+   "Capitan": ""
+  },
+  {
+   "carne": "64496",
+   "Nombre": "NICOLAS MARTINEZ",
+   "camiseta": "0",
+   "Capitan": ""
+  },
+  {
+   "carne": "69106",
+   "Nombre": "JUAN PABLO VIERA",
+   "camiseta": "24",
+   "Capitan": ""
+  },
+  {
+   "carne": "66333",
+   "Nombre": "EMILIANO SANCHEZ",
+   "camiseta": "26",
+   "Capitan": ""
+  },
+  {
+   "carne": "61855",
+   "Nombre": "LUCAS NAHUM SANTOS",
+   "camiseta": "36",
+   "Capitan": ""
+  },
+  {
+   "carne": "63621",
+   "Nombre": "RAUL ERNESTO GONZALEZ",
+   "camiseta": "59",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "65504",
+   "Jug_Sale": "THIAGO ALVAREZ",
+   "CarneEntra": "61168",
+   "Jug_Entra": "LAUTARO BASTOS",
+   "camiseta": "16",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "63498",
+   "Jug_Sale": "BRUNO SOUZA",
+   "CarneEntra": "61168",
+   "Jug_Entra": "LAUTARO BASTOS",
+   "camiseta": "9",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "69206",
+   "Jug_Sale": "GUZMAN RUBIO",
+   "CarneEntra": "68596",
+   "Jug_Entra": "MARCOS BRIAN",
+   "camiseta": "24",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "68127",
+   "Jug_Sale": "ALEJO EZEQUIEL LEFKO",
+   "CarneEntra": "69205",
+   "Jug_Entra": "THIAGO SANTO",
+   "camiseta": "81",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "65657",
+   "Jug_Sale": "MATIAS OXANDABARAT",
+   "CarneEntra": "61085",
+   "Jug_Entra": "FABRIZIO PERRONE",
+   "camiseta": "4",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "62963",
+   "Jug_Sale": "VALENTIN MANUEL RODRIGUEZ",
+   "CarneEntra": "68706",
+   "Jug_Entra": "IGNACIO PEREZ",
+   "camiseta": "44",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "65530",
+   "Jug_Sale": "JUAN PABLO ORREGO",
+   "CarneEntra": "69017",
+   "Jug_Entra": "FEDERICO ROBERTO RECOBA",
+   "camiseta": "49",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "63498",
+   "Jug_Sale": "BRUNO SOUZA",
+   "CarneEntra": "65657",
+   "Jug_Entra": "MATIAS OXANDABARAT",
+   "camiseta": "28",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "65504",
+   "Jug_Sale": "THIAGO ALVAREZ",
+   "CarneEntra": "65530",
+   "Jug_Entra": "JUAN PABLO ORREGO",
+   "camiseta": "21",
+   "minutos": "75"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "64541",
+   "Jug_Sale": "VALENTINO SANCHEZ",
+   "CarneEntra": "63362",
+   "Jug_Entra": "TOMAS VALENTINO MARRONE",
+   "camiseta": "45",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "64534",
+   "Jug_Sale": "JORDAN SANTIAGO BORBA",
+   "CarneEntra": "64543",
+   "Jug_Entra": "SEBASTIAN RODRIGUEZ",
+   "camiseta": "55",
+   "minutos": "55"
+  },
+  {
+   "CarneSale": "66333",
+   "Jug_Sale": "EMILIANO SANCHEZ",
+   "CarneEntra": "64368",
+   "Jug_Entra": "MATHIAS JOAQUIN LOPEZ",
+   "camiseta": "28",
+   "minutos": "54"
+  },
+  {
+   "CarneSale": "64528",
+   "Jug_Sale": "SANTIAGO COPATTI",
+   "CarneEntra": "60545",
+   "Jug_Entra": "TADEO ELIAS ORLANDO",
+   "camiseta": "47",
+   "minutos": "61"
+  },
+  {
+   "CarneSale": "64496",
+   "Jug_Sale": "NICOLAS MARTINEZ",
+   "CarneEntra": "60539",
+   "Jug_Entra": "MATEO EZEQUIEL RODRIGUEZ",
+   "camiseta": "50",
+   "minutos": "75"
+  },
+  {
+   "CarneSale": "68108",
+   "Jug_Sale": "GAEL MARQUEZ",
+   "CarneEntra": "64541",
+   "Jug_Entra": "VALENTINO SANCHEZ",
+   "camiseta": "52",
+   "minutos": "75"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "62765",
+   "Nombre": "BENJAMIN DELGADO",
+   "minutos": "27",
+   "EnContra": "0"
+  },
+  {
+   "carne": "63498",
+   "Nombre": "BRUNO SOUZA",
+   "minutos": "15",
+   "EnContra": "0"
+  },
+  {
+   "carne": "68595",
+   "Nombre": "LAUTARO MARTINEZ",
+   "minutos": "44",
+   "EnContra": "0"
+  },
+  {
+   "carne": "68595",
+   "Nombre": "LAUTARO MARTINEZ",
+   "minutos": "70",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "61855",
+   "Nombre": "LUCAS NAHUM SANTOS",
+   "minutos": "18",
+   "EnContra": "1"
+  },
+  {
+   "carne": "61855",
+   "Nombre": "LUCAS NAHUM SANTOS",
+   "minutos": "67",
+   "EnContra": "1"
+  },
+  {
+   "carne": "61855",
+   "Nombre": "LUCAS NAHUM SANTOS",
+   "minutos": "85",
+   "EnContra": "1"
+  },
+  {
+   "carne": "62764",
+   "Nombre": "PATRICIO TADEO LARROSA",
+   "minutos": "41",
+   "EnContra": "1"
+  },
+  {
+   "carne": "64528",
+   "Nombre": "SANTIAGO COPATTI",
+   "minutos": "50",
+   "EnContra": "1"
+  },
+  {
+   "carne": "66333",
+   "Nombre": "EMILIANO SANCHEZ",
+   "minutos": "21",
+   "EnContra": "1"
+  },
+  {
+   "carne": "69106",
+   "Nombre": "JUAN PABLO VIERA",
+   "minutos": "3",
+   "EnContra": "1"
+  },
+  {
+   "carne": "69106",
+   "Nombre": "JUAN PABLO VIERA",
+   "minutos": "7",
+   "EnContra": "1"
+  }
+ ],
  "expulsadosL": [],
  "expulsadosV": []
 }

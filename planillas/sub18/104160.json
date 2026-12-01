@@ -1,0 +1,288 @@
+{
+ "id": "104160",
+ "categoria": "sub18",
+ "serie": "18P",
+ "fecha": 7,
+ "fechaHora": "2026-11-29 15:30:00",
+ "cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+ "local": "COLEGIO SANTA ELENA",
+ "visitante": "OLD BOYS CLUB",
+ "gl": 0,
+ "gv": 3,
+ "detalle": {
+  "nro_partido": "401",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB 18 ",
+  "categoria": "SUB 18 MASCULINO",
+  "rueda": "3",
+  "Divisional": "SUB18 PLATA",
+  "Cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+  "Fecha_Inicio": "2026-11-29 17:30:00",
+  "Fecha_fin": "2026-11-29 17:30:00",
+  "Locatario": "COLEGIO SANTA ELENA",
+  "goles_locatario": "0",
+  "puntos_locatario": "0",
+  "Visitante": "OLD BOYS CLUB",
+  "goles_visitante": "3",
+  "puntos_visitante": "3",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "62528",
+   "Nombre": "IGNACIO ARIMON",
+   "camiseta": "80",
+   "Capitan": ""
+  },
+  {
+   "carne": "66257",
+   "Nombre": "FACUNDO CIPILIANO",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "61890",
+   "Nombre": "FELIPE MOLFINO",
+   "camiseta": "27",
+   "Capitan": ""
+  },
+  {
+   "carne": "63150",
+   "Nombre": "MATHIAS PABLO FAZZIO",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "64156",
+   "Nombre": "GUILLERMO ZAMPROGNO",
+   "camiseta": "28",
+   "Capitan": ""
+  },
+  {
+   "carne": "58409",
+   "Nombre": "LUCIANO CABRERA",
+   "camiseta": "11",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "68956",
+   "Nombre": "LUCAS ROMAN",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "58135",
+   "Nombre": "TIAGO JULIEN ALVAREZ",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "66217",
+   "Nombre": "JUAN GENARO TABO",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "63065",
+   "Nombre": "RODRIGO BENTANCOURT",
+   "camiseta": "79",
+   "Capitan": ""
+  },
+  {
+   "carne": "67071",
+   "Nombre": "BRUNO SANCHEZ",
+   "camiseta": "17",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "58840",
+   "Nombre": "BENJAMIN VALERIANI",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "56273",
+   "Nombre": "ALEXIS BRUCE",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "56267",
+   "Nombre": "JOAQUIN GUTIERREZ",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "58858",
+   "Nombre": "JOAQUIN QUINTO REYES",
+   "camiseta": "67",
+   "Capitan": ""
+  },
+  {
+   "carne": "58841",
+   "Nombre": "JUAN BAUTISTA BONOMI",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "60174",
+   "Nombre": "SANTIAGO VILLALBA",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "56261",
+   "Nombre": "FRANCISCO NOVEGIL",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "56265",
+   "Nombre": "JUAN MARTIN HRILJAC",
+   "camiseta": "3",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "62988",
+   "Nombre": "LUCAS BENJAMIN WOYCIK",
+   "camiseta": "99",
+   "Capitan": ""
+  },
+  {
+   "carne": "56262",
+   "Nombre": "FRANCISCO NAVARRO",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "56255",
+   "Nombre": "TOMAS YOUNG",
+   "camiseta": "11",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "61890",
+   "Jug_Sale": "FELIPE MOLFINO",
+   "CarneEntra": "68391",
+   "Jug_Entra": "SANTINO GORDILLO",
+   "camiseta": "22",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "66217",
+   "Jug_Sale": "JUAN GENARO TABO",
+   "CarneEntra": "62530",
+   "Jug_Entra": "ELIAN SHARIM TEJERIA",
+   "camiseta": "7",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "67071",
+   "Jug_Sale": "BRUNO SANCHEZ",
+   "CarneEntra": "58136",
+   "Jug_Entra": "MATEO BENSASSON",
+   "camiseta": "5",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "68956",
+   "Jug_Sale": "LUCAS ROMAN",
+   "CarneEntra": "67071",
+   "Jug_Entra": "BRUNO SANCHEZ",
+   "camiseta": "17",
+   "minutos": "83"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "62988",
+   "Jug_Sale": "LUCAS BENJAMIN WOYCIK",
+   "CarneEntra": "57005",
+   "Jug_Entra": "IGNACIO IBARBURU",
+   "camiseta": "22",
+   "minutos": "66"
+  },
+  {
+   "CarneSale": "60174",
+   "Jug_Sale": "SANTIAGO VILLALBA",
+   "CarneEntra": "57002",
+   "Jug_Entra": "JUAN MARTIN CANUTI",
+   "camiseta": "26",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "56261",
+   "Jug_Sale": "FRANCISCO NOVEGIL",
+   "CarneEntra": "57006",
+   "Jug_Entra": "BALTAZAR LEIVA",
+   "camiseta": "79",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "56255",
+   "Jug_Sale": "TOMAS YOUNG",
+   "CarneEntra": "56259",
+   "Jug_Entra": "JUAN BAUTISTA PERCIAVALLE",
+   "camiseta": "29",
+   "minutos": "66"
+  },
+  {
+   "CarneSale": "56273",
+   "Jug_Sale": "ALEXIS BRUCE",
+   "CarneEntra": "56261",
+   "Jug_Entra": "FRANCISCO NOVEGIL",
+   "camiseta": "12",
+   "minutos": "75"
+  },
+  {
+   "CarneSale": "58858",
+   "Jug_Sale": "JOAQUIN QUINTO REYES",
+   "CarneEntra": "65329",
+   "Jug_Entra": "MANUEL SEIZER",
+   "camiseta": "60",
+   "minutos": "75"
+  },
+  {
+   "CarneSale": "57006",
+   "Jug_Sale": "BALTAZAR LEIVA",
+   "CarneEntra": "58858",
+   "Jug_Entra": "JOAQUIN QUINTO REYES",
+   "camiseta": "67",
+   "minutos": "88"
+  }
+ ],
+ "golesL": [],
+ "golesV": [
+  {
+   "carne": "56255",
+   "Nombre": "TOMAS YOUNG",
+   "minutos": "79",
+   "EnContra": "1"
+  },
+  {
+   "carne": "58858",
+   "Nombre": "JOAQUIN QUINTO REYES",
+   "minutos": "7",
+   "EnContra": "1"
+  },
+  {
+   "carne": "58858",
+   "Nombre": "JOAQUIN QUINTO REYES",
+   "minutos": "58",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [
+  {
+   "Nombre": "FACUNDO CIPILIANO",
+   "observaciones": ""
+  }
+ ],
+ "expulsadosV": []
+}

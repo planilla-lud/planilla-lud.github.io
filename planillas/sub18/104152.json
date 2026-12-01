@@ -1,0 +1,260 @@
+{
+ "id": "104152",
+ "categoria": "sub18",
+ "serie": "18C",
+ "fecha": 5,
+ "fechaHora": "2026-11-27 20:00:00",
+ "cancha": "PARQUE CUPRA - CLUB SEMINARIO",
+ "local": "SEMINARIO UNIVERSITARIO",
+ "visitante": "TENIS EL PINAR",
+ "gl": 4,
+ "gv": 3,
+ "detalle": {
+  "nro_partido": "447",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB 18 ",
+  "categoria": "SUB 18 MASCULINO",
+  "rueda": "3",
+  "Divisional": "SUB18 COMPETENCIA",
+  "Cancha": "PARQUE CUPRA - CLUB SEMINARIO",
+  "Fecha_Inicio": "2026-11-27 21:50:00",
+  "Fecha_fin": "2026-11-27 21:50:00",
+  "Locatario": "SEMINARIO UNIVERSITARIO",
+  "goles_locatario": "4",
+  "puntos_locatario": "3",
+  "Visitante": "TENIS EL PINAR",
+  "goles_visitante": "3",
+  "puntos_visitante": "0",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "64440",
+   "Nombre": "JUAN MANUEL CHIRIBAO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "62031",
+   "Nombre": "JUAN PEDRO GARCIA",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "58835",
+   "Nombre": "MATEO NAOR",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "63120",
+   "Nombre": "MANUEL LORENZO",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "62032",
+   "Nombre": "PEDRO NOVOA",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "63297",
+   "Nombre": "ALFONSO MONTESERIN",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "63122",
+   "Nombre": "PEDRO SANCHEZ",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "58834",
+   "Nombre": "FEDERICO ELISSALDE",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "59084",
+   "Nombre": "JUAN CRUZ ALVAREZ",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "62034",
+   "Nombre": "FELIPE ALEJANDRO MORALES",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "63299",
+   "Nombre": "JOAQUIN SANTIAGO",
+   "camiseta": "9",
+   "Capitan": "(C)"
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "56185",
+   "Nombre": "JUAN ANDRES BAYARDI",
+   "camiseta": "1",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "61856",
+   "Nombre": "TOMAS AICARDI",
+   "camiseta": "41",
+   "Capitan": ""
+  },
+  {
+   "carne": "62853",
+   "Nombre": "GUILLERMO BAROFFIO",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "61618",
+   "Nombre": "BAUTISTA MORALES",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "61615",
+   "Nombre": "SEBASTIAN VAITKEVICIUS",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "61625",
+   "Nombre": "FACUNDO GOLDARACENA",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "63690",
+   "Nombre": "BRUNO LEAL",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "61622",
+   "Nombre": "MATEO OMAR ROLAND",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "66346",
+   "Nombre": "FELIPE PACHECO",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "60889",
+   "Nombre": "MATEO OLIVEIRA",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "60921",
+   "Nombre": "TEO OLAVE",
+   "camiseta": "4",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "63299",
+   "Jug_Sale": "JOAQUIN SANTIAGO",
+   "CarneEntra": "62177",
+   "Jug_Entra": "JUAN PEDRO CARVALHO",
+   "camiseta": "11",
+   "minutos": "52"
+  },
+  {
+   "CarneSale": "62031",
+   "Jug_Sale": "JUAN PEDRO GARCIA",
+   "CarneEntra": "62173",
+   "Jug_Entra": "GUILLERMO PAEZ",
+   "camiseta": "6",
+   "minutos": "52"
+  },
+  {
+   "CarneSale": "63122",
+   "Jug_Sale": "PEDRO SANCHEZ",
+   "CarneEntra": "62169",
+   "Jug_Entra": "BAUTISTA WINS",
+   "camiseta": "3",
+   "minutos": "71"
+  },
+  {
+   "CarneSale": "63120",
+   "Jug_Sale": "MANUEL LORENZO",
+   "CarneEntra": "63299",
+   "Jug_Entra": "JOAQUIN SANTIAGO",
+   "camiseta": "9",
+   "minutos": "88"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "61618",
+   "Jug_Sale": "BAUTISTA MORALES",
+   "CarneEntra": "61091",
+   "Jug_Entra": "GERMAN AGUSTIN LEAL",
+   "camiseta": "22",
+   "minutos": "45"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "59084",
+   "Nombre": "JUAN CRUZ ALVAREZ",
+   "minutos": "6",
+   "EnContra": "0"
+  },
+  {
+   "carne": "59084",
+   "Nombre": "JUAN CRUZ ALVAREZ",
+   "minutos": "40",
+   "EnContra": "0"
+  },
+  {
+   "carne": "62032",
+   "Nombre": "PEDRO NOVOA",
+   "minutos": "74",
+   "EnContra": "0"
+  },
+  {
+   "carne": "63299",
+   "Nombre": "JOAQUIN SANTIAGO",
+   "minutos": "46",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "60921",
+   "Nombre": "TEO OLAVE",
+   "minutos": "75",
+   "EnContra": "1"
+  },
+  {
+   "carne": "61618",
+   "Nombre": "BAUTISTA MORALES",
+   "minutos": "44",
+   "EnContra": "1"
+  },
+  {
+   "carne": "62853",
+   "Nombre": "GUILLERMO BAROFFIO",
+   "minutos": "57",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

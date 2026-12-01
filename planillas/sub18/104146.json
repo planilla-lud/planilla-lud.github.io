@@ -18,8 +18,8 @@
   "rueda": "3",
   "Divisional": "SUB18 COMPETENCIA",
   "Cancha": "MICROSULES",
-  "Fecha_Inicio": "2026-11-29 17:00:00",
-  "Fecha_fin": "2026-11-29 17:00:00",
+  "Fecha_Inicio": "2026-11-29 17:15:00",
+  "Fecha_fin": "2026-11-29 17:15:00",
   "Locatario": "PERRY SEXTA UNIVERSITARIO",
   "goles_locatario": "0",
   "puntos_locatario": "0",
@@ -29,12 +29,315 @@
   "walk_over": "0",
   "observaciones": null
  },
- "titularesL": [],
- "titularesV": [],
- "cambiosL": [],
- "cambiosV": [],
+ "titularesL": [
+  {
+   "carne": "67663",
+   "Nombre": "NICOLAS MATEO SANTA MARIA",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "68075",
+   "Nombre": "JOAQUIN SEBASTIAN BRITOS",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "68815",
+   "Nombre": "DYLAN DANIEL SILVA",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "61520",
+   "Nombre": "MATHIAS ACOSTA",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "64585",
+   "Nombre": "FRANCISCO JOSE BOTTA",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "61453",
+   "Nombre": "LAUTARO AMORIN",
+   "camiseta": "30",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "65755",
+   "Nombre": "LAUTARO EZEQUIEL VELAZQUEZ",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "65998",
+   "Nombre": "LIAN SUAREZ",
+   "camiseta": "50",
+   "Capitan": ""
+  },
+  {
+   "carne": "68086",
+   "Nombre": "EZEQUIEL RODRIGUEZ",
+   "camiseta": "52",
+   "Capitan": ""
+  },
+  {
+   "carne": "64466",
+   "Nombre": "BENSHAMIN DA ROSA",
+   "camiseta": "42",
+   "Capitan": ""
+  },
+  {
+   "carne": "68185",
+   "Nombre": "LUCIANO CASTRO",
+   "camiseta": "2",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "56185",
+   "Nombre": "JUAN ANDRES BAYARDI",
+   "camiseta": "1",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "60921",
+   "Nombre": "TEO OLAVE",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "66346",
+   "Nombre": "FELIPE PACHECO",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "62853",
+   "Nombre": "GUILLERMO BAROFFIO",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "66600",
+   "Nombre": "AGUSTIN MARCHETTI",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "61615",
+   "Nombre": "SEBASTIAN VAITKEVICIUS",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "61856",
+   "Nombre": "TOMAS AICARDI",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "61622",
+   "Nombre": "MATEO OMAR ROLAND",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "61625",
+   "Nombre": "FACUNDO GOLDARACENA",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "61091",
+   "Nombre": "GERMAN AGUSTIN LEAL",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "60889",
+   "Nombre": "MATEO OLIVEIRA",
+   "camiseta": "10",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "65755",
+   "Jug_Sale": "LAUTARO EZEQUIEL VELAZQUEZ",
+   "CarneEntra": "68682",
+   "Jug_Entra": "AARON JOEL MONTERO",
+   "camiseta": "33",
+   "minutos": "23"
+  },
+  {
+   "CarneSale": "67663",
+   "Jug_Sale": "NICOLAS MATEO SANTA MARIA",
+   "CarneEntra": "68087",
+   "Jug_Entra": "NAHUEL EZEQUIEL ALFONSO",
+   "camiseta": "99",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "68185",
+   "Jug_Sale": "LUCIANO CASTRO",
+   "CarneEntra": "68910",
+   "Jug_Entra": "ARAGON EZEQUIEL APARICIO",
+   "camiseta": "19",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "61520",
+   "Jug_Sale": "MATHIAS ACOSTA",
+   "CarneEntra": "68082",
+   "Jug_Entra": "RAMIRO MARTIN SILVA",
+   "camiseta": "8",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "65998",
+   "Jug_Sale": "LIAN SUAREZ",
+   "CarneEntra": "68185",
+   "Jug_Entra": "LUCIANO CASTRO",
+   "camiseta": "2",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "68087",
+   "Jug_Sale": "NAHUEL EZEQUIEL ALFONSO",
+   "CarneEntra": "61520",
+   "Jug_Entra": "MATHIAS ACOSTA",
+   "camiseta": "5",
+   "minutos": "80"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "61856",
+   "Jug_Sale": "TOMAS AICARDI",
+   "CarneEntra": "60921",
+   "Jug_Entra": "TEO OLAVE",
+   "camiseta": "18",
+   "minutos": "66"
+  },
+  {
+   "CarneSale": "62853",
+   "Jug_Sale": "GUILLERMO BAROFFIO",
+   "CarneEntra": "61622",
+   "Jug_Entra": "MATEO OMAR ROLAND",
+   "camiseta": "19",
+   "minutos": "66"
+  },
+  {
+   "CarneSale": "60921",
+   "Jug_Sale": "TEO OLAVE",
+   "CarneEntra": "67913",
+   "Jug_Entra": "ISAIAS ANDRES MACEIRA",
+   "camiseta": "2",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "66346",
+   "Jug_Sale": "FELIPE PACHECO",
+   "CarneEntra": "63690",
+   "Jug_Entra": "BRUNO LEAL",
+   "camiseta": "6",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "61622",
+   "Jug_Sale": "MATEO OMAR ROLAND",
+   "CarneEntra": "61618",
+   "Jug_Entra": "BAUTISTA MORALES",
+   "camiseta": "70",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "63690",
+   "Jug_Sale": "BRUNO LEAL",
+   "CarneEntra": "61614",
+   "Jug_Entra": "GERONIMO  ARTURO MUÑOZ",
+   "camiseta": "3",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "60889",
+   "Jug_Sale": "MATEO OLIVEIRA",
+   "CarneEntra": "63940",
+   "Jug_Entra": "GERONIMO SPERANZA",
+   "camiseta": "8",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "61625",
+   "Jug_Sale": "FACUNDO GOLDARACENA",
+   "CarneEntra": "66598",
+   "Jug_Entra": "SANTINO DURAND",
+   "camiseta": "40",
+   "minutos": "45"
+  }
+ ],
  "golesL": [],
- "golesV": [],
+ "golesV": [
+  {
+   "carne": "60889",
+   "Nombre": "MATEO OLIVEIRA",
+   "minutos": "29",
+   "EnContra": "1"
+  },
+  {
+   "carne": "60889",
+   "Nombre": "MATEO OLIVEIRA",
+   "minutos": "42",
+   "EnContra": "1"
+  },
+  {
+   "carne": "61091",
+   "Nombre": "GERMAN AGUSTIN LEAL",
+   "minutos": "1",
+   "EnContra": "1"
+  },
+  {
+   "carne": "61091",
+   "Nombre": "GERMAN AGUSTIN LEAL",
+   "minutos": "32",
+   "EnContra": "1"
+  },
+  {
+   "carne": "63940",
+   "Nombre": "GERONIMO SPERANZA",
+   "minutos": "54",
+   "EnContra": "1"
+  },
+  {
+   "carne": "66598",
+   "Nombre": "SANTINO DURAND",
+   "minutos": "83",
+   "EnContra": "1"
+  },
+  {
+   "carne": "66600",
+   "Nombre": "AGUSTIN MARCHETTI",
+   "minutos": "45",
+   "EnContra": "1"
+  },
+  {
+   "carne": "67913",
+   "Nombre": "ISAIAS ANDRES MACEIRA",
+   "minutos": "69",
+   "EnContra": "1"
+  },
+  {
+   "carne": "67913",
+   "Nombre": "ISAIAS ANDRES MACEIRA",
+   "minutos": "73",
+   "EnContra": "1"
+  }
+ ],
  "expulsadosL": [],
  "expulsadosV": []
 }

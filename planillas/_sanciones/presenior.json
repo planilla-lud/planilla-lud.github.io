@@ -11438,5 +11438,18 @@
   "fechas": 3,
   "detalle": "F:3 - UR:0",
   "texto": "Art. 148 del C.P"
+ },
+ {
+  "tipo": "automatica",
+  "fecha": "2026-11-27",
+  "partido": "1033",
+  "serie": "DPSET",
+  "carne": "30916",
+  "nombre": "MATIAS LA CAVA",
+  "club": "LA CUEVA DEL LOBIZON",
+  "sancion": "SANCIÓN AUTOMÁTICA",
+  "fechas": 1,
+  "detalle": "F:1 - UR:0",
+  "texto": "Sanción generada automáticamente por expulsión en el partido"
  }
 ]

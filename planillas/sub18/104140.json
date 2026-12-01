@@ -4,7 +4,7 @@
  "serie": "18F",
  "fecha": 7,
  "fechaHora": "2026-11-29 15:30:00",
- "cancha": "COLEGIO ARETEIA",
+ "cancha": "()",
  "local": "DEP.de la C. ARETEIA BIMBULLY",
  "visitante": "PLAYA HONDA UNIVERSITARIO",
  "gl": 2,
@@ -17,9 +17,9 @@
   "categoria": "SUB 18 MASCULINO",
   "rueda": "3",
   "Divisional": "SUB18 CONFRATERNIDAD",
-  "Cancha": "COLEGIO ARETEIA",
-  "Fecha_Inicio": "2026-11-29 17:00:00",
-  "Fecha_fin": "2026-11-29 17:00:00",
+  "Cancha": "()",
+  "Fecha_Inicio": "2026-11-29 17:20:00",
+  "Fecha_fin": "2026-11-29 17:20:00",
   "Locatario": "DEP.de la C. ARETEIA BIMBULLY",
   "goles_locatario": "2",
   "puntos_locatario": "3",
@@ -29,12 +29,262 @@
   "walk_over": "0",
   "observaciones": null
  },
- "titularesL": [],
- "titularesV": [],
- "cambiosL": [],
- "cambiosV": [],
- "golesL": [],
+ "titularesL": [
+  {
+   "carne": "63416",
+   "Nombre": "FRANCO CELLA",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "61132",
+   "Nombre": "IAN FRANCO CAUTERUCCI",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "61308",
+   "Nombre": "DIEGO MARTIN EZQUERRA",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "59884",
+   "Nombre": "MATEO PASTORIN",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "63477",
+   "Nombre": "JUAN VICENTE AZEVEDO",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "64276",
+   "Nombre": "FELIPE NOCETTI",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "59881",
+   "Nombre": "FRANCO MARA",
+   "camiseta": "4",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "61406",
+   "Nombre": "TADEO CABRERA",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "59882",
+   "Nombre": "SANTIAGO MORE",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "58365",
+   "Nombre": "FEDERICO NAVARRO",
+   "camiseta": "80",
+   "Capitan": ""
+  },
+  {
+   "carne": "60705",
+   "Nombre": "THIAGO BAZAN",
+   "camiseta": "24",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "62544",
+   "Nombre": "ISMAEL SARASUA",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "62932",
+   "Nombre": "MARCIO EZEQUIEL SILVEIRA",
+   "camiseta": "37",
+   "Capitan": ""
+  },
+  {
+   "carne": "61717",
+   "Nombre": "JUAN MARTIN SAAVEDRA",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "61846",
+   "Nombre": "IGNACIO FERRARI",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "59716",
+   "Nombre": "JUAN MANUEL BORCA",
+   "camiseta": "7",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "62959",
+   "Nombre": "PIERO PISANO",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "63199",
+   "Nombre": "RAUL IVAN MAGALLANES",
+   "camiseta": "42",
+   "Capitan": ""
+  },
+  {
+   "carne": "62550",
+   "Nombre": "LORENZO GREIF",
+   "camiseta": "25",
+   "Capitan": ""
+  },
+  {
+   "carne": "62148",
+   "Nombre": "MARTIN VILLAAMIL",
+   "camiseta": "32",
+   "Capitan": ""
+  },
+  {
+   "carne": "66242",
+   "Nombre": "JUAN MANUEL RIVAS",
+   "camiseta": "50",
+   "Capitan": ""
+  },
+  {
+   "carne": "62565",
+   "Nombre": "LORENZO RODRIGUEZ",
+   "camiseta": "11",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "64276",
+   "Jug_Sale": "FELIPE NOCETTI",
+   "CarneEntra": "61408",
+   "Jug_Entra": "FACUNDO FERNANDO VEGA",
+   "camiseta": "30",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "58365",
+   "Jug_Sale": "FEDERICO NAVARRO",
+   "CarneEntra": "64271",
+   "Jug_Entra": "THIAGO OTERO",
+   "camiseta": "14",
+   "minutos": "19"
+  },
+  {
+   "CarneSale": "60705",
+   "Jug_Sale": "THIAGO BAZAN",
+   "CarneEntra": "57804",
+   "Jug_Entra": "MAXIMILIANO MALDONADO",
+   "camiseta": "88",
+   "minutos": "58"
+  },
+  {
+   "CarneSale": "59882",
+   "Jug_Sale": "SANTIAGO MORE",
+   "CarneEntra": "61352",
+   "Jug_Entra": "FACUNDO LEANDRO MARTIARENA",
+   "camiseta": "27",
+   "minutos": "55"
+  },
+  {
+   "CarneSale": "64276",
+   "Jug_Sale": "FELIPE NOCETTI",
+   "CarneEntra": "63541",
+   "Jug_Entra": "FACUNDO TILVE",
+   "camiseta": "47",
+   "minutos": "58"
+  },
+  {
+   "CarneSale": "63477",
+   "Jug_Sale": "JUAN VICENTE AZEVEDO",
+   "CarneEntra": "61405",
+   "Jug_Entra": "LUCIANO LUGO",
+   "camiseta": "14",
+   "minutos": "92"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "62550",
+   "Jug_Sale": "LORENZO GREIF",
+   "CarneEntra": "64497",
+   "Jug_Entra": "JUAN IGNACIO ZABALA",
+   "camiseta": "9",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "62959",
+   "Jug_Sale": "PIERO PISANO",
+   "CarneEntra": "62550",
+   "Jug_Entra": "LORENZO GREIF",
+   "camiseta": "25",
+   "minutos": "55"
+  },
+  {
+   "CarneSale": "61717",
+   "Jug_Sale": "JUAN MARTIN SAAVEDRA",
+   "CarneEntra": "57574",
+   "Jug_Entra": "BRUNO MACHADO",
+   "camiseta": "41",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "59716",
+   "Jug_Sale": "JUAN MANUEL BORCA",
+   "CarneEntra": "62959",
+   "Jug_Entra": "PIERO PISANO",
+   "camiseta": "5",
+   "minutos": "75"
+  },
+  {
+   "CarneSale": "63199",
+   "Jug_Sale": "RAUL IVAN MAGALLANES",
+   "CarneEntra": "67722",
+   "Jug_Entra": "PEDRO MASCARO",
+   "camiseta": "19",
+   "minutos": "80"
+  },
+  {
+   "CarneSale": "66242",
+   "Jug_Sale": "JUAN MANUEL RIVAS",
+   "CarneEntra": "59716",
+   "Jug_Entra": "JUAN MANUEL BORCA",
+   "camiseta": "7",
+   "minutos": "85"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "57804",
+   "Nombre": "MAXIMILIANO MALDONADO",
+   "minutos": "75",
+   "EnContra": "0"
+  },
+  {
+   "carne": "61405",
+   "Nombre": "LUCIANO LUGO",
+   "minutos": "92",
+   "EnContra": "0"
+  }
+ ],
  "golesV": [],
- "expulsadosL": [],
+ "expulsadosL": [
+  {
+   "Nombre": "TADEO CABRERA",
+   "observaciones": ""
+  }
+ ],
  "expulsadosV": []
 }

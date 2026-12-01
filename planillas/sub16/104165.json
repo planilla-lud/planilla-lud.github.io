@@ -1,0 +1,283 @@
+{
+ "id": "104165",
+ "categoria": "sub16",
+ "serie": "16O",
+ "fecha": 7,
+ "fechaHora": "2026-11-29 13:30:00",
+ "cancha": "PARQUE CUPRA - CLUB SEMINARIO",
+ "local": "CLUB SEMINARIO",
+ "visitante": "CLUB NAUTICO",
+ "gl": 1,
+ "gv": 5,
+ "detalle": {
+  "nro_partido": "307",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB 16 ",
+  "categoria": "SUB 16 MASCULINO",
+  "rueda": "3",
+  "Divisional": "SUB16 ORO",
+  "Cancha": "PARQUE CUPRA - CLUB SEMINARIO",
+  "Fecha_Inicio": "2026-11-29 15:30:00",
+  "Fecha_fin": "2026-11-29 15:30:00",
+  "Locatario": "CLUB SEMINARIO",
+  "goles_locatario": "1",
+  "puntos_locatario": "0",
+  "Visitante": "CLUB NAUTICO",
+  "goles_visitante": "5",
+  "puntos_visitante": "3",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "62569",
+   "Nombre": "MATIAS GABRIEL COLOMBO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "65112",
+   "Nombre": "JUAN MARTIN LALUZ",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "65165",
+   "Nombre": "FRANCO TAMBORINI",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "66450",
+   "Nombre": "GERONIMO PASEYRO",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "62626",
+   "Nombre": "ALFONSO MARQUISA",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "67353",
+   "Nombre": "JUAN MARTIN BIDEGAIN",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "65318",
+   "Nombre": "JUAN PEDRO DAMONTE",
+   "camiseta": "10",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "65365",
+   "Nombre": "JUAN VALENTI",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "65109",
+   "Nombre": "GONZALO ALEJANDRO CASSARINO",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "65111",
+   "Nombre": "FELIPE VIOLA",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "65173",
+   "Nombre": "ANTONIO XALAMBRI",
+   "camiseta": "11",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "61924",
+   "Nombre": "OCTAVIO ABBATE",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "66173",
+   "Nombre": "SANTIAGO AGUSTIN MARTINEZ RODRIGUEZ",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "64087",
+   "Nombre": "FELIPE PEÑASCO",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "67915",
+   "Nombre": "VICENTE ORTIZ",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "61921",
+   "Nombre": "VALENTIN FUENTES",
+   "camiseta": "27",
+   "Capitan": ""
+  },
+  {
+   "carne": "61916",
+   "Nombre": "FRANCISCO LUVIZIO",
+   "camiseta": "10",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "67924",
+   "Nombre": "MANUEL MUNIZ",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "66770",
+   "Nombre": "AMARO REY MEIRELLES",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "61922",
+   "Nombre": "JOAQUIN ESCUDERO",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "65635",
+   "Nombre": "MAURO BADANO",
+   "camiseta": "70",
+   "Capitan": ""
+  },
+  {
+   "carne": "66972",
+   "Nombre": "FEDERICO MARTIN TERZAGHI",
+   "camiseta": "19",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "65109",
+   "Jug_Sale": "GONZALO ALEJANDRO CASSARINO",
+   "CarneEntra": "67340",
+   "Jug_Entra": "LUCAS CANDIA",
+   "camiseta": "5",
+   "minutos": "50"
+  },
+  {
+   "CarneSale": "67353",
+   "Jug_Sale": "JUAN MARTIN BIDEGAIN",
+   "CarneEntra": "65109",
+   "Jug_Entra": "GONZALO ALEJANDRO CASSARINO",
+   "camiseta": "7",
+   "minutos": "56"
+  },
+  {
+   "CarneSale": "65365",
+   "Jug_Sale": "JUAN VALENTI",
+   "CarneEntra": "67353",
+   "Jug_Entra": "JUAN MARTIN BIDEGAIN",
+   "camiseta": "8",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "65165",
+   "Jug_Sale": "FRANCO TAMBORINI",
+   "CarneEntra": "65365",
+   "Jug_Entra": "JUAN VALENTI",
+   "camiseta": "6",
+   "minutos": "79"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "61921",
+   "Jug_Sale": "VALENTIN FUENTES",
+   "CarneEntra": "62393",
+   "Jug_Entra": "KALANI OLMEDO",
+   "camiseta": "11",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "66972",
+   "Jug_Sale": "FEDERICO MARTIN TERZAGHI",
+   "CarneEntra": "64759",
+   "Jug_Entra": "BAUTISTA DE MELLO",
+   "camiseta": "9",
+   "minutos": "50"
+  },
+  {
+   "CarneSale": "66173",
+   "Jug_Sale": "SANTIAGO AGUSTIN MARTINEZ RODRIGUEZ",
+   "CarneEntra": "61921",
+   "Jug_Entra": "VALENTIN FUENTES",
+   "camiseta": "27",
+   "minutos": "72"
+  },
+  {
+   "CarneSale": "66770",
+   "Jug_Sale": "AMARO REY MEIRELLES",
+   "CarneEntra": "66972",
+   "Jug_Entra": "FEDERICO MARTIN TERZAGHI",
+   "camiseta": "19",
+   "minutos": "76"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "65173",
+   "Nombre": "ANTONIO XALAMBRI",
+   "minutos": "9",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "61916",
+   "Nombre": "FRANCISCO LUVIZIO",
+   "minutos": "37",
+   "EnContra": "1"
+  },
+  {
+   "carne": "61922",
+   "Nombre": "JOAQUIN ESCUDERO",
+   "minutos": "80",
+   "EnContra": "1"
+  },
+  {
+   "carne": "64759",
+   "Nombre": "BAUTISTA DE MELLO",
+   "minutos": "71",
+   "EnContra": "1"
+  },
+  {
+   "carne": "64759",
+   "Nombre": "BAUTISTA DE MELLO",
+   "minutos": "78",
+   "EnContra": "1"
+  },
+  {
+   "carne": "65635",
+   "Nombre": "MAURO BADANO",
+   "minutos": "22",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [
+  {
+   "Nombre": "FELIPE VIOLA",
+   "observaciones": ""
+  }
+ ],
+ "expulsadosV": []
+}

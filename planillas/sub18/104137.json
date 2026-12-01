@@ -18,8 +18,8 @@
   "rueda": "3",
   "Divisional": "SUB18 CONFRATERNIDAD",
   "Cancha": "SAGRADA FAMILIA",
-  "Fecha_Inicio": "2026-11-29 17:00:00",
-  "Fecha_fin": "2026-11-29 17:00:00",
+  "Fecha_Inicio": "2026-11-29 17:30:00",
+  "Fecha_fin": "2026-11-29 17:30:00",
   "Locatario": "CLUB SOCIAL PIEDRAS BLANCAS",
   "goles_locatario": "2",
   "puntos_locatario": "1",
@@ -29,12 +29,245 @@
   "walk_over": "0",
   "observaciones": null
  },
- "titularesL": [],
- "titularesV": [],
- "cambiosL": [],
+ "titularesL": [
+  {
+   "carne": "66991",
+   "Nombre": "KEVIN EZEQUIEL CARDOZO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "68388",
+   "Nombre": "IÑAKI PEREIRA",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "66989",
+   "Nombre": "LAUTARO AGUSTIN CUADRO",
+   "camiseta": "24",
+   "Capitan": ""
+  },
+  {
+   "carne": "63346",
+   "Nombre": "DYLAN MARCEL MENDEZ",
+   "camiseta": "47",
+   "Capitan": ""
+  },
+  {
+   "carne": "66986",
+   "Nombre": "THIAGO NILMAR YEYE",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "65731",
+   "Nombre": "AARON BAUTISTA GUILLEN",
+   "camiseta": "8",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "68752",
+   "Nombre": "LUCAS MATEO LAITANO",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "68292",
+   "Nombre": "THIAGO NICOLAS SILVA",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "66988",
+   "Nombre": "SEBASTIAN NICOLAS BARRIOS",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "66982",
+   "Nombre": "SANTIAGO GONZALEZ",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "66984",
+   "Nombre": "CARLOS UMPIERREZ",
+   "camiseta": "9",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "63127",
+   "Nombre": "THIAGO MARTIN COITINHO",
+   "camiseta": "1",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "65858",
+   "Nombre": "DYLAN JOAQUIN PITTAMEGLIO",
+   "camiseta": "69",
+   "Capitan": ""
+  },
+  {
+   "carne": "68782",
+   "Nombre": "NICOLAS CAMPIONE",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "57690",
+   "Nombre": "JUAN PABLO ROCHE",
+   "camiseta": "99",
+   "Capitan": ""
+  },
+  {
+   "carne": "57929",
+   "Nombre": "JUAN MANUEL LAGO",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "57686",
+   "Nombre": "ALEJANDRO MELOGNO",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "60443",
+   "Nombre": "SANTINO ABBATE",
+   "camiseta": "82",
+   "Capitan": ""
+  },
+  {
+   "carne": "68980",
+   "Nombre": "TADEO MARRONE",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "62598",
+   "Nombre": "EMILIANO SOSA",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "60471",
+   "Nombre": "AGUSTIN APARICIO CABILLON",
+   "camiseta": "34",
+   "Capitan": ""
+  },
+  {
+   "carne": "62139",
+   "Nombre": "ALAN ADRIAN MAYES",
+   "camiseta": "4",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "66986",
+   "Jug_Sale": "THIAGO NILMAR YEYE",
+   "CarneEntra": "69023",
+   "Jug_Entra": "RODRIGO MARTIN NUÑEZ",
+   "camiseta": "4",
+   "minutos": "19"
+  },
+  {
+   "CarneSale": "66991",
+   "Jug_Sale": "KEVIN EZEQUIEL CARDOZO",
+   "CarneEntra": "66984",
+   "Jug_Entra": "CARLOS UMPIERREZ",
+   "camiseta": "12",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "66989",
+   "Jug_Sale": "LAUTARO AGUSTIN CUADRO",
+   "CarneEntra": "69060",
+   "Jug_Entra": "FACUNDO NAHUEL GONZALEZ",
+   "camiseta": "26",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "68388",
+   "Jug_Sale": "IÑAKI PEREIRA",
+   "CarneEntra": "69089",
+   "Jug_Entra": "SEBASTIAN ACOSTA",
+   "camiseta": "19",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "66988",
+   "Jug_Sale": "SEBASTIAN NICOLAS BARRIOS",
+   "CarneEntra": "65863",
+   "Jug_Entra": "ALEX SANTIAGO MIGUEZ",
+   "camiseta": "17",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "66982",
+   "Jug_Sale": "SANTIAGO GONZALEZ",
+   "CarneEntra": "64917",
+   "Jug_Entra": "BRUNO ARAUJO",
+   "camiseta": "14",
+   "minutos": "75"
+  },
+  {
+   "CarneSale": "65731",
+   "Jug_Sale": "AARON BAUTISTA GUILLEN",
+   "CarneEntra": "66989",
+   "Jug_Entra": "LAUTARO AGUSTIN CUADRO",
+   "camiseta": "21",
+   "minutos": "56"
+  },
+  {
+   "CarneSale": "66982",
+   "Jug_Sale": "SANTIAGO GONZALEZ",
+   "CarneEntra": "65731",
+   "Jug_Entra": "AARON BAUTISTA GUILLEN",
+   "camiseta": "8",
+   "minutos": "69"
+  },
+  {
+   "CarneSale": "63346",
+   "Jug_Sale": "DYLAN MARCEL MENDEZ",
+   "CarneEntra": "68388",
+   "Jug_Entra": "IÑAKI PEREIRA",
+   "camiseta": "20",
+   "minutos": "70"
+  }
+ ],
  "cambiosV": [],
- "golesL": [],
- "golesV": [],
+ "golesL": [
+  {
+   "carne": "64917",
+   "Nombre": "BRUNO ARAUJO",
+   "minutos": "5",
+   "EnContra": "0"
+  },
+  {
+   "carne": "68752",
+   "Nombre": "LUCAS MATEO LAITANO",
+   "minutos": "1",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "68980",
+   "Nombre": "TADEO MARRONE",
+   "minutos": "41",
+   "EnContra": "1"
+  },
+  {
+   "carne": "68980",
+   "Nombre": "TADEO MARRONE",
+   "minutos": "56",
+   "EnContra": "1"
+  }
+ ],
  "expulsadosL": [],
  "expulsadosV": []
 }

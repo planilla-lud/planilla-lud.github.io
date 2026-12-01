@@ -1,0 +1,280 @@
+{
+ "id": "104167",
+ "categoria": "sub16",
+ "serie": "16B",
+ "fecha": 7,
+ "fechaHora": "2026-11-29 13:30:00",
+ "cancha": "CLUB ALEMAN",
+ "local": "ALEMAN UNIVERSITARIO",
+ "visitante": "YAGUARI",
+ "gl": 1,
+ "gv": 4,
+ "detalle": {
+  "nro_partido": "361",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB 16 ",
+  "categoria": "SUB 16 MASCULINO",
+  "rueda": "3",
+  "Divisional": "SUB16 BRONCE",
+  "Cancha": "CLUB ALEMAN",
+  "Fecha_Inicio": "2026-11-29 15:00:00",
+  "Fecha_fin": "2026-11-29 15:00:00",
+  "Locatario": "ALEMAN UNIVERSITARIO",
+  "goles_locatario": "1",
+  "puntos_locatario": "0",
+  "Visitante": "YAGUARI",
+  "goles_visitante": "4",
+  "puntos_visitante": "3",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "64328",
+   "Nombre": "LORENZO BRUNO PEZZANI",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "66952",
+   "Nombre": "JOAKIM GELOS",
+   "camiseta": "99",
+   "Capitan": ""
+  },
+  {
+   "carne": "67403",
+   "Nombre": "JUSTINO ODDONE",
+   "camiseta": "69",
+   "Capitan": ""
+  },
+  {
+   "carne": "66949",
+   "Nombre": "JUAN BAUTISTA VELOSO",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "68772",
+   "Nombre": "SANTIAGO FELICETTI",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "66948",
+   "Nombre": "FACUNDO RADESCA",
+   "camiseta": "27",
+   "Capitan": ""
+  },
+  {
+   "carne": "60486",
+   "Nombre": "JUAN PEDRO ALVEZ",
+   "camiseta": "29",
+   "Capitan": ""
+  },
+  {
+   "carne": "62937",
+   "Nombre": "LEON PEDRO SCHILDE",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "65257",
+   "Nombre": "FACUNDO QUEIROLO",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "67410",
+   "Nombre": "JUAN ANDRES DELFINO",
+   "camiseta": "25",
+   "Capitan": ""
+  },
+  {
+   "carne": "65916",
+   "Nombre": "EMILIANO PUJADAS",
+   "camiseta": "66",
+   "Capitan": "(C)"
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "67886",
+   "Nombre": "GUILLERMO SILVA",
+   "camiseta": "77",
+   "Capitan": ""
+  },
+  {
+   "carne": "64571",
+   "Nombre": "ALFONSO CEBAS",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "64563",
+   "Nombre": "SANTIAGO CARIDE",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "64558",
+   "Nombre": "FRANCISCO BINAGUY",
+   "camiseta": "18",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "64559",
+   "Nombre": "MATEO BASILIO",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "64568",
+   "Nombre": "MATIAS GONZALEZ",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "68173",
+   "Nombre": "MATIAS ACOTA",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "69046",
+   "Nombre": "JUAN VERA",
+   "camiseta": "70",
+   "Capitan": ""
+  },
+  {
+   "carne": "64564",
+   "Nombre": "LUCAS GOLDBERG",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "66228",
+   "Nombre": "THOMAS GEPP",
+   "camiseta": "71",
+   "Capitan": ""
+  },
+  {
+   "carne": "64556",
+   "Nombre": "FEDERICO LEONCINI",
+   "camiseta": "9",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "67410",
+   "Jug_Sale": "JUAN ANDRES DELFINO",
+   "CarneEntra": "67405",
+   "Jug_Entra": "FACUNDO CAMILO MARTINEZ",
+   "camiseta": "15",
+   "minutos": "36"
+  },
+  {
+   "CarneSale": "68772",
+   "Jug_Sale": "SANTIAGO FELICETTI",
+   "CarneEntra": "66946",
+   "Jug_Entra": "FRANCISCO ARTECONA",
+   "camiseta": "35",
+   "minutos": "53"
+  },
+  {
+   "CarneSale": "66948",
+   "Jug_Sale": "FACUNDO RADESCA",
+   "CarneEntra": "67410",
+   "Jug_Entra": "JUAN ANDRES DELFINO",
+   "camiseta": "25",
+   "minutos": "72"
+  },
+  {
+   "CarneSale": "66952",
+   "Jug_Sale": "JOAKIM GELOS",
+   "CarneEntra": "66948",
+   "Jug_Entra": "FACUNDO RADESCA",
+   "camiseta": "27",
+   "minutos": "74"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "64571",
+   "Jug_Sale": "ALFONSO CEBAS",
+   "CarneEntra": "64557",
+   "Jug_Entra": "FRANCISCO MARTIN ASCHERI",
+   "camiseta": "82",
+   "minutos": "39"
+  },
+  {
+   "CarneSale": "67886",
+   "Jug_Sale": "GUILLERMO SILVA",
+   "CarneEntra": "68170",
+   "Jug_Entra": "MANUEL BRACHO",
+   "camiseta": "12",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "64556",
+   "Jug_Sale": "FEDERICO LEONCINI",
+   "CarneEntra": "64565",
+   "Jug_Entra": "SANTIAGO DI BELLO",
+   "camiseta": "15",
+   "minutos": "59"
+  },
+  {
+   "CarneSale": "64559",
+   "Jug_Sale": "MATEO BASILIO",
+   "CarneEntra": "64561",
+   "Jug_Entra": "EMILIANO BRIVA",
+   "camiseta": "4",
+   "minutos": "59"
+  },
+  {
+   "CarneSale": "68173",
+   "Jug_Sale": "MATIAS ACOTA",
+   "CarneEntra": "64570",
+   "Jug_Entra": "NICOLAS GARCIA",
+   "camiseta": "11",
+   "minutos": "59"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "68772",
+   "Nombre": "SANTIAGO FELICETTI",
+   "minutos": "46",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "64556",
+   "Nombre": "FEDERICO LEONCINI",
+   "minutos": "6",
+   "EnContra": "1"
+  },
+  {
+   "carne": "64564",
+   "Nombre": "LUCAS GOLDBERG",
+   "minutos": "28",
+   "EnContra": "1"
+  },
+  {
+   "carne": "64564",
+   "Nombre": "LUCAS GOLDBERG",
+   "minutos": "48",
+   "EnContra": "1"
+  },
+  {
+   "carne": "66228",
+   "Nombre": "THOMAS GEPP",
+   "minutos": "53",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

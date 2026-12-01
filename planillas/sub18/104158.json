@@ -1,0 +1,282 @@
+{
+ "id": "104158",
+ "categoria": "sub18",
+ "serie": "18O",
+ "fecha": 7,
+ "fechaHora": "2026-11-29 15:30:00",
+ "cancha": "PARQUE CUPRA - CLUB SEMINARIO",
+ "local": "CLUB SEMINARIO",
+ "visitante": "SAN JUAN BAUTISTA",
+ "gl": 4,
+ "gv": 0,
+ "detalle": {
+  "nro_partido": "372",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB 18 ",
+  "categoria": "SUB 18 MASCULINO",
+  "rueda": "3",
+  "Divisional": "SUB18 ORO",
+  "Cancha": "PARQUE CUPRA - CLUB SEMINARIO",
+  "Fecha_Inicio": "2026-11-29 17:15:00",
+  "Fecha_fin": "2026-11-29 17:15:00",
+  "Locatario": "CLUB SEMINARIO",
+  "goles_locatario": "4",
+  "puntos_locatario": "3",
+  "Visitante": "SAN JUAN BAUTISTA",
+  "goles_visitante": "0",
+  "puntos_visitante": "0",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "58598",
+   "Nombre": "NICOLAS MAZZILLI",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "59082",
+   "Nombre": "MARTIN JOSE DIAZ",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "63871",
+   "Nombre": "JUAN ANDRES DELGADO",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "57297",
+   "Nombre": "FACUNDO SAPELLO",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "62137",
+   "Nombre": "FRANCISCO BARROS",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "62030",
+   "Nombre": "FRANCO TORTEROLO",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "62948",
+   "Nombre": "JOAQUIN CAPPUCCIO",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "62946",
+   "Nombre": "MATIAS DOMINGUEZ",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "59080",
+   "Nombre": "MATIAS GOSSWEILER",
+   "camiseta": "10",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "60868",
+   "Nombre": "IGNACIO ANDRES LEGARRA",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "58599",
+   "Nombre": "FACUNDO MOSCA",
+   "camiseta": "9",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "64191",
+   "Nombre": "NICOLAS ANTONIO DE ARMAS",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "59257",
+   "Nombre": "MANUEL ARROYO",
+   "camiseta": "66",
+   "Capitan": ""
+  },
+  {
+   "carne": "62898",
+   "Nombre": "IGNACIO MELENDRE",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "57781",
+   "Nombre": "JUAN PEDRO LANARO",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "62670",
+   "Nombre": "LORENZO MONTERO",
+   "camiseta": "24",
+   "Capitan": ""
+  },
+  {
+   "carne": "61182",
+   "Nombre": "LUCAS CANOSA",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "62570",
+   "Nombre": "JUAN BERNARDO HERNANDEZ",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "58908",
+   "Nombre": "MANUEL PONS",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "61694",
+   "Nombre": "SANTIAGO RIOS",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "57785",
+   "Nombre": "JUAN CAPPELLINI",
+   "camiseta": "10",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "68684",
+   "Nombre": "IÑAKI IZUIBEJERES",
+   "camiseta": "25",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "62946",
+   "Jug_Sale": "MATIAS DOMINGUEZ",
+   "CarneEntra": "62166",
+   "Jug_Entra": "FELIPE AMARO LACASSY",
+   "camiseta": "13",
+   "minutos": "62"
+  },
+  {
+   "CarneSale": "60868",
+   "Jug_Sale": "IGNACIO ANDRES LEGARRA",
+   "CarneEntra": "63872",
+   "Jug_Entra": "MANUEL DE LA PEÑA",
+   "camiseta": "19",
+   "minutos": "66"
+  },
+  {
+   "CarneSale": "58599",
+   "Jug_Sale": "FACUNDO MOSCA",
+   "CarneEntra": "69183",
+   "Jug_Entra": "ANDRES ESIS",
+   "camiseta": "21",
+   "minutos": "72"
+  },
+  {
+   "CarneSale": "63871",
+   "Jug_Sale": "JUAN ANDRES DELGADO",
+   "CarneEntra": "60869",
+   "Jug_Entra": "AGUSTIN SANTAMARINA",
+   "camiseta": "14",
+   "minutos": "76"
+  },
+  {
+   "CarneSale": "62137",
+   "Jug_Sale": "FRANCISCO BARROS",
+   "CarneEntra": "59842",
+   "Jug_Entra": "BAUTISTA BARBOSA",
+   "camiseta": "16",
+   "minutos": "85"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "62670",
+   "Jug_Sale": "LORENZO MONTERO",
+   "CarneEntra": "57840",
+   "Jug_Entra": "DIEGO BIDEGAIN",
+   "camiseta": "20",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "62570",
+   "Jug_Sale": "JUAN BERNARDO HERNANDEZ",
+   "CarneEntra": "67801",
+   "Jug_Entra": "LORENZO SOBA",
+   "camiseta": "23",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "68684",
+   "Jug_Sale": "IÑAKI IZUIBEJERES",
+   "CarneEntra": "64874",
+   "Jug_Entra": "BRUNO NEBRIL",
+   "camiseta": "19",
+   "minutos": "80"
+  },
+  {
+   "CarneSale": "58908",
+   "Jug_Sale": "MANUEL PONS",
+   "CarneEntra": "64436",
+   "Jug_Entra": "FACUNDO FUENTES",
+   "camiseta": "17",
+   "minutos": "80"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "59080",
+   "Nombre": "MATIAS GOSSWEILER",
+   "minutos": "8",
+   "EnContra": "0"
+  },
+  {
+   "carne": "60868",
+   "Nombre": "IGNACIO ANDRES LEGARRA",
+   "minutos": "29",
+   "EnContra": "0"
+  },
+  {
+   "carne": "60868",
+   "Nombre": "IGNACIO ANDRES LEGARRA",
+   "minutos": "41",
+   "EnContra": "0"
+  },
+  {
+   "carne": "60868",
+   "Nombre": "IGNACIO ANDRES LEGARRA",
+   "minutos": "44",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [],
+ "expulsadosL": [],
+ "expulsadosV": [
+  {
+   "Nombre": "JUAN CAPPELLINI",
+   "observaciones": ""
+  },
+  {
+   "Nombre": "NICOLAS ANTONIO DE ARMAS",
+   "observaciones": ""
+  }
+ ]
+}

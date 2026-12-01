@@ -18,8 +18,8 @@
   "rueda": "3",
   "Divisional": "SUB18 AMISTAD",
   "Cancha": "SPORT 11",
-  "Fecha_Inicio": "2026-11-29 17:00:00",
-  "Fecha_fin": "2026-11-29 17:00:00",
+  "Fecha_Inicio": "2026-11-29 17:10:00",
+  "Fecha_fin": "2026-11-29 17:10:00",
   "Locatario": "ARQUITECTURA JRS.",
   "goles_locatario": "1",
   "puntos_locatario": "0",
@@ -29,12 +29,220 @@
   "walk_over": "0",
   "observaciones": null
  },
- "titularesL": [],
- "titularesV": [],
+ "titularesL": [
+  {
+   "carne": "66534",
+   "Nombre": "GONZALO MARTIN LLOVET",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "68957",
+   "Nombre": "SANTIAGO TRIAS",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "63154",
+   "Nombre": "FELIPE GARZINA",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "61802",
+   "Nombre": "MATEO ZOLESSI",
+   "camiseta": "8",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "63363",
+   "Nombre": "NICOLAS OTERO",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "56059",
+   "Nombre": "MARTIN REYES",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "68590",
+   "Nombre": "JERONIMO BOCCHI",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "66535",
+   "Nombre": "PABLO CAPUTI",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "60882",
+   "Nombre": "SANTIAGO PEREIRA",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "64584",
+   "Nombre": "MANUEL SUAREZ",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "60437",
+   "Nombre": "BRUNO ANDRES CASTILLO",
+   "camiseta": "31",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "60745",
+   "Nombre": "LUCIANO DELGADO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "62129",
+   "Nombre": "LUCAS GUTIERREZ",
+   "camiseta": "27",
+   "Capitan": ""
+  },
+  {
+   "carne": "59177",
+   "Nombre": "NICOLAS MARQUES",
+   "camiseta": "28",
+   "Capitan": ""
+  },
+  {
+   "carne": "62155",
+   "Nombre": "BENO QUARTARA",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "62404",
+   "Nombre": "FRANCO DEMICHELI",
+   "camiseta": "24",
+   "Capitan": ""
+  },
+  {
+   "carne": "59171",
+   "Nombre": "FRANCISCO BROCH",
+   "camiseta": "25",
+   "Capitan": ""
+  },
+  {
+   "carne": "67703",
+   "Nombre": "AGUSTIN NATTERO",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "63526",
+   "Nombre": "MATEO LABRADOR",
+   "camiseta": "12",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "61927",
+   "Nombre": "SANTIAGO BRUN",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "57868",
+   "Nombre": "LUCIANO VARELA",
+   "camiseta": "65",
+   "Capitan": ""
+  },
+  {
+   "carne": "59173",
+   "Nombre": "AGUSTIN NICOLAS GANDINI",
+   "camiseta": "21",
+   "Capitan": ""
+  }
+ ],
  "cambiosL": [],
  "cambiosV": [],
- "golesL": [],
- "golesV": [],
+ "golesL": [
+  {
+   "carne": "68590",
+   "Nombre": "JERONIMO BOCCHI",
+   "minutos": "12",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "57868",
+   "Nombre": "LUCIANO VARELA",
+   "minutos": "36",
+   "EnContra": "1"
+  },
+  {
+   "carne": "57868",
+   "Nombre": "LUCIANO VARELA",
+   "minutos": "57",
+   "EnContra": "1"
+  },
+  {
+   "carne": "57868",
+   "Nombre": "LUCIANO VARELA",
+   "minutos": "73",
+   "EnContra": "1"
+  },
+  {
+   "carne": "59171",
+   "Nombre": "FRANCISCO BROCH",
+   "minutos": "87",
+   "EnContra": "1"
+  },
+  {
+   "carne": "59173",
+   "Nombre": "AGUSTIN NICOLAS GANDINI",
+   "minutos": "63",
+   "EnContra": "1"
+  },
+  {
+   "carne": "59173",
+   "Nombre": "AGUSTIN NICOLAS GANDINI",
+   "minutos": "83",
+   "EnContra": "1"
+  },
+  {
+   "carne": "59173",
+   "Nombre": "AGUSTIN NICOLAS GANDINI",
+   "minutos": "76",
+   "EnContra": "1"
+  },
+  {
+   "carne": "59177",
+   "Nombre": "NICOLAS MARQUES",
+   "minutos": "45",
+   "EnContra": "1"
+  },
+  {
+   "carne": "59177",
+   "Nombre": "NICOLAS MARQUES",
+   "minutos": "80",
+   "EnContra": "1"
+  },
+  {
+   "carne": "61927",
+   "Nombre": "SANTIAGO BRUN",
+   "minutos": "88",
+   "EnContra": "1"
+  },
+  {
+   "carne": "67703",
+   "Nombre": "AGUSTIN NATTERO",
+   "minutos": "49",
+   "EnContra": "1"
+  }
+ ],
  "expulsadosL": [],
  "expulsadosV": []
 }

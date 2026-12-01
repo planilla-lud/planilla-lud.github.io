@@ -1,0 +1,276 @@
+{
+ "id": "104163",
+ "categoria": "sub16",
+ "serie": "16O",
+ "fecha": 7,
+ "fechaHora": "2026-11-29 13:30:00",
+ "cancha": "OLD CHRISTIANS CLUB",
+ "local": "OLD CHRISTIANS CLUB",
+ "visitante": "DLS CLUB",
+ "gl": 1,
+ "gv": 2,
+ "detalle": {
+  "nro_partido": "305",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB 16 ",
+  "categoria": "SUB 16 MASCULINO",
+  "rueda": "3",
+  "Divisional": "SUB16 ORO",
+  "Cancha": "OLD CHRISTIANS CLUB",
+  "Fecha_Inicio": "2026-11-29 15:20:00",
+  "Fecha_fin": "2026-11-29 15:20:00",
+  "Locatario": "OLD CHRISTIANS CLUB",
+  "goles_locatario": "1",
+  "puntos_locatario": "0",
+  "Visitante": "DLS CLUB",
+  "goles_visitante": "2",
+  "puntos_visitante": "3",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "61958",
+   "Nombre": "EUGENIO RESTANO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "65271",
+   "Nombre": "PEDRO JOSE LAPETINA",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "61959",
+   "Nombre": "JUAN IGNACIO RISSO",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "60379",
+   "Nombre": "JUAN FRANCISCO MILA",
+   "camiseta": "25",
+   "Capitan": ""
+  },
+  {
+   "carne": "62096",
+   "Nombre": "APARICIO SUAREZ",
+   "camiseta": "41",
+   "Capitan": ""
+  },
+  {
+   "carne": "62094",
+   "Nombre": "JUAN MARTIN MAGRI",
+   "camiseta": "5",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "65264",
+   "Nombre": "JUANCRUZ STORACE",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "68039",
+   "Nombre": "SANTINO BORRAZAS",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "62093",
+   "Nombre": "JUAN MANUEL BELLO",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "62091",
+   "Nombre": "ALEJO TELLERIA",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "63325",
+   "Nombre": "JUAN MIGUEL REGUSCI",
+   "camiseta": "29",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "61702",
+   "Nombre": "FRANCO MENDOZA",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "66730",
+   "Nombre": "MATIAS CATTINI",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "68734",
+   "Nombre": "FABIO LEONARDO DE ARMAS",
+   "camiseta": "40",
+   "Capitan": ""
+  },
+  {
+   "carne": "64058",
+   "Nombre": "EMILIANO ANTELO",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "64294",
+   "Nombre": "BENJAMIN ALVARO VILA",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "61947",
+   "Nombre": "TIZIANO GAMBAROTTA",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "61700",
+   "Nombre": "MATIAS GONZALEZ",
+   "camiseta": "21",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "67087",
+   "Nombre": "FELIPE PARDO",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "61699",
+   "Nombre": "MATIAS DELGADO",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "60631",
+   "Nombre": "EMILIANO PEREZ",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "60704",
+   "Nombre": "ALAN GABRIEL CHAPARRO",
+   "camiseta": "27",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "62091",
+   "Jug_Sale": "ALEJO TELLERIA",
+   "CarneEntra": "61957",
+   "Jug_Entra": "JUAN BAUTISTA MARTINEZ",
+   "camiseta": "19",
+   "minutos": "18"
+  },
+  {
+   "CarneSale": "62093",
+   "Jug_Sale": "JUAN MANUEL BELLO",
+   "CarneEntra": "65269",
+   "Jug_Entra": "TOMAS LUSSICH",
+   "camiseta": "13",
+   "minutos": "52"
+  },
+  {
+   "CarneSale": "63325",
+   "Jug_Sale": "JUAN MIGUEL REGUSCI",
+   "CarneEntra": "63326",
+   "Jug_Entra": "JOAQUIN MENAFRA",
+   "camiseta": "90",
+   "minutos": "59"
+  },
+  {
+   "CarneSale": "62096",
+   "Jug_Sale": "APARICIO SUAREZ",
+   "CarneEntra": "62854",
+   "Jug_Entra": "JUAN IGNACIO PIVEL",
+   "camiseta": "18",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "61959",
+   "Jug_Sale": "JUAN IGNACIO RISSO",
+   "CarneEntra": "62229",
+   "Jug_Entra": "FRANCISCO CARDOSO",
+   "camiseta": "14",
+   "minutos": "75"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "61700",
+   "Jug_Sale": "MATIAS GONZALEZ",
+   "CarneEntra": "62924",
+   "Jug_Entra": "SANTIAGO ALLIOT",
+   "camiseta": "5",
+   "minutos": "50"
+  },
+  {
+   "CarneSale": "66730",
+   "Jug_Sale": "MATIAS CATTINI",
+   "CarneEntra": "65473",
+   "Jug_Entra": "FACUNDO RODRIGUEZ",
+   "camiseta": "24",
+   "minutos": "50"
+  },
+  {
+   "CarneSale": "61699",
+   "Jug_Sale": "MATIAS DELGADO",
+   "CarneEntra": "67079",
+   "Jug_Entra": "THIAGO MELGAREJO",
+   "camiseta": "9",
+   "minutos": "50"
+  },
+  {
+   "CarneSale": "64058",
+   "Jug_Sale": "EMILIANO ANTELO",
+   "CarneEntra": "67873",
+   "Jug_Entra": "FIDEL ERNESTO REVELLO",
+   "camiseta": "43",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "67087",
+   "Jug_Sale": "FELIPE PARDO",
+   "CarneEntra": "66728",
+   "Jug_Entra": "GABRIEL SORIANO",
+   "camiseta": "13",
+   "minutos": "70"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "68039",
+   "Nombre": "SANTINO BORRAZAS",
+   "minutos": "45",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "60631",
+   "Nombre": "EMILIANO PEREZ",
+   "minutos": "42",
+   "EnContra": "1"
+  },
+  {
+   "carne": "60631",
+   "Nombre": "EMILIANO PEREZ",
+   "minutos": "73",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

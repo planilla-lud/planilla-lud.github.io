@@ -18,8 +18,8 @@
   "rueda": "3",
   "Divisional": "SUB18 PLATA",
   "Cancha": "COMPLEJO URUNDAY UNIVERSITARIO",
-  "Fecha_Inicio": "2026-11-29 17:00:00",
-  "Fecha_fin": "2026-11-29 17:00:00",
+  "Fecha_Inicio": "2026-11-29 17:25:00",
+  "Fecha_fin": "2026-11-29 17:25:00",
   "Locatario": "URUNDAY UNIVERSITARIO",
   "goles_locatario": "4",
   "puntos_locatario": "3",
@@ -29,12 +29,292 @@
   "walk_over": "0",
   "observaciones": null
  },
- "titularesL": [],
- "titularesV": [],
- "cambiosL": [],
- "cambiosV": [],
- "golesL": [],
- "golesV": [],
+ "titularesL": [
+  {
+   "carne": "61017",
+   "Nombre": "NAHUEL CRISTOBO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "67073",
+   "Nombre": "LUCAS EZEQUIEL SERPA",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "57245",
+   "Nombre": "AGUSTIN EMMANUEL TORIJA",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "60432",
+   "Nombre": "FELIPE CERONI",
+   "camiseta": "25",
+   "Capitan": ""
+  },
+  {
+   "carne": "62213",
+   "Nombre": "NICOLAS FERNANDEZ",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "67074",
+   "Nombre": "TOMÀS CENTURIÒN",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "68461",
+   "Nombre": "RENZO NAHUEL CEDRES",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "57240",
+   "Nombre": "IÑAKI AGUSTIN MUTUBERRIA",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "57237",
+   "Nombre": "ANGEL SEBASTIAN MARTINEZ",
+   "camiseta": "4",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "64611",
+   "Nombre": "FEDERICO PITA",
+   "camiseta": "33",
+   "Capitan": ""
+  },
+  {
+   "carne": "57583",
+   "Nombre": "KEVIN FACUNDO MAGURNO",
+   "camiseta": "21",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "58681",
+   "Nombre": "MARTIN TOMAS GARCIA GARCIA",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "64411",
+   "Nombre": "THIAGO ANGEL DUFRECHÙ",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "67877",
+   "Nombre": "FACUNDO RODRIGUEZ",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "67661",
+   "Nombre": "SANTIAGO SAUCO",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "58692",
+   "Nombre": "BENJAMIN SPOTURNO",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "60277",
+   "Nombre": "BRUNO FACELLO",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "60191",
+   "Nombre": "RENZO DIAZ",
+   "camiseta": "21",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "58695",
+   "Nombre": "AGUSTIN SANTOS",
+   "camiseta": "27",
+   "Capitan": ""
+  },
+  {
+   "carne": "60285",
+   "Nombre": "FELIPE AGUIRRE",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "66387",
+   "Nombre": "URIEL FEDERICO PERA",
+   "camiseta": "32",
+   "Capitan": ""
+  },
+  {
+   "carne": "65070",
+   "Nombre": "JUAN GERMAN DAVILA",
+   "camiseta": "28",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "68461",
+   "Jug_Sale": "RENZO NAHUEL CEDRES",
+   "CarneEntra": "68628",
+   "Jug_Entra": "JOAQUIN ISMAEL CARDOZO",
+   "camiseta": "11",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "57240",
+   "Jug_Sale": "IÑAKI AGUSTIN MUTUBERRIA",
+   "CarneEntra": "60681",
+   "Jug_Entra": "IGNACIO JOAQUIN FERNANDEZ",
+   "camiseta": "10",
+   "minutos": "68"
+  },
+  {
+   "CarneSale": "67074",
+   "Jug_Sale": "TOMÀS CENTURIÒN",
+   "CarneEntra": "62302",
+   "Jug_Entra": "JUAN IGNACIO CABALLERO",
+   "camiseta": "99",
+   "minutos": "68"
+  },
+  {
+   "CarneSale": "67073",
+   "Jug_Sale": "LUCAS EZEQUIEL SERPA",
+   "CarneEntra": "64467",
+   "Jug_Entra": "GUILLERMO SACCHI",
+   "camiseta": "14",
+   "minutos": "79"
+  },
+  {
+   "CarneSale": "62213",
+   "Jug_Sale": "NICOLAS FERNANDEZ",
+   "CarneEntra": "57580",
+   "Jug_Entra": "FELIPE MATTHEY",
+   "camiseta": "8",
+   "minutos": "74"
+  },
+  {
+   "CarneSale": "57583",
+   "Jug_Sale": "KEVIN FACUNDO MAGURNO",
+   "CarneEntra": "58261",
+   "Jug_Entra": "NICOLAS ACUÑA",
+   "camiseta": "22",
+   "minutos": "45"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "64411",
+   "Jug_Sale": "THIAGO ANGEL DUFRECHÙ",
+   "CarneEntra": "66812",
+   "Jug_Entra": "FELIPE LARREGUI",
+   "camiseta": "10",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "58692",
+   "Jug_Sale": "BENJAMIN SPOTURNO",
+   "CarneEntra": "65982",
+   "Jug_Entra": "JUAN VALENTINO BRINGA",
+   "camiseta": "4",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "60191",
+   "Jug_Sale": "RENZO DIAZ",
+   "CarneEntra": "67874",
+   "Jug_Entra": "EMILIANO RORIGUEZ",
+   "camiseta": "15",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "58695",
+   "Jug_Sale": "AGUSTIN SANTOS",
+   "CarneEntra": "61835",
+   "Jug_Entra": "MAXIMILIANO NUÑEZ",
+   "camiseta": "20",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "60277",
+   "Jug_Sale": "BRUNO FACELLO",
+   "CarneEntra": "64411",
+   "Jug_Entra": "THIAGO ANGEL DUFRECHÙ",
+   "camiseta": "8",
+   "minutos": "68"
+  },
+  {
+   "CarneSale": "67877",
+   "Jug_Sale": "FACUNDO RODRIGUEZ",
+   "CarneEntra": "58695",
+   "Jug_Entra": "AGUSTIN SANTOS",
+   "camiseta": "27",
+   "minutos": "68"
+  },
+  {
+   "CarneSale": "65070",
+   "Jug_Sale": "JUAN GERMAN DAVILA",
+   "CarneEntra": "60191",
+   "Jug_Entra": "RENZO DIAZ",
+   "camiseta": "21",
+   "minutos": "72"
+  },
+  {
+   "CarneSale": "67661",
+   "Jug_Sale": "SANTIAGO SAUCO",
+   "CarneEntra": "58692",
+   "Jug_Entra": "BENJAMIN SPOTURNO",
+   "camiseta": "6",
+   "minutos": "72"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "57240",
+   "Nombre": "IÑAKI AGUSTIN MUTUBERRIA",
+   "minutos": "55",
+   "EnContra": "0"
+  },
+  {
+   "carne": "57583",
+   "Nombre": "KEVIN FACUNDO MAGURNO",
+   "minutos": "8",
+   "EnContra": "0"
+  },
+  {
+   "carne": "60681",
+   "Nombre": "IGNACIO JOAQUIN FERNANDEZ",
+   "minutos": "90",
+   "EnContra": "0"
+  },
+  {
+   "carne": "68628",
+   "Nombre": "JOAQUIN ISMAEL CARDOZO",
+   "minutos": "87",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "66812",
+   "Nombre": "FELIPE LARREGUI",
+   "minutos": "75",
+   "EnContra": "1"
+  }
+ ],
  "expulsadosL": [],
  "expulsadosV": []
 }

@@ -18,8 +18,8 @@
   "rueda": "3",
   "Divisional": "SUB16 COMPETENCIA",
   "Cancha": "COMPLEJO LOS NOGALES",
-  "Fecha_Inicio": "2026-11-29 15:00:00",
-  "Fecha_fin": "2026-11-29 15:00:00",
+  "Fecha_Inicio": "2026-11-29 15:10:00",
+  "Fecha_fin": "2026-11-29 15:10:00",
   "Locatario": "NACIONAL UNIVERSITARIO",
   "goles_locatario": "10",
   "puntos_locatario": "3",
@@ -29,11 +29,272 @@
   "walk_over": "0",
   "observaciones": null
  },
- "titularesL": [],
- "titularesV": [],
- "cambiosL": [],
- "cambiosV": [],
- "golesL": [],
+ "titularesL": [
+  {
+   "carne": "64544",
+   "Nombre": "JOAQUIN SEBASTIAN MEDINA",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "69024",
+   "Nombre": "NAHUEL ORTIZ",
+   "camiseta": "44",
+   "Capitan": ""
+  },
+  {
+   "carne": "64534",
+   "Nombre": "JORDAN SANTIAGO BORBA",
+   "camiseta": "42",
+   "Capitan": ""
+  },
+  {
+   "carne": "64841",
+   "Nombre": "THIAGO DOMINGUEZ",
+   "camiseta": "67",
+   "Capitan": ""
+  },
+  {
+   "carne": "63362",
+   "Nombre": "TOMAS VALENTINO MARRONE",
+   "camiseta": "45",
+   "Capitan": ""
+  },
+  {
+   "carne": "64528",
+   "Nombre": "SANTIAGO COPATTI",
+   "camiseta": "43",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "62764",
+   "Nombre": "PATRICIO TADEO LARROSA",
+   "camiseta": "26",
+   "Capitan": ""
+  },
+  {
+   "carne": "67313",
+   "Nombre": "LAUTARO SALVARREY",
+   "camiseta": "66",
+   "Capitan": ""
+  },
+  {
+   "carne": "67314",
+   "Nombre": "SEBASTIAN FALERO",
+   "camiseta": "61",
+   "Capitan": ""
+  },
+  {
+   "carne": "69025",
+   "Nombre": "BRUNO MELIAN",
+   "camiseta": "57",
+   "Capitan": ""
+  },
+  {
+   "carne": "64496",
+   "Nombre": "NICOLAS MARTINEZ",
+   "camiseta": "15",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "65368",
+   "Nombre": "JUAN IGNACIO ROURE",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "62561",
+   "Nombre": "FACUNDO MOSCA",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "65110",
+   "Nombre": "IGNACIO DALLA",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "65108",
+   "Nombre": "JUSTINO OLASCOAGA",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "65096",
+   "Nombre": "MANUEL ELVERDIN",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "62553",
+   "Nombre": "FELIPE GOSLINO",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "62558",
+   "Nombre": "FELIPE PEREZ",
+   "camiseta": "5",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "65169",
+   "Nombre": "FACUNDO ESTRAGO",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "62556",
+   "Nombre": "FACUNDO LUCERO",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "62575",
+   "Nombre": "MATIAS ROBOTTI",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "62566",
+   "Nombre": "ALFONSO LORENZO",
+   "camiseta": "9",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "69024",
+   "Jug_Sale": "NAHUEL ORTIZ",
+   "CarneEntra": "65250",
+   "Jug_Entra": "MARIANO ESTRELLA",
+   "camiseta": "56",
+   "minutos": "51"
+  },
+  {
+   "CarneSale": "69025",
+   "Jug_Sale": "BRUNO MELIAN",
+   "CarneEntra": "60538",
+   "Jug_Entra": "RODRIGO BIANCO",
+   "camiseta": "63",
+   "minutos": "63"
+  },
+  {
+   "CarneSale": "62764",
+   "Jug_Sale": "PATRICIO TADEO LARROSA",
+   "CarneEntra": "60542",
+   "Jug_Entra": "ALEJO BALESTRA",
+   "camiseta": "30",
+   "minutos": "66"
+  },
+  {
+   "CarneSale": "67313",
+   "Jug_Sale": "LAUTARO SALVARREY",
+   "CarneEntra": "65792",
+   "Jug_Entra": "JOAQUIN NICOLAS RECAETA",
+   "camiseta": "4",
+   "minutos": "66"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "62566",
+   "Jug_Sale": "ALFONSO LORENZO",
+   "CarneEntra": "61582",
+   "Jug_Entra": "JUSTINO MUNYO",
+   "camiseta": "19",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "62553",
+   "Jug_Sale": "FELIPE GOSLINO",
+   "CarneEntra": "65167",
+   "Jug_Entra": "JUAN MIGUEL COBAS",
+   "camiseta": "21",
+   "minutos": "49"
+  },
+  {
+   "CarneSale": "65108",
+   "Jug_Sale": "JUSTINO OLASCOAGA",
+   "CarneEntra": "65110",
+   "Jug_Entra": "IGNACIO DALLA",
+   "camiseta": "2",
+   "minutos": "55"
+  },
+  {
+   "CarneSale": "65169",
+   "Jug_Sale": "FACUNDO ESTRAGO",
+   "CarneEntra": "68693",
+   "Jug_Entra": "JUAN PEDRO COBAS",
+   "camiseta": "14",
+   "minutos": "66"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "62764",
+   "Nombre": "PATRICIO TADEO LARROSA",
+   "minutos": "57",
+   "EnContra": "0"
+  },
+  {
+   "carne": "63362",
+   "Nombre": "TOMAS VALENTINO MARRONE",
+   "minutos": "43",
+   "EnContra": "0"
+  },
+  {
+   "carne": "64528",
+   "Nombre": "SANTIAGO COPATTI",
+   "minutos": "40",
+   "EnContra": "0"
+  },
+  {
+   "carne": "64528",
+   "Nombre": "SANTIAGO COPATTI",
+   "minutos": "41",
+   "EnContra": "0"
+  },
+  {
+   "carne": "67313",
+   "Nombre": "LAUTARO SALVARREY",
+   "minutos": "29",
+   "EnContra": "0"
+  },
+  {
+   "carne": "67313",
+   "Nombre": "LAUTARO SALVARREY",
+   "minutos": "32",
+   "EnContra": "0"
+  },
+  {
+   "carne": "67313",
+   "Nombre": "LAUTARO SALVARREY",
+   "minutos": "64",
+   "EnContra": "0"
+  },
+  {
+   "carne": "67313",
+   "Nombre": "LAUTARO SALVARREY",
+   "minutos": "65",
+   "EnContra": "0"
+  },
+  {
+   "carne": "67314",
+   "Nombre": "SEBASTIAN FALERO",
+   "minutos": "51",
+   "EnContra": "0"
+  },
+  {
+   "carne": "69025",
+   "Nombre": "BRUNO MELIAN",
+   "minutos": "55",
+   "EnContra": "0"
+  }
+ ],
  "golesV": [],
  "expulsadosL": [],
  "expulsadosV": []

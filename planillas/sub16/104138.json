@@ -18,8 +18,8 @@
   "rueda": "3",
   "Divisional": "SUB16 PLATA",
   "Cancha": "CIUDAD DEPORTIVA LS",
-  "Fecha_Inicio": "2026-11-29 15:00:00",
-  "Fecha_fin": "2026-11-29 15:00:00",
+  "Fecha_Inicio": "2026-11-29 15:20:00",
+  "Fecha_fin": "2026-11-29 15:20:00",
   "Locatario": "DEPORTIVO LS UNIVERSITARIO",
   "goles_locatario": "1",
   "puntos_locatario": "0",
@@ -29,12 +29,307 @@
   "walk_over": "0",
   "observaciones": null
  },
- "titularesL": [],
- "titularesV": [],
- "cambiosL": [],
- "cambiosV": [],
- "golesL": [],
- "golesV": [],
- "expulsadosL": [],
+ "titularesL": [
+  {
+   "carne": "60380",
+   "Nombre": "MANUEL FERNANDEZ",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "62926",
+   "Nombre": "DIEGO GUIRADO",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "62922",
+   "Nombre": "JUAN MANUEL PEREYRA",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "67871",
+   "Nombre": "MATEO EZEQUIEL PAGUA",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "64297",
+   "Nombre": "LUCA MATEO ARDID",
+   "camiseta": "80",
+   "Capitan": ""
+  },
+  {
+   "carne": "64303",
+   "Nombre": "MATIAS OLARAN",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "66881",
+   "Nombre": "EMILIANO NELSON MOISES",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "64314",
+   "Nombre": "SANTIAGO MANUEL RODRIGUEZ",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "69152",
+   "Nombre": "RUBEN FELIPE GURIDI",
+   "camiseta": "27",
+   "Capitan": ""
+  },
+  {
+   "carne": "63049",
+   "Nombre": "EMILIANO MACIEL",
+   "camiseta": "26",
+   "Capitan": ""
+  },
+  {
+   "carne": "61544",
+   "Nombre": "SANTINO CASTELLI",
+   "camiseta": "16",
+   "Capitan": "(C)"
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "65090",
+   "Nombre": "SANTINO BERRUETA",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "65089",
+   "Nombre": "IGNACIO VARELA",
+   "camiseta": "4",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "65553",
+   "Nombre": "FEDERICO SURRA",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "63376",
+   "Nombre": "JOAQUIN BUSTOS",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "65524",
+   "Nombre": "FRANCO TOMAS NUÑEZ",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "62878",
+   "Nombre": "SANTIAGO TORRES",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "62895",
+   "Nombre": "ALEK MOURADIAN",
+   "camiseta": "0",
+   "Capitan": ""
+  },
+  {
+   "carne": "63557",
+   "Nombre": "MANUEL CANTERA",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "65521",
+   "Nombre": "MAXIMO CAL",
+   "camiseta": "27",
+   "Capitan": ""
+  },
+  {
+   "carne": "65086",
+   "Nombre": "JUAN MANUEL FERNANDEZ",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "65087",
+   "Nombre": "GUILLERMO CACERES",
+   "camiseta": "19",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "66881",
+   "Jug_Sale": "EMILIANO NELSON MOISES",
+   "CarneEntra": "62893",
+   "Jug_Entra": "AGUSTIN FERNANDEZ",
+   "camiseta": "20",
+   "minutos": "25"
+  },
+  {
+   "CarneSale": "63049",
+   "Jug_Sale": "EMILIANO MACIEL",
+   "CarneEntra": "66426",
+   "Jug_Entra": "LUCAS ROSA",
+   "camiseta": "3",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "69152",
+   "Jug_Sale": "RUBEN FELIPE GURIDI",
+   "CarneEntra": "64052",
+   "Jug_Entra": "NICOLAS VALENTINO IFRAN",
+   "camiseta": "22",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "67871",
+   "Jug_Sale": "MATEO EZEQUIEL PAGUA",
+   "CarneEntra": "67651",
+   "Jug_Entra": "BENJAMIN TRICOTTI",
+   "camiseta": "21",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "62926",
+   "Jug_Sale": "DIEGO GUIRADO",
+   "CarneEntra": "65352",
+   "Jug_Entra": "FELIPE GEREZ",
+   "camiseta": "11",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "64314",
+   "Jug_Sale": "SANTIAGO MANUEL RODRIGUEZ",
+   "CarneEntra": "67868",
+   "Jug_Entra": "SANTIAGO MORAES",
+   "camiseta": "30",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "62926",
+   "Jug_Sale": "DIEGO GUIRADO",
+   "CarneEntra": "67871",
+   "Jug_Entra": "MATEO EZEQUIEL PAGUA",
+   "camiseta": "17",
+   "minutos": "73"
+  },
+  {
+   "CarneSale": "64297",
+   "Jug_Sale": "LUCA MATEO ARDID",
+   "CarneEntra": "62926",
+   "Jug_Entra": "DIEGO GUIRADO",
+   "camiseta": "10",
+   "minutos": "73"
+  },
+  {
+   "CarneSale": "64303",
+   "Jug_Sale": "MATIAS OLARAN",
+   "CarneEntra": "69152",
+   "Jug_Entra": "RUBEN FELIPE GURIDI",
+   "camiseta": "27",
+   "minutos": "73"
+  },
+  {
+   "CarneSale": "65352",
+   "Jug_Sale": "FELIPE GEREZ",
+   "CarneEntra": "63049",
+   "Jug_Entra": "EMILIANO MACIEL",
+   "camiseta": "26",
+   "minutos": "75"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "65087",
+   "Jug_Sale": "GUILLERMO CACERES",
+   "CarneEntra": "67911",
+   "Jug_Entra": "JUAN BAUTISTA SCOTTI",
+   "camiseta": "18",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "65521",
+   "Jug_Sale": "MAXIMO CAL",
+   "CarneEntra": "65088",
+   "Jug_Entra": "JUAN IGNACIO FONSECA",
+   "camiseta": "5",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "65524",
+   "Jug_Sale": "FRANCO TOMAS NUÑEZ",
+   "CarneEntra": "65521",
+   "Jug_Entra": "MAXIMO CAL",
+   "camiseta": "27",
+   "minutos": "56"
+  },
+  {
+   "CarneSale": "65089",
+   "Jug_Sale": "IGNACIO VARELA",
+   "CarneEntra": "65087",
+   "Jug_Entra": "GUILLERMO CACERES",
+   "camiseta": "19",
+   "minutos": "64"
+  },
+  {
+   "CarneSale": "65086",
+   "Jug_Sale": "JUAN MANUEL FERNANDEZ",
+   "CarneEntra": "65089",
+   "Jug_Entra": "IGNACIO VARELA",
+   "camiseta": "4",
+   "minutos": "77"
+  },
+  {
+   "CarneSale": "63376",
+   "Jug_Sale": "JOAQUIN BUSTOS",
+   "CarneEntra": "65524",
+   "Jug_Entra": "FRANCO TOMAS NUÑEZ",
+   "camiseta": "11",
+   "minutos": "78"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "62926",
+   "Nombre": "DIEGO GUIRADO",
+   "minutos": "15",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "62878",
+   "Nombre": "SANTIAGO TORRES",
+   "minutos": "82",
+   "EnContra": "1"
+  },
+  {
+   "carne": "63376",
+   "Nombre": "JOAQUIN BUSTOS",
+   "minutos": "65",
+   "EnContra": "1"
+  },
+  {
+   "carne": "63376",
+   "Nombre": "JOAQUIN BUSTOS",
+   "minutos": "72",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [
+  {
+   "Nombre": "JUAN MANUEL PEREYRA",
+   "observaciones": ""
+  }
+ ],
  "expulsadosV": []
 }

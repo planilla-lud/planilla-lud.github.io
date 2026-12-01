@@ -1,0 +1,265 @@
+{
+ "id": "104175",
+ "categoria": "sub16",
+ "serie": "16C",
+ "fecha": 7,
+ "fechaHora": "2026-11-29 13:30:00",
+ "cancha": "CAM. DEP. ASOC. HEBRAICA Y MAC",
+ "local": "HEBRAICA UNIVERSITARIO",
+ "visitante": "A.E.B.U",
+ "gl": 2,
+ "gv": 1,
+ "detalle": {
+  "nro_partido": "390",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB 16 ",
+  "categoria": "SUB 16 MASCULINO",
+  "rueda": "3",
+  "Divisional": "SUB16 COMPETENCIA",
+  "Cancha": "CAM. DEP. ASOC. HEBRAICA Y MAC",
+  "Fecha_Inicio": "2026-11-29 15:15:00",
+  "Fecha_fin": "2026-11-29 15:15:00",
+  "Locatario": "HEBRAICA UNIVERSITARIO",
+  "goles_locatario": "2",
+  "puntos_locatario": "3",
+  "Visitante": "A.E.B.U",
+  "goles_visitante": "1",
+  "puntos_visitante": "0",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "68271",
+   "Nombre": "EMILIANO KLEIMAN",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "69109",
+   "Nombre": "ILAN PROBST",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "67220",
+   "Nombre": "FERNANDO TROSTCHANSKY",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "68219",
+   "Nombre": "FELIPE VALENTIN CANIAS",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "63970",
+   "Nombre": "TOBIAS EIDELMAN",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "66959",
+   "Nombre": "MATIAS RODY ALBOJER",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "65326",
+   "Nombre": "TOMAS PIVEN",
+   "camiseta": "27",
+   "Capitan": ""
+  },
+  {
+   "carne": "64454",
+   "Nombre": "JUAN BENDELMAN",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "62775",
+   "Nombre": "ALAN BARILAS",
+   "camiseta": "10",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "66922",
+   "Nombre": "ALAN BENCHOA",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "65775",
+   "Nombre": "FACUNDO KOLENDER",
+   "camiseta": "17",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "65140",
+   "Nombre": "JOAQUIN REVELLO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "65128",
+   "Nombre": "RONALD CASTELLON",
+   "camiseta": "2",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "67229",
+   "Nombre": "VALENTIN CABRERA",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "67734",
+   "Nombre": "BENJAMIN PAIS",
+   "camiseta": "33",
+   "Capitan": ""
+  },
+  {
+   "carne": "68881",
+   "Nombre": "MARTIN GOMEZ",
+   "camiseta": "67",
+   "Capitan": ""
+  },
+  {
+   "carne": "67231",
+   "Nombre": "CAMILO MARTIN PEREZ",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "67733",
+   "Nombre": "ALEJANDRO MARRERO",
+   "camiseta": "80",
+   "Capitan": ""
+  },
+  {
+   "carne": "65133",
+   "Nombre": "MARCO STEFANO FERRANTY",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "68025",
+   "Nombre": "JAHAZIEL ANDRES GALANTON",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "67228",
+   "Nombre": "THIAGO PEREZ",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "68641",
+   "Nombre": "BENICIO CAYAFFA",
+   "camiseta": "13",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "64454",
+   "Jug_Sale": "JUAN BENDELMAN",
+   "CarneEntra": "66923",
+   "Jug_Entra": "SANTIAGO CHEBI",
+   "camiseta": "3",
+   "minutos": "69"
+  },
+  {
+   "CarneSale": "63970",
+   "Jug_Sale": "TOBIAS EIDELMAN",
+   "CarneEntra": "66960",
+   "Jug_Entra": "FEDERICO GYURCSEK",
+   "camiseta": "80",
+   "minutos": "72"
+  },
+  {
+   "CarneSale": "62775",
+   "Jug_Sale": "ALAN BARILAS",
+   "CarneEntra": "66920",
+   "Jug_Entra": "BENJAMIN KOPEL",
+   "camiseta": "4",
+   "minutos": "75"
+  },
+  {
+   "CarneSale": "66922",
+   "Jug_Sale": "ALAN BENCHOA",
+   "CarneEntra": "66955",
+   "Jug_Entra": "THIAGO BERENSTEIN",
+   "camiseta": "13",
+   "minutos": "77"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "67231",
+   "Jug_Sale": "CAMILO MARTIN PEREZ",
+   "CarneEntra": "65139",
+   "Jug_Entra": "DANIEL ANTONIO LEYVA",
+   "camiseta": "30",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "65128",
+   "Jug_Sale": "RONALD CASTELLON",
+   "CarneEntra": "65135",
+   "Jug_Entra": "TIAGO REY",
+   "camiseta": "11",
+   "minutos": "57"
+  },
+  {
+   "CarneSale": "65133",
+   "Jug_Sale": "MARCO STEFANO FERRANTY",
+   "CarneEntra": "65420",
+   "Jug_Entra": "CONSTANTINO CABRERA",
+   "camiseta": "10",
+   "minutos": "57"
+  },
+  {
+   "CarneSale": "67734",
+   "Jug_Sale": "BENJAMIN PAIS",
+   "CarneEntra": "67290",
+   "Jug_Entra": "DIEGO FERNANDO NICOLENCO",
+   "camiseta": "16",
+   "minutos": "76"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "66922",
+   "Nombre": "ALAN BENCHOA",
+   "minutos": "31",
+   "EnContra": "0"
+  },
+  {
+   "carne": "66922",
+   "Nombre": "ALAN BENCHOA",
+   "minutos": "75",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "68641",
+   "Nombre": "BENICIO CAYAFFA",
+   "minutos": "81",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [
+  {
+   "Nombre": "FERNANDO TROSTCHANSKY",
+   "observaciones": ""
+  }
+ ],
+ "expulsadosV": []
+}

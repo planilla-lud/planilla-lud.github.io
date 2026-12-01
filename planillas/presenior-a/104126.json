@@ -18,8 +18,8 @@
   "rueda": "2",
   "Divisional": "PRESENIOR \"A\" TITULO",
   "Cancha": "COM. DEP. CLUB TROUVILLE",
-  "Fecha_Inicio": "2026-11-28 10:30:00",
-  "Fecha_fin": "2026-11-28 10:30:00",
+  "Fecha_Inicio": "2026-11-28 11:00:00",
+  "Fecha_fin": "2026-11-28 11:00:00",
   "Locatario": "NACIONAL UNIVERSITARIO",
   "goles_locatario": "0",
   "puntos_locatario": "0",
@@ -29,12 +29,275 @@
   "walk_over": "0",
   "observaciones": null
  },
- "titularesL": [],
- "titularesV": [],
- "cambiosL": [],
- "cambiosV": [],
+ "titularesL": [
+  {
+   "carne": "53628",
+   "Nombre": "BRUNO DAVID GONZALEZ",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "30056",
+   "Nombre": "DIEGO JUAN REQUENA",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "30102",
+   "Nombre": "MATHIAS SEGREDO",
+   "camiseta": "24",
+   "Capitan": ""
+  },
+  {
+   "carne": "36051",
+   "Nombre": "GONZALO PEREZ",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "31298",
+   "Nombre": "SANTIAGO OMAR TORIJA",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "27674",
+   "Nombre": "MARTIN GIRALDI",
+   "camiseta": "4",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "17299",
+   "Nombre": "JOSE PEDRO CARZOLIO",
+   "camiseta": "31",
+   "Capitan": ""
+  },
+  {
+   "carne": "31286",
+   "Nombre": "GONZALO CASANOVA",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "31833",
+   "Nombre": "JUAN MARTIN COURTOISIE",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "27583",
+   "Nombre": "ESTEBAN DAVID ZAPATA",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "34504",
+   "Nombre": "JUAN SEBASTIAN DINI",
+   "camiseta": "25",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "22548",
+   "Nombre": "FRANCISCO MARIA BOSCH",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "21266",
+   "Nombre": "JUAN MARTIN TERRA",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "26389",
+   "Nombre": "MARTIN JOSE DONAGARAY",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "26390",
+   "Nombre": "ROBERTO MATIAS GIMENEZ",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "26591",
+   "Nombre": "FELIPE DE SANTIAGO",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "32038",
+   "Nombre": "LUCAS MARIA GARCIA",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "36432",
+   "Nombre": "ALBERTO FELIZ INCIARTE",
+   "camiseta": "23",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "28292",
+   "Nombre": "FRANCISCO CEA",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "49522",
+   "Nombre": "MATEO PEREIRA",
+   "camiseta": "94",
+   "Capitan": ""
+  },
+  {
+   "carne": "26972",
+   "Nombre": "JUAN MANUEL MUSETTI",
+   "camiseta": "99",
+   "Capitan": ""
+  },
+  {
+   "carne": "29955",
+   "Nombre": "NICOLAS CASAROTTI",
+   "camiseta": "9",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "30056",
+   "Jug_Sale": "DIEGO JUAN REQUENA",
+   "CarneEntra": "27656",
+   "Jug_Entra": "NICOLAS ALEJANDRO MEYER",
+   "camiseta": "18",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "17299",
+   "Jug_Sale": "JOSE PEDRO CARZOLIO",
+   "CarneEntra": "32437",
+   "Jug_Entra": "EMILIANO MARQUES",
+   "camiseta": "3",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "31286",
+   "Jug_Sale": "GONZALO CASANOVA",
+   "CarneEntra": "36099",
+   "Jug_Entra": "EZEQUIEL ROJAS",
+   "camiseta": "19",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "30102",
+   "Jug_Sale": "MATHIAS SEGREDO",
+   "CarneEntra": "18767",
+   "Jug_Entra": "JUAN PABLO SANCHEZ",
+   "camiseta": "10",
+   "minutos": "75"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "21266",
+   "Jug_Sale": "JUAN MARTIN TERRA",
+   "CarneEntra": "26980",
+   "Jug_Entra": "SANTIAGO NIELS SHAW",
+   "camiseta": "6",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "28292",
+   "Jug_Sale": "FRANCISCO CEA",
+   "CarneEntra": "25060",
+   "Jug_Entra": "NICOLAS RUEDA",
+   "camiseta": "8",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "26591",
+   "Jug_Sale": "FELIPE DE SANTIAGO",
+   "CarneEntra": "31896",
+   "Jug_Entra": "ALFONSO GUZMAN GALLO",
+   "camiseta": "18",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "32038",
+   "Jug_Sale": "LUCAS MARIA GARCIA",
+   "CarneEntra": "26395",
+   "Jug_Entra": "SANTIAGO JOSE DE HAEDO",
+   "camiseta": "5",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "49522",
+   "Jug_Sale": "MATEO PEREIRA",
+   "CarneEntra": "27541",
+   "Jug_Entra": "GERMAN JOSE ALBANELL",
+   "camiseta": "13",
+   "minutos": "72"
+  },
+  {
+   "CarneSale": "26972",
+   "Jug_Sale": "JUAN MANUEL MUSETTI",
+   "CarneEntra": "31088",
+   "Jug_Entra": "ELBIO MARIA FERNANDEZ",
+   "camiseta": "32",
+   "minutos": "80"
+  },
+  {
+   "CarneSale": "36432",
+   "Jug_Sale": "ALBERTO FELIZ INCIARTE",
+   "CarneEntra": "33900",
+   "Jug_Entra": "SANTIAGO ARANCIBIA",
+   "camiseta": "14",
+   "minutos": "80"
+  },
+  {
+   "CarneSale": "26390",
+   "Jug_Sale": "ROBERTO MATIAS GIMENEZ",
+   "CarneEntra": "34613",
+   "Jug_Entra": "DIEGO MARIA CROSA",
+   "camiseta": "15",
+   "minutos": "80"
+  }
+ ],
  "golesL": [],
- "golesV": [],
+ "golesV": [
+  {
+   "carne": "26972",
+   "Nombre": "JUAN MANUEL MUSETTI",
+   "minutos": "78",
+   "EnContra": "1"
+  },
+  {
+   "carne": "28292",
+   "Nombre": "FRANCISCO CEA",
+   "minutos": "2",
+   "EnContra": "1"
+  },
+  {
+   "carne": "29955",
+   "Nombre": "NICOLAS CASAROTTI",
+   "minutos": "47",
+   "EnContra": "1"
+  },
+  {
+   "carne": "29955",
+   "Nombre": "NICOLAS CASAROTTI",
+   "minutos": "67",
+   "EnContra": "1"
+  },
+  {
+   "carne": "31896",
+   "Nombre": "ALFONSO GUZMAN GALLO",
+   "minutos": "53",
+   "EnContra": "1"
+  }
+ ],
  "expulsadosL": [],
  "expulsadosV": []
 }

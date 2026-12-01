@@ -7,69 +7,6 @@
   "visitante": "COLEGIO SANTA ELENA"
  },
  {
-  "serie": "16C",
-  "fechaHora": "2026-11-26 19:00:00",
-  "cancha": "SCUOLA ITALIANA",
-  "local": "SCUOLA PALERMO",
-  "visitante": "NAUTICO CARRASCO Y PUNTA GORDA"
- },
- {
-  "serie": "16O",
-  "fechaHora": "2026-11-29 12:45:00",
-  "cancha": "COMPLEJO WOODLANDS SCHOOL",
-  "local": "OLD WOODLANDS CLUB",
-  "visitante": "OLD BRENDANS CLUB"
- },
- {
-  "serie": "16O",
-  "fechaHora": "2026-11-29 13:30:00",
-  "cancha": "PARQUE CUPRA - CLUB SEMINARIO",
-  "local": "CLUB SEMINARIO",
-  "visitante": "CLUB NAUTICO"
- },
- {
-  "serie": "16O",
-  "fechaHora": "2026-11-29 13:30:00",
-  "cancha": "OLD CHRISTIANS CLUB",
-  "local": "OLD CHRISTIANS CLUB",
-  "visitante": "DLS CLUB"
- },
- {
-  "serie": "16P",
-  "fechaHora": "2026-11-29 13:30:00",
-  "cancha": "ELF (LICEO FRANCES)",
-  "local": "E.L.F.",
-  "visitante": "DEPORTIVO MORON"
- },
- {
-  "serie": "16B",
-  "fechaHora": "2026-11-29 13:30:00",
-  "cancha": "LA MENNAIS",
-  "local": "J.M.L.M",
-  "visitante": "PELOTA AL MEDIO UNIVERSITARIO"
- },
- {
-  "serie": "16B",
-  "fechaHora": "2026-11-29 13:30:00",
-  "cancha": "CLUB ALEMAN",
-  "local": "ALEMAN UNIVERSITARIO",
-  "visitante": "YAGUARI"
- },
- {
-  "serie": "16C",
-  "fechaHora": "2026-11-29 13:30:00",
-  "cancha": "CAM. DEP. ASOC. HEBRAICA Y MAC",
-  "local": "HEBRAICA UNIVERSITARIO",
-  "visitante": "A.E.B.U"
- },
- {
-  "serie": "16F",
-  "fechaHora": "2026-11-29 13:30:00",
-  "cancha": "COMPLEJO DEPORTIVO ARRAYANES",
-  "local": "COLEGIO SANTA ELENA",
-  "visitante": "ACADEMIA FRM"
- },
- {
   "serie": "16F",
   "fechaHora": "2026-11-29 13:30:00",
   "cancha": "COMPLEJO COLEGIO JESÚS MARÍA",
@@ -84,6 +21,13 @@
   "visitante": "DEPORTIVO LS UNIVERSITARIO"
  },
  {
+  "serie": "16B",
+  "fechaHora": "2026-12-02 15:30:00",
+  "cancha": "COLEGIO ARETEIA",
+  "local": "PELOTA AL MEDIO UNIVERSITARIO",
+  "visitante": "DEP.de la C. ARETEIA BIMBULLY"
+ },
+ {
   "serie": "16O",
   "fechaHora": "2026-12-03 19:00:00",
   "cancha": "ST. BRENDANS",
@@ -91,67 +35,18 @@
   "visitante": "DLS CLUB"
  },
  {
-  "serie": "16O",
-  "fechaHora": "2026-12-06 00:00:00",
-  "cancha": "CANCHA A FIJAR",
-  "local": "UNIVERSITARIO VERONES",
-  "visitante": "OLD CHRISTIANS CLUB"
- },
- {
-  "serie": "16P",
-  "fechaHora": "2026-12-06 00:00:00",
-  "cancha": "CANCHA A FIJAR",
-  "local": "LA ESCALINATA",
-  "visitante": "TACUAREMBO UNIVERSITARIO"
- },
- {
-  "serie": "16B",
-  "fechaHora": "2026-12-06 00:00:00",
-  "cancha": "CANCHA A FIJAR",
-  "local": "TENIS EL PINAR",
-  "visitante": "POCO SITIO PLAYA VERDE"
- },
- {
   "serie": "16C",
-  "fechaHora": "2026-12-06 00:00:00",
-  "cancha": "CANCHA A FIJAR",
-  "local": "A.E.B.U",
-  "visitante": "SEMINARIO UNIVERSITARIO"
- },
- {
-  "serie": "16C",
-  "fechaHora": "2026-12-06 00:00:00",
-  "cancha": "CANCHA A FIJAR",
-  "local": "ESCUELA L.P.",
-  "visitante": "HEBRAICA UNIVERSITARIO"
- },
- {
-  "serie": "16C",
-  "fechaHora": "2026-12-06 00:00:00",
-  "cancha": "CANCHA A FIJAR",
+  "fechaHora": "2026-12-03 19:00:00",
+  "cancha": "SCUOLA ITALIANA",
   "local": "SCUOLA PALERMO",
   "visitante": "NACIONAL UNIVERSITARIO"
  },
  {
-  "serie": "16F",
-  "fechaHora": "2026-12-06 00:00:00",
-  "cancha": "CANCHA A FIJAR",
-  "local": "ESTUDIANTES DEL PLATA",
-  "visitante": "FECHA LIBRE"
- },
- {
-  "serie": "16F",
-  "fechaHora": "2026-12-06 00:00:00",
-  "cancha": "CANCHA A FIJAR",
-  "local": "ACADEMIA FRM",
-  "visitante": "LA BLANQUEADA"
- },
- {
-  "serie": "16F",
-  "fechaHora": "2026-12-06 00:00:00",
-  "cancha": "CANCHA A FIJAR",
-  "local": "COLEGIO SANTA ELENA",
-  "visitante": "CRANDON UNIVERSITARIO"
+  "serie": "16O",
+  "fechaHora": "2026-12-04 19:00:00",
+  "cancha": "OLD CHRISTIANS CLUB",
+  "local": "UNIVERSITARIO VERONES",
+  "visitante": "OLD CHRISTIANS CLUB"
  },
  {
   "serie": "16O",
@@ -161,11 +56,11 @@
   "visitante": "OLD WOODLANDS CLUB"
  },
  {
-  "serie": "16O",
+  "serie": "16P",
   "fechaHora": "2026-12-06 13:30:00",
-  "cancha": "BRITISH SCHOOL",
-  "local": "THE BRITISH SCHOOL",
-  "visitante": "CLUB SEMINARIO"
+  "cancha": "PICHINCHA",
+  "local": "LA ESCALINATA",
+  "visitante": "TACUAREMBO UNIVERSITARIO"
  },
  {
   "serie": "16P",
@@ -191,9 +86,16 @@
  {
   "serie": "16B",
   "fechaHora": "2026-12-06 13:30:00",
-  "cancha": "COMPLEJO AZULGRANA",
-  "local": "PELOTA AL MEDIO UNIVERSITARIO",
-  "visitante": "DEP.de la C. ARETEIA BIMBULLY"
+  "cancha": "TENIS EL PINAR",
+  "local": "TENIS EL PINAR",
+  "visitante": "POCO SITIO PLAYA VERDE"
+ },
+ {
+  "serie": "16C",
+  "fechaHora": "2026-12-06 13:30:00",
+  "cancha": "COMPLEJO RUTA 48",
+  "local": "ESCUELA L.P.",
+  "visitante": "HEBRAICA UNIVERSITARIO"
  },
  {
   "serie": "16C",
@@ -205,9 +107,23 @@
  {
   "serie": "16F",
   "fechaHora": "2026-12-06 13:30:00",
-  "cancha": "POLIDEPORTIVO FAUQUET",
+  "cancha": "SPORT 11",
   "local": "ARQUITECTURA JRS.",
   "visitante": "CLUB JESUS MARIA"
+ },
+ {
+  "serie": "16F",
+  "fechaHora": "2026-12-06 13:30:00",
+  "cancha": "POLIDEPORTIVO CARRASCO",
+  "local": "ACADEMIA FRM",
+  "visitante": "LA BLANQUEADA"
+ },
+ {
+  "serie": "16F",
+  "fechaHora": "2026-12-06 13:30:00",
+  "cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+  "local": "COLEGIO SANTA ELENA",
+  "visitante": "CRANDON UNIVERSITARIO"
  },
  {
   "serie": "16-5-",
@@ -298,6 +214,13 @@
   "fechaHora": "2026-12-30 00:00:00",
   "cancha": "NO SE JUEGA",
   "local": "DLS CLUB",
+  "visitante": "FECHA LIBRE"
+ },
+ {
+  "serie": "16F",
+  "fechaHora": "2026-12-30 00:00:00",
+  "cancha": "NO SE JUEGA",
+  "local": "ESTUDIANTES DEL PLATA",
   "visitante": "FECHA LIBRE"
  },
  {

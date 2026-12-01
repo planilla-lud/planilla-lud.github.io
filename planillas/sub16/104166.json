@@ -1,0 +1,274 @@
+{
+ "id": "104166",
+ "categoria": "sub16",
+ "serie": "16P",
+ "fecha": 7,
+ "fechaHora": "2026-11-29 13:30:00",
+ "cancha": "ELF (LICEO FRANCES)",
+ "local": "E.L.F.",
+ "visitante": "DEPORTIVO MORON",
+ "gl": 2,
+ "gv": 0,
+ "detalle": {
+  "nro_partido": "335",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB 16 ",
+  "categoria": "SUB 16 MASCULINO",
+  "rueda": "3",
+  "Divisional": "SUB16 PLATA",
+  "Cancha": "ELF (LICEO FRANCES)",
+  "Fecha_Inicio": "2026-11-29 15:20:00",
+  "Fecha_fin": "2026-11-29 15:20:00",
+  "Locatario": "E.L.F.",
+  "goles_locatario": "2",
+  "puntos_locatario": "3",
+  "Visitante": "DEPORTIVO MORON",
+  "goles_visitante": "0",
+  "puntos_visitante": "0",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "62388",
+   "Nombre": "GONZALO VERANO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "67516",
+   "Nombre": "FRANCISCO MORAGUES",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "62399",
+   "Nombre": "JUAN IGNACIO BLANCO",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "64002",
+   "Nombre": "JUAN PABLO REHERMANN",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "64104",
+   "Nombre": "JUAN MARTIN WALLACE",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "65470",
+   "Nombre": "DANTE BAROSSI",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "62844",
+   "Nombre": "THIAGO BOUREL",
+   "camiseta": "7",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "67156",
+   "Nombre": "JUAN IGNACIO ARANCO",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "64092",
+   "Nombre": "JUAN ENRIQUE ALVES",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "68154",
+   "Nombre": "RODRIGO COIROLO",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "62369",
+   "Nombre": "MAURICIO ZECCHI",
+   "camiseta": "10",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "66814",
+   "Nombre": "LUCIO AGUSTIN BENITEZ",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "62923",
+   "Nombre": "FRANCISCO CROSSA",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "61458",
+   "Nombre": "GERONIMO RODRIGUEZ",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "63588",
+   "Nombre": "JUAN IGNACIO RAIMONDO",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "67499",
+   "Nombre": "FRANCO SILVA",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "67492",
+   "Nombre": "EZEQUIEL PERDOMO",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "66816",
+   "Nombre": "IGNACIO GALIZIA",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "67862",
+   "Nombre": "LAUTARO GASTON GIORDANO",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "61560",
+   "Nombre": "ANTONIO CARVALLIDO",
+   "camiseta": "10",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "61456",
+   "Nombre": "EMILIANO ANDRES OCAMPO",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "66678",
+   "Nombre": "FABIO ALEXANDER SUREZ",
+   "camiseta": "9",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "62399",
+   "Jug_Sale": "JUAN IGNACIO BLANCO",
+   "CarneEntra": "61455",
+   "Jug_Entra": "AGUSTIN RODRIGUEZ",
+   "camiseta": "21",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "62369",
+   "Jug_Sale": "MAURICIO ZECCHI",
+   "CarneEntra": "68433",
+   "Jug_Entra": "TOMAS LLUBERAS",
+   "camiseta": "19",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "68154",
+   "Jug_Sale": "RODRIGO COIROLO",
+   "CarneEntra": "68414",
+   "Jug_Entra": "DANTE CERCHIARI",
+   "camiseta": "8",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "62844",
+   "Jug_Sale": "THIAGO BOUREL",
+   "CarneEntra": "64583",
+   "Jug_Entra": "FRANCISCO ALCIATURI",
+   "camiseta": "18",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "64002",
+   "Jug_Sale": "JUAN PABLO REHERMANN",
+   "CarneEntra": "67155",
+   "Jug_Entra": "ALFONSO DI MURRO",
+   "camiseta": "32",
+   "minutos": "77"
+  },
+  {
+   "CarneSale": "67516",
+   "Jug_Sale": "FRANCISCO MORAGUES",
+   "CarneEntra": "64086",
+   "Jug_Entra": "NICOLAS BAUTISTA BECOÑA",
+   "camiseta": "15",
+   "minutos": "77"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "67492",
+   "Jug_Sale": "EZEQUIEL PERDOMO",
+   "CarneEntra": "68912",
+   "Jug_Entra": "JOHANN SANTIAGO FERNANDEZ",
+   "camiseta": "29",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "67862",
+   "Jug_Sale": "LAUTARO GASTON GIORDANO",
+   "CarneEntra": "67864",
+   "Jug_Entra": "TOMAS FERRANDO",
+   "camiseta": "25",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "61560",
+   "Jug_Sale": "ANTONIO CARVALLIDO",
+   "CarneEntra": "67491",
+   "Jug_Entra": "FELIPE SABIANO",
+   "camiseta": "5",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "66678",
+   "Jug_Sale": "FABIO ALEXANDER SUREZ",
+   "CarneEntra": "67497",
+   "Jug_Entra": "VALENTINO LOPEZ",
+   "camiseta": "77",
+   "minutos": "65"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "62369",
+   "Nombre": "MAURICIO ZECCHI",
+   "minutos": "70",
+   "EnContra": "0"
+  },
+  {
+   "carne": "67156",
+   "Nombre": "JUAN IGNACIO ARANCO",
+   "minutos": "23",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [],
+ "expulsadosL": [],
+ "expulsadosV": [
+  {
+   "Nombre": "IGNACIO GALIZIA",
+   "observaciones": ""
+  }
+ ]
+}

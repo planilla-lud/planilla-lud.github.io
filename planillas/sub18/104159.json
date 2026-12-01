@@ -1,0 +1,302 @@
+{
+ "id": "104159",
+ "categoria": "sub18",
+ "serie": "18P",
+ "fecha": 7,
+ "fechaHora": "2026-11-29 15:30:00",
+ "cancha": "ELF (LICEO FRANCES)",
+ "local": "E.L.F.",
+ "visitante": "DEPORTIVO MORON",
+ "gl": 1,
+ "gv": 5,
+ "detalle": {
+  "nro_partido": "400",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB 18 ",
+  "categoria": "SUB 18 MASCULINO",
+  "rueda": "3",
+  "Divisional": "SUB18 PLATA",
+  "Cancha": "ELF (LICEO FRANCES)",
+  "Fecha_Inicio": "2026-11-29 17:20:00",
+  "Fecha_fin": "2026-11-29 17:20:00",
+  "Locatario": "E.L.F.",
+  "goles_locatario": "1",
+  "puntos_locatario": "0",
+  "Visitante": "DEPORTIVO MORON",
+  "goles_visitante": "5",
+  "puntos_visitante": "3",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "62388",
+   "Nombre": "GONZALO VERANO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "67093",
+   "Nombre": "FEDERICO SISIASVILI",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "56753",
+   "Nombre": "JUAN MARTIN BENQUET",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "60273",
+   "Nombre": "LUCAS FLORENTINO",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "57927",
+   "Nombre": "MATEO TIO",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "57955",
+   "Nombre": "MATIAS VIÑAR",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "62055",
+   "Nombre": "IGNACIO PAKLAYAN",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "67092",
+   "Nombre": "FACUNDO ABDALA",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "57687",
+   "Nombre": "RAMIRO MENDEZ",
+   "camiseta": "18",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "61337",
+   "Nombre": "FELIPE GRANOTICH",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "61087",
+   "Nombre": "MANUEL RODRIGUEZ",
+   "camiseta": "9",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "61996",
+   "Nombre": "JUAN MATEO MAGUNA",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "66249",
+   "Nombre": "FACUNDO DIAZ",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "58771",
+   "Nombre": "ALEJO RODRIGUEZ",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "68022",
+   "Nombre": "FACUNDO SEBASTIAN VILLAGRAN",
+   "camiseta": "26",
+   "Capitan": ""
+  },
+  {
+   "carne": "57778",
+   "Nombre": "MANUEL CAMPOS",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "68658",
+   "Nombre": "SANTINO GOMEZ",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "58390",
+   "Nombre": "LUCAS EMILIANO MESSERE",
+   "camiseta": "28",
+   "Capitan": ""
+  },
+  {
+   "carne": "57780",
+   "Nombre": "DIEGO BETTINELLI",
+   "camiseta": "10",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "61144",
+   "Nombre": "FACUNDO LUIS D’AMICO",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "64944",
+   "Nombre": "VALENTINO DECIA",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "63643",
+   "Nombre": "MATEO FAULORD",
+   "camiseta": "9",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "62055",
+   "Jug_Sale": "IGNACIO PAKLAYAN",
+   "CarneEntra": "69155",
+   "Jug_Entra": "MAEL FONTANA",
+   "camiseta": "17",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "61337",
+   "Jug_Sale": "FELIPE GRANOTICH",
+   "CarneEntra": "62844",
+   "Jug_Entra": "THIAGO BOUREL",
+   "camiseta": "7",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "57927",
+   "Jug_Sale": "MATEO TIO",
+   "CarneEntra": "57571",
+   "Jug_Entra": "THEO FAURE",
+   "camiseta": "5",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "67092",
+   "Jug_Sale": "FACUNDO ABDALA",
+   "CarneEntra": "64004",
+   "Jug_Entra": "BENICIO VIANA",
+   "camiseta": "15",
+   "minutos": "82"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "66249",
+   "Jug_Sale": "FACUNDO DIAZ",
+   "CarneEntra": "57779",
+   "Jug_Entra": "NICOLAS LLANES",
+   "camiseta": "6",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "58771",
+   "Jug_Sale": "ALEJO RODRIGUEZ",
+   "CarneEntra": "61178",
+   "Jug_Entra": "BENJAMIN OLIVERA",
+   "camiseta": "30",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "68658",
+   "Jug_Sale": "SANTINO GOMEZ",
+   "CarneEntra": "68258",
+   "Jug_Entra": "MAXIMILIANO CUBA",
+   "camiseta": "21",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "63643",
+   "Jug_Sale": "MATEO FAULORD",
+   "CarneEntra": "58621",
+   "Jug_Entra": "JUAN IGNACIO DUFFAU",
+   "camiseta": "22",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "58390",
+   "Jug_Sale": "LUCAS EMILIANO MESSERE",
+   "CarneEntra": "64937",
+   "Jug_Entra": "IGNACIO CASADO CASADO",
+   "camiseta": "27",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "57778",
+   "Jug_Sale": "MANUEL CAMPOS",
+   "CarneEntra": "66111",
+   "Jug_Entra": "MATIAS PEPELESCOV",
+   "camiseta": "3",
+   "minutos": "63"
+  },
+  {
+   "CarneSale": "61144",
+   "Jug_Sale": "FACUNDO LUIS D’AMICO",
+   "CarneEntra": "57793",
+   "Jug_Entra": "JOAQUIN ESPOSTO",
+   "camiseta": "15",
+   "minutos": "65"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "61087",
+   "Nombre": "MANUEL RODRIGUEZ",
+   "minutos": "45",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "57780",
+   "Nombre": "DIEGO BETTINELLI",
+   "minutos": "30",
+   "EnContra": "1"
+  },
+  {
+   "carne": "57780",
+   "Nombre": "DIEGO BETTINELLI",
+   "minutos": "43",
+   "EnContra": "1"
+  },
+  {
+   "carne": "63643",
+   "Nombre": "MATEO FAULORD",
+   "minutos": "7",
+   "EnContra": "1"
+  },
+  {
+   "carne": "63643",
+   "Nombre": "MATEO FAULORD",
+   "minutos": "18",
+   "EnContra": "1"
+  },
+  {
+   "carne": "68258",
+   "Nombre": "MAXIMILIANO CUBA",
+   "minutos": "70",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

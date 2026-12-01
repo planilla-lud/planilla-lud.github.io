@@ -18,8 +18,8 @@
   "rueda": "3",
   "Divisional": "SUB16 CONFRATERNIDAD",
   "Cancha": "COMPLEJO JUAN XXIII",
-  "Fecha_Inicio": "2026-11-29 12:45:00",
-  "Fecha_fin": "2026-11-29 12:45:00",
+  "Fecha_Inicio": "2026-11-29 13:00:00",
+  "Fecha_fin": "2026-11-29 13:00:00",
   "Locatario": "LA BLANQUEADA",
   "goles_locatario": "2",
   "puntos_locatario": "1",
@@ -29,12 +29,230 @@
   "walk_over": "0",
   "observaciones": null
  },
- "titularesL": [],
- "titularesV": [],
- "cambiosL": [],
- "cambiosV": [],
- "golesL": [],
- "golesV": [],
+ "titularesL": [
+  {
+   "carne": "68267",
+   "Nombre": "FABRIZIO GIAMBIASI",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "66742",
+   "Nombre": "MATIAS TERRA",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "66746",
+   "Nombre": "THIAGO BROQUETAS",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "62880",
+   "Nombre": "GONZALO ABELLA",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "64227",
+   "Nombre": "FACUNDO GERIBONI",
+   "camiseta": "4",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "62879",
+   "Nombre": "FACUNDO SANTINO LEITES",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "68260",
+   "Nombre": "NICOLAS PEÑA",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "66741",
+   "Nombre": "JOAQUIN TARANTO",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "63026",
+   "Nombre": "LEONARDO MANUEL PEREZ",
+   "camiseta": "28",
+   "Capitan": ""
+  },
+  {
+   "carne": "62877",
+   "Nombre": "THIAGO CORREA",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "63023",
+   "Nombre": "LUCAS EMANUEL MACHADO",
+   "camiseta": "19",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "68250",
+   "Nombre": "IGNACIO SANGUINETTI",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "69194",
+   "Nombre": "SANTIAGO REBELLA",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "66536",
+   "Nombre": "JOAQUIN SOSA",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "68934",
+   "Nombre": "THIAGO EMILIANO ALMARA",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "66533",
+   "Nombre": "BENJAMIN SOSA",
+   "camiseta": "8",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "62955",
+   "Nombre": "LAUTARO BENJAMIN DI GENOVA",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "69193",
+   "Nombre": "AGUSTIN VARGAS",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "68249",
+   "Nombre": "BAUTISTA SANTIAGO CABRERA",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "68788",
+   "Nombre": "ENZO EMILIANO FRAYGOLA",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "66892",
+   "Nombre": "MARTIN SANTAMARIA",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "62629",
+   "Nombre": "JUAN FRANCISCO QUINTERO",
+   "camiseta": "19",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "68267",
+   "Jug_Sale": "FABRIZIO GIAMBIASI",
+   "CarneEntra": "66889",
+   "Jug_Entra": "PEDRO HORNOS",
+   "camiseta": "12",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "68260",
+   "Jug_Sale": "NICOLAS PEÑA",
+   "CarneEntra": "65860",
+   "Jug_Entra": "DAVID GREGORIO",
+   "camiseta": "18",
+   "minutos": "34"
+  },
+  {
+   "CarneSale": "62880",
+   "Jug_Sale": "GONZALO ABELLA",
+   "CarneEntra": "65476",
+   "Jug_Entra": "GONZALO SILVA",
+   "camiseta": "24",
+   "minutos": "55"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "68788",
+   "Jug_Sale": "ENZO EMILIANO FRAYGOLA",
+   "CarneEntra": "66790",
+   "Jug_Entra": "BRUNO ROMERO",
+   "camiseta": "10",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "69193",
+   "Jug_Sale": "AGUSTIN VARGAS",
+   "CarneEntra": "69197",
+   "Jug_Entra": "MANUEL SOTELO",
+   "camiseta": "24",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "66533",
+   "Jug_Sale": "BENJAMIN SOSA",
+   "CarneEntra": "68788",
+   "Jug_Entra": "ENZO EMILIANO FRAYGOLA",
+   "camiseta": "6",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "69193",
+   "Jug_Sale": "AGUSTIN VARGAS",
+   "CarneEntra": "66892",
+   "Jug_Entra": "MARTIN SANTAMARIA",
+   "camiseta": "7",
+   "minutos": "60"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "64227",
+   "Nombre": "FACUNDO GERIBONI",
+   "minutos": "35",
+   "EnContra": "0"
+  },
+  {
+   "carne": "64227",
+   "Nombre": "FACUNDO GERIBONI",
+   "minutos": "68",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "66790",
+   "Nombre": "BRUNO ROMERO",
+   "minutos": "78",
+   "EnContra": "1"
+  },
+  {
+   "carne": "66892",
+   "Nombre": "MARTIN SANTAMARIA",
+   "minutos": "13",
+   "EnContra": "1"
+  }
+ ],
  "expulsadosL": [],
  "expulsadosV": []
 }

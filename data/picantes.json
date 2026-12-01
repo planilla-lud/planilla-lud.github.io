@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T23:07:31.941Z",
+ "actualizado": "2026-12-01T00:05:21.491Z",
  "partidos": [
   {
    "div": "sub18-oro",
@@ -10,7 +10,7 @@
    "dia": "2026-12-06",
    "hora": "15:30",
    "etapa": "Copa de Oro",
-   "pl": 2,
+   "pl": 4,
    "pv": 1,
    "n": 8,
    "base": 0,
@@ -24,16 +24,16 @@
    "k": "Universitario Verones~Old Christians",
    "l": "Universitario Verones",
    "v": "Old Christians",
-   "dia": "2026-12-06",
-   "hora": "00:00",
+   "dia": "2026-12-04",
+   "hora": "19:00",
    "etapa": "Copa de Oro",
    "pl": 1,
    "pv": 4,
    "n": 8,
    "base": 0,
    "tipo": "titulo",
-   "altasL": 2,
-   "altasV": 0
+   "altasL": 1,
+   "altasV": 1
   }
  ]
 }
