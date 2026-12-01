@@ -18,8 +18,8 @@
   "rueda": "3",
   "Divisional": "SUB18 BRONCE",
   "Cancha": "LA MENNAIS",
-  "Fecha_Inicio": "2026-11-29 17:00:00",
-  "Fecha_fin": "2026-11-29 17:00:00",
+  "Fecha_Inicio": "2026-11-29 17:20:00",
+  "Fecha_fin": "2026-11-29 17:20:00",
   "Locatario": "J.M.L.M",
   "goles_locatario": "1",
   "puntos_locatario": "0",
@@ -29,12 +29,270 @@
   "walk_over": "0",
   "observaciones": null
  },
- "titularesL": [],
- "titularesV": [],
- "cambiosL": [],
- "cambiosV": [],
- "golesL": [],
- "golesV": [],
+ "titularesL": [
+  {
+   "carne": "64169",
+   "Nombre": "PEDRO RAVECA",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "62406",
+   "Nombre": "BRUNO AREVALO",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "67449",
+   "Nombre": "MARCELO SALVADOR MARTI",
+   "camiseta": "42",
+   "Capitan": ""
+  },
+  {
+   "carne": "58002",
+   "Nombre": "FELIPE MONTEMURRO",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "58804",
+   "Nombre": "GENARO DI GREGORIO",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "61732",
+   "Nombre": "MARTIN CARBALLO",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "58174",
+   "Nombre": "MATEO MARTINEZ",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "60645",
+   "Nombre": "BENICIO CALERO",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "62154",
+   "Nombre": "FACUNDO MARTINEZ",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "58807",
+   "Nombre": "ALEJANDRO FERRARI",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "57052",
+   "Nombre": "VALENTIN VIDAL",
+   "camiseta": "44",
+   "Capitan": "(C)"
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "60419",
+   "Nombre": "JOAQUIN EMANUEL CASALAS",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "63111",
+   "Nombre": "LUKA RECOBA",
+   "camiseta": "32",
+   "Capitan": ""
+  },
+  {
+   "carne": "68099",
+   "Nombre": "ALAN JEAN ROSANO",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "59507",
+   "Nombre": "JUAN MANUEL CURBELO",
+   "camiseta": "52",
+   "Capitan": ""
+  },
+  {
+   "carne": "57630",
+   "Nombre": "FRANCISCO PONCE",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "63013",
+   "Nombre": "VALENTIN CARBALLO",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "68498",
+   "Nombre": "MATIAS MENDOZA",
+   "camiseta": "83",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "60424",
+   "Nombre": "AGUSTIN NICOLAS CASALAS",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "63077",
+   "Nombre": "MATIAS SALABERRI",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "66095",
+   "Nombre": "MATIAS VILLAR",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "59362",
+   "Nombre": "ALEJO SILVEIRA",
+   "camiseta": "11",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "60645",
+   "Jug_Sale": "BENICIO CALERO",
+   "CarneEntra": "58001",
+   "Jug_Entra": "JUAN MANUEL BENITEZ",
+   "camiseta": "17",
+   "minutos": "33"
+  },
+  {
+   "CarneSale": "58804",
+   "Jug_Sale": "GENARO DI GREGORIO",
+   "CarneEntra": "64263",
+   "Jug_Entra": "JUAN MANUEL DUPONT",
+   "camiseta": "7",
+   "minutos": "61"
+  },
+  {
+   "CarneSale": "67449",
+   "Jug_Sale": "MARCELO SALVADOR MARTI",
+   "CarneEntra": "63320",
+   "Jug_Entra": "VALENTINO STROZZI",
+   "camiseta": "19",
+   "minutos": "61"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "66095",
+   "Jug_Sale": "MATIAS VILLAR",
+   "CarneEntra": "57623",
+   "Jug_Entra": "FABRICIO MACHADO",
+   "camiseta": "55",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "63077",
+   "Jug_Sale": "MATIAS SALABERRI",
+   "CarneEntra": "57622",
+   "Jug_Entra": "AGUSTIN LOURADO",
+   "camiseta": "16",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "63013",
+   "Jug_Sale": "VALENTIN CARBALLO",
+   "CarneEntra": "68824",
+   "Jug_Entra": "GUILLERMO IBARRA",
+   "camiseta": "29",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "63111",
+   "Jug_Sale": "LUKA RECOBA",
+   "CarneEntra": "61379",
+   "Jug_Entra": "SEBASTIAN DEL CAMPO",
+   "camiseta": "8",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "57630",
+   "Jug_Sale": "FRANCISCO PONCE",
+   "CarneEntra": "60343",
+   "Jug_Entra": "FRANCISCO GORGA",
+   "camiseta": "21",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "59362",
+   "Jug_Sale": "ALEJO SILVEIRA",
+   "CarneEntra": "63104",
+   "Jug_Entra": "FACUNDO CARDANI",
+   "camiseta": "26",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "68099",
+   "Jug_Sale": "ALAN JEAN ROSANO",
+   "CarneEntra": "57613",
+   "Jug_Entra": "LUCIANO ASTENGO",
+   "camiseta": "82",
+   "minutos": "62"
+  },
+  {
+   "CarneSale": "60424",
+   "Jug_Sale": "AGUSTIN NICOLAS CASALAS",
+   "CarneEntra": "65185",
+   "Jug_Entra": "AGUSTIN MASTROIANNI",
+   "camiseta": "66",
+   "minutos": "84"
+  },
+  {
+   "CarneSale": "61379",
+   "Jug_Sale": "SEBASTIAN DEL CAMPO",
+   "CarneEntra": "68632",
+   "Jug_Entra": "IOEL ALEXANDROVIC",
+   "camiseta": "73",
+   "minutos": "84"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "57052",
+   "Nombre": "VALENTIN VIDAL",
+   "minutos": "75",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "57622",
+   "Nombre": "AGUSTIN LOURADO",
+   "minutos": "50",
+   "EnContra": "1"
+  },
+  {
+   "carne": "57622",
+   "Nombre": "AGUSTIN LOURADO",
+   "minutos": "60",
+   "EnContra": "1"
+  },
+  {
+   "carne": "61379",
+   "Nombre": "SEBASTIAN DEL CAMPO",
+   "minutos": "48",
+   "EnContra": "1"
+  }
+ ],
  "expulsadosL": [],
  "expulsadosV": []
 }

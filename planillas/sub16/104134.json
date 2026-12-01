@@ -18,8 +18,8 @@
   "rueda": "3",
   "Divisional": "SUB16 PLATA",
   "Cancha": "CARRASCO LAWN TENIS (KM 23)",
-  "Fecha_Inicio": "2026-11-29 15:00:00",
-  "Fecha_fin": "2026-11-29 15:00:00",
+  "Fecha_Inicio": "2026-11-29 15:10:00",
+  "Fecha_fin": "2026-11-29 15:10:00",
   "Locatario": "CARRASCO LAWN TENNIS",
   "goles_locatario": "3",
   "puntos_locatario": "3",
@@ -29,11 +29,254 @@
   "walk_over": "0",
   "observaciones": null
  },
- "titularesL": [],
- "titularesV": [],
- "cambiosL": [],
- "cambiosV": [],
- "golesL": [],
+ "titularesL": [
+  {
+   "carne": "61771",
+   "Nombre": "FILIPPO DE MORI",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "66320",
+   "Nombre": "BENJAMIN GRUDZIEN",
+   "camiseta": "66",
+   "Capitan": ""
+  },
+  {
+   "carne": "63921",
+   "Nombre": "JOAQUIN ZUBILLAGA",
+   "camiseta": "74",
+   "Capitan": ""
+  },
+  {
+   "carne": "63942",
+   "Nombre": "SANTINO MORISIO",
+   "camiseta": "26",
+   "Capitan": ""
+  },
+  {
+   "carne": "65044",
+   "Nombre": "NICOLAS CUELLO",
+   "camiseta": "40",
+   "Capitan": ""
+  },
+  {
+   "carne": "62740",
+   "Nombre": "FELIPE CLEMENT",
+   "camiseta": "31",
+   "Capitan": ""
+  },
+  {
+   "carne": "63918",
+   "Nombre": "FELIPE MORIS",
+   "camiseta": "34",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "63920",
+   "Nombre": "FELIPE ZUBILLAGA",
+   "camiseta": "73",
+   "Capitan": ""
+  },
+  {
+   "carne": "63919",
+   "Nombre": "SANTINO AMAYA",
+   "camiseta": "32",
+   "Capitan": ""
+  },
+  {
+   "carne": "65411",
+   "Nombre": "FRANCISCO IGLESIA",
+   "camiseta": "0",
+   "Capitan": ""
+  },
+  {
+   "carne": "64007",
+   "Nombre": "LAUTARO FERNANDEZ",
+   "camiseta": "30",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "65247",
+   "Nombre": "VALENTINO MARADEI",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "65151",
+   "Nombre": "MATEO EMANUEL ROQUETA",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "63193",
+   "Nombre": "JUAN IGNACIO SANTOS",
+   "camiseta": "57",
+   "Capitan": ""
+  },
+  {
+   "carne": "65180",
+   "Nombre": "RAFAEL DONEGANA",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "60736",
+   "Nombre": "PEDRO ARQUERO",
+   "camiseta": "7",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "63194",
+   "Nombre": "THIAGO SILVA",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "60428",
+   "Nombre": "BLAS TRAVERS",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "68456",
+   "Nombre": "JUAN MARTIN SOSA",
+   "camiseta": "72",
+   "Capitan": ""
+  },
+  {
+   "carne": "63019",
+   "Nombre": "JUAN BAUTISTA MUÑOZ",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "65152",
+   "Nombre": "JOAQUN REY",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "68489",
+   "Nombre": "IGNACIO SOSA",
+   "camiseta": "25",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "63919",
+   "Jug_Sale": "SANTINO AMAYA",
+   "CarneEntra": "65573",
+   "Jug_Entra": "BENJAMIN ALISKEVICH",
+   "camiseta": "61",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "63918",
+   "Jug_Sale": "FELIPE MORIS",
+   "CarneEntra": "63919",
+   "Jug_Entra": "SANTINO AMAYA",
+   "camiseta": "32",
+   "minutos": "58"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "65247",
+   "Jug_Sale": "VALENTINO MARADEI",
+   "CarneEntra": "68383",
+   "Jug_Entra": "RODRIGO ATILIO GARCIA",
+   "camiseta": "12",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "65180",
+   "Jug_Sale": "RAFAEL DONEGANA",
+   "CarneEntra": "68190",
+   "Jug_Entra": "RENATO ANDRADE",
+   "camiseta": "90",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "68456",
+   "Jug_Sale": "JUAN MARTIN SOSA",
+   "CarneEntra": "63035",
+   "Jug_Entra": "JOAQUIN NUÑEZ",
+   "camiseta": "8",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "65152",
+   "Jug_Sale": "JOAQUN REY",
+   "CarneEntra": "60696",
+   "Jug_Entra": "CARLOS FIELITZ",
+   "camiseta": "31",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "68489",
+   "Jug_Sale": "IGNACIO SOSA",
+   "CarneEntra": "68486",
+   "Jug_Entra": "GERMAN PEREIRA",
+   "camiseta": "6",
+   "minutos": "58"
+  },
+  {
+   "CarneSale": "63019",
+   "Jug_Sale": "JUAN BAUTISTA MUÑOZ",
+   "CarneEntra": "65157",
+   "Jug_Entra": "SANTIAGO CISNEROS",
+   "camiseta": "11",
+   "minutos": "58"
+  },
+  {
+   "CarneSale": "60428",
+   "Jug_Sale": "BLAS TRAVERS",
+   "CarneEntra": "62746",
+   "Jug_Entra": "FRANCISCO TABARE CAL",
+   "camiseta": "33",
+   "minutos": "58"
+  },
+  {
+   "CarneSale": "65151",
+   "Jug_Sale": "MATEO EMANUEL ROQUETA",
+   "CarneEntra": "63016",
+   "Jug_Entra": "THIAGO ISMAEL VILLARES",
+   "camiseta": "15",
+   "minutos": "61"
+  },
+  {
+   "CarneSale": "60736",
+   "Jug_Sale": "PEDRO ARQUERO",
+   "CarneEntra": "65183",
+   "Jug_Entra": "JOAQUIN GERSCHUNI",
+   "camiseta": "9",
+   "minutos": "70"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "62740",
+   "Nombre": "FELIPE CLEMENT",
+   "minutos": "69",
+   "EnContra": "0"
+  },
+  {
+   "carne": "63919",
+   "Nombre": "SANTINO AMAYA",
+   "minutos": "74",
+   "EnContra": "0"
+  },
+  {
+   "carne": "65044",
+   "Nombre": "NICOLAS CUELLO",
+   "minutos": "14",
+   "EnContra": "0"
+  }
+ ],
  "golesV": [],
  "expulsadosL": [],
  "expulsadosV": []
