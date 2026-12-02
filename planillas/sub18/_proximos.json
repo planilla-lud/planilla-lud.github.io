@@ -22,31 +22,10 @@
  },
  {
   "serie": "18A",
-  "fechaHora": "2026-12-01 00:00:00",
-  "cancha": "CANCHA A FIJAR",
-  "local": "SCUOLA PALERMO",
-  "visitante": "COLEGIO Y LICEO INGLES"
- },
- {
-  "serie": "18A",
-  "fechaHora": "2026-12-01 15:30:00",
-  "cancha": "COMPLEJO JUAN XXIII",
-  "local": "LA BLANQUEADA",
-  "visitante": "SANTA ELENA LAGOMAR"
- },
- {
-  "serie": "18A",
   "fechaHora": "2026-12-01 19:00:00",
   "cancha": "COMPLEJO LOS NOGALES",
   "local": "ACADEMIA FRM",
   "visitante": "ARQUITECTURA JRS."
- },
- {
-  "serie": "18A",
-  "fechaHora": "2026-12-01 20:00:00",
-  "cancha": "COMPLEJO LOS NOGALES",
-  "local": "NACIONAL UNIVERSITARIO",
-  "visitante": "NUMA TURCATTI"
  },
  {
   "serie": "18C",
@@ -63,6 +42,13 @@
   "visitante": "DEP.de la C. ARETEIA BIMBULLY"
  },
  {
+  "serie": "18A",
+  "fechaHora": "2026-12-02 20:30:00",
+  "cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+  "local": "LA BLANQUEADA",
+  "visitante": "SANTA ELENA LAGOMAR"
+ },
+ {
   "serie": "18B",
   "fechaHora": "2026-12-02 21:00:00",
   "cancha": "PICHINCHA",
@@ -75,6 +61,20 @@
   "cancha": "BRITISH SCHOOL",
   "local": "OLD BOYS CLUB",
   "visitante": "E.L.F."
+ },
+ {
+  "serie": "18O",
+  "fechaHora": "2026-12-04 19:00:00",
+  "cancha": "CARRASCO LAWN TENIS (KM 23)",
+  "local": "CARRASCO LAWN TENNIS",
+  "visitante": "OLD CHRISTIANS CLUB"
+ },
+ {
+  "serie": "18A",
+  "fechaHora": "2026-12-04 19:30:00",
+  "cancha": "SCUOLA ITALIANA",
+  "local": "SCUOLA PALERMO",
+  "visitante": "ACADEMIA FRM"
  },
  {
   "serie": "18A",
@@ -117,13 +117,6 @@
   "cancha": "COMPLEJO AZULGRANA",
   "local": "PELOTA AL MEDIO UNIVERSITARIO",
   "visitante": "CLUB SEMINARIO"
- },
- {
-  "serie": "18O",
-  "fechaHora": "2026-12-06 15:30:00",
-  "cancha": "CARRASCO LAWN TENIS (KM 23)",
-  "local": "CARRASCO LAWN TENNIS",
-  "visitante": "OLD CHRISTIANS CLUB"
  },
  {
   "serie": "18P",
@@ -201,13 +194,6 @@
   "cancha": "SAGRADA FAMILIA",
   "local": "CLUB SOCIAL PIEDRAS BLANCAS",
   "visitante": "CRANDON UNIVERSITARIO"
- },
- {
-  "serie": "18A",
-  "fechaHora": "2026-12-06 15:30:00",
-  "cancha": "SCUOLA ITALIANA",
-  "local": "SCUOLA PALERMO",
-  "visitante": "ACADEMIA FRM"
  },
  {
   "serie": "18B",
