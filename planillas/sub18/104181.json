@@ -18,8 +18,8 @@
   "rueda": "3",
   "Divisional": "SUB18 AMISTAD",
   "Cancha": "COMPLEJO LOS NOGALES",
-  "Fecha_Inicio": "2026-12-01 21:30:00",
-  "Fecha_fin": "2026-12-01 21:30:00",
+  "Fecha_Inicio": "2026-12-01 21:45:00",
+  "Fecha_fin": "2026-12-01 21:45:00",
   "Locatario": "NACIONAL UNIVERSITARIO",
   "goles_locatario": "4",
   "puntos_locatario": "3",
@@ -29,12 +29,268 @@
   "walk_over": "0",
   "observaciones": null
  },
- "titularesL": [],
- "titularesV": [],
- "cambiosL": [],
- "cambiosV": [],
- "golesL": [],
- "golesV": [],
+ "titularesL": [
+  {
+   "carne": "59057",
+   "Nombre": "LAUTARO ROMAN GALARRAGA",
+   "camiseta": "1",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "68108",
+   "Nombre": "GAEL MARQUEZ",
+   "camiseta": "24",
+   "Capitan": ""
+  },
+  {
+   "carne": "63621",
+   "Nombre": "RAUL ERNESTO GONZALEZ",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "69106",
+   "Nombre": "JUAN PABLO VIERA",
+   "camiseta": "37",
+   "Capitan": ""
+  },
+  {
+   "carne": "63362",
+   "Nombre": "TOMAS VALENTINO MARRONE",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "68674",
+   "Nombre": "SANTIAGO VIERA",
+   "camiseta": "41",
+   "Capitan": ""
+  },
+  {
+   "carne": "68428",
+   "Nombre": "FRANCISCO VIDIELLA",
+   "camiseta": "57",
+   "Capitan": ""
+  },
+  {
+   "carne": "64528",
+   "Nombre": "SANTIAGO COPATTI",
+   "camiseta": "43",
+   "Capitan": ""
+  },
+  {
+   "carne": "64496",
+   "Nombre": "NICOLAS MARTINEZ",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "66333",
+   "Nombre": "EMILIANO SANCHEZ",
+   "camiseta": "59",
+   "Capitan": ""
+  },
+  {
+   "carne": "61855",
+   "Nombre": "LUCAS NAHUM SANTOS",
+   "camiseta": "36",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "67738",
+   "Nombre": "IGNACIO MIGUEL LOPEZ",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "65681",
+   "Nombre": "NICOLAS IGNACIO LARROSA",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "56571",
+   "Nombre": "SANTIAGO GUSTAVO ALVAREZ",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "68029",
+   "Nombre": "MARCO VERNASSA",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "67236",
+   "Nombre": "FACUNDO DUARTE",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "67304",
+   "Nombre": "JUAN MANUEL PAZOS",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "67175",
+   "Nombre": "FACUNDO AGUSTIN DUARTE",
+   "camiseta": "46",
+   "Capitan": ""
+  },
+  {
+   "carne": "68490",
+   "Nombre": "NICOLAS ANTONIO DIAZ",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "57617",
+   "Nombre": "JUAN IGNACIO ARRILLAGA",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "65468",
+   "Nombre": "IVAN LAUTARO MORALES",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "69187",
+   "Nombre": "MATEO ISMAEL CHARLE FAGUNDEZ",
+   "camiseta": "32",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "64496",
+   "Jug_Sale": "NICOLAS MARTINEZ",
+   "CarneEntra": "62764",
+   "Jug_Entra": "PATRICIO TADEO LARROSA",
+   "camiseta": "26",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "63362",
+   "Jug_Sale": "TOMAS VALENTINO MARRONE",
+   "CarneEntra": "64541",
+   "Jug_Entra": "VALENTINO SANCHEZ",
+   "camiseta": "52",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "64528",
+   "Jug_Sale": "SANTIAGO COPATTI",
+   "CarneEntra": "60545",
+   "Jug_Entra": "TADEO ELIAS ORLANDO",
+   "camiseta": "47",
+   "minutos": "68"
+  },
+  {
+   "CarneSale": "66333",
+   "Jug_Sale": "EMILIANO SANCHEZ",
+   "CarneEntra": "64368",
+   "Jug_Entra": "MATHIAS JOAQUIN LOPEZ",
+   "camiseta": "28",
+   "minutos": "79"
+  },
+  {
+   "CarneSale": "68108",
+   "Jug_Sale": "GAEL MARQUEZ",
+   "CarneEntra": "64543",
+   "Jug_Entra": "SEBASTIAN RODRIGUEZ",
+   "camiseta": "51",
+   "minutos": "87"
+  },
+  {
+   "CarneSale": "63621",
+   "Jug_Sale": "RAUL ERNESTO GONZALEZ",
+   "CarneEntra": "60539",
+   "Jug_Entra": "MATEO EZEQUIEL RODRIGUEZ",
+   "camiseta": "50",
+   "minutos": "87"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "65468",
+   "Jug_Sale": "IVAN LAUTARO MORALES",
+   "CarneEntra": "67233",
+   "Jug_Entra": "RENZO SAMUEL GENTILIO",
+   "camiseta": "9",
+   "minutos": "25"
+  },
+  {
+   "CarneSale": "67236",
+   "Jug_Sale": "FACUNDO DUARTE",
+   "CarneEntra": "67174",
+   "Jug_Entra": "MARTIN TIAGO LIMA",
+   "camiseta": "18",
+   "minutos": "52"
+  },
+  {
+   "CarneSale": "69187",
+   "Jug_Sale": "MATEO ISMAEL CHARLE FAGUNDEZ",
+   "CarneEntra": "65479",
+   "Jug_Entra": "NAHUEL LUCIANO MONTENEGRO",
+   "camiseta": "19",
+   "minutos": "61"
+  },
+  {
+   "CarneSale": "67304",
+   "Jug_Sale": "JUAN MANUEL PAZOS",
+   "CarneEntra": "65468",
+   "Jug_Entra": "IVAN LAUTARO MORALES",
+   "camiseta": "21",
+   "minutos": "61"
+  },
+  {
+   "CarneSale": "68029",
+   "Jug_Sale": "MARCO VERNASSA",
+   "CarneEntra": "67233",
+   "Jug_Entra": "RENZO SAMUEL GENTILIO",
+   "camiseta": "15",
+   "minutos": "70"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "60539",
+   "Nombre": "MATEO EZEQUIEL RODRIGUEZ",
+   "minutos": "88",
+   "EnContra": "0"
+  },
+  {
+   "carne": "61855",
+   "Nombre": "LUCAS NAHUM SANTOS",
+   "minutos": "18",
+   "EnContra": "0"
+  },
+  {
+   "carne": "61855",
+   "Nombre": "LUCAS NAHUM SANTOS",
+   "minutos": "29",
+   "EnContra": "0"
+  },
+  {
+   "carne": "68428",
+   "Nombre": "FRANCISCO VIDIELLA",
+   "minutos": "56",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "67175",
+   "Nombre": "FACUNDO AGUSTIN DUARTE",
+   "minutos": "25",
+   "EnContra": "1"
+  }
+ ],
  "expulsadosL": [],
  "expulsadosV": []
 }

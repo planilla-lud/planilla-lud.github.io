@@ -56,11 +56,25 @@
   "visitante": "SAN PABLO UNIVERSITARIO"
  },
  {
+  "serie": "18C",
+  "fechaHora": "2026-12-03 20:00:00",
+  "cancha": "CAMPUS JESUS MARIA (S. GOMEZ)",
+  "local": "TENIS EL PINAR",
+  "visitante": "CLUB JESUS MARIA"
+ },
+ {
   "serie": "18P",
   "fechaHora": "2026-12-04 18:00:00",
   "cancha": "BRITISH SCHOOL",
   "local": "OLD BOYS CLUB",
   "visitante": "E.L.F."
+ },
+ {
+  "serie": "18O",
+  "fechaHora": "2026-12-04 19:00:00",
+  "cancha": "ST. BRENDANS",
+  "local": "OLD BRENDANS CLUB",
+  "visitante": "MARISTAS DEPORTIVO"
  },
  {
   "serie": "18O",
@@ -96,13 +110,6 @@
   "cancha": "VILLA MARIA",
   "local": "DEPORTIVO MORON",
   "visitante": "DEPORTIVO LS UNIVERSITARIO"
- },
- {
-  "serie": "18O",
-  "fechaHora": "2026-12-06 15:30:00",
-  "cancha": "ST. BRENDANS",
-  "local": "OLD BRENDANS CLUB",
-  "visitante": "MARISTAS DEPORTIVO"
  },
  {
   "serie": "18O",
@@ -161,20 +168,6 @@
   "visitante": "SEMINARIO UNIVERSITARIO"
  },
  {
-  "serie": "18C",
-  "fechaHora": "2026-12-06 15:30:00",
-  "cancha": "TENIS EL PINAR",
-  "local": "TENIS EL PINAR",
-  "visitante": "CLUB JESUS MARIA"
- },
- {
-  "serie": "18C",
-  "fechaHora": "2026-12-06 15:30:00",
-  "cancha": "COMPLEJO DEP. y SAL, EL RINCON",
-  "local": "UNIVERSITARIO VERONES",
-  "visitante": "SAN AGUSTIN"
- },
- {
   "serie": "18F",
   "fechaHora": "2026-12-06 15:30:00",
   "cancha": "ACADEMIA",
@@ -201,6 +194,13 @@
   "cancha": "WALKOVER",
   "local": "ANGLO SCHOOL UNIVERSITARIO",
   "visitante": "JUAN XXIII"
+ },
+ {
+  "serie": "18C",
+  "fechaHora": "2026-12-30 00:00:00",
+  "cancha": "WALKOVER",
+  "local": "UNIVERSITARIO VERONES",
+  "visitante": "SAN AGUSTIN"
  },
  {
   "serie": "18A",

@@ -63,18 +63,18 @@
   "visitante": "LA BLANQUEADA"
  },
  {
+  "serie": "16P",
+  "fechaHora": "2026-12-04 21:00:00",
+  "cancha": "PICHINCHA",
+  "local": "LA ESCALINATA",
+  "visitante": "TACUAREMBO UNIVERSITARIO"
+ },
+ {
   "serie": "16O",
   "fechaHora": "2026-12-06 13:30:00",
   "cancha": "COMPLEJO SCHIAFFINO (LAVALLEJA",
   "local": "CLUB NAUTICO",
   "visitante": "OLD WOODLANDS CLUB"
- },
- {
-  "serie": "16P",
-  "fechaHora": "2026-12-06 13:30:00",
-  "cancha": "PICHINCHA",
-  "local": "LA ESCALINATA",
-  "visitante": "TACUAREMBO UNIVERSITARIO"
  },
  {
   "serie": "16B",
