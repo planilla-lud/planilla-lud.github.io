@@ -1,0 +1,332 @@
+{
+ "id": "104184",
+ "categoria": "sub18",
+ "serie": "18A",
+ "fecha": 9,
+ "fechaHora": "2026-12-01 19:00:00",
+ "cancha": "COMPLEJO LOS NOGALES",
+ "local": "ACADEMIA FRM",
+ "visitante": "ARQUITECTURA JRS.",
+ "gl": 2,
+ "gv": 5,
+ "detalle": {
+  "nro_partido": "530",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB 18 ",
+  "categoria": "SUB 18 MASCULINO",
+  "rueda": "3",
+  "Divisional": "SUB18 AMISTAD",
+  "Cancha": "COMPLEJO LOS NOGALES",
+  "Fecha_Inicio": "2026-12-01 20:45:00",
+  "Fecha_fin": "2026-12-01 20:45:00",
+  "Locatario": "ACADEMIA FRM",
+  "goles_locatario": "2",
+  "puntos_locatario": "0",
+  "Visitante": "ARQUITECTURA JRS.",
+  "goles_visitante": "5",
+  "puntos_visitante": "3",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "61085",
+   "Nombre": "FABRIZIO PERRONE",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "69205",
+   "Nombre": "THIAGO SANTO",
+   "camiseta": "81",
+   "Capitan": ""
+  },
+  {
+   "carne": "62963",
+   "Nombre": "VALENTIN MANUEL RODRIGUEZ",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "64806",
+   "Nombre": "JOAQUIN NAHUEL AQUINO",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "59062",
+   "Nombre": "MARTIN ANDRES ALBORNOZ",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "68595",
+   "Nombre": "LAUTARO MARTINEZ",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "62765",
+   "Nombre": "BENJAMIN DELGADO",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "65657",
+   "Nombre": "MATIAS OXANDABARAT",
+   "camiseta": "28",
+   "Capitan": ""
+  },
+  {
+   "carne": "65530",
+   "Nombre": "JUAN PABLO ORREGO",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "68127",
+   "Nombre": "ALEJO EZEQUIEL LEFKO",
+   "camiseta": "0",
+   "Capitan": ""
+  },
+  {
+   "carne": "68596",
+   "Nombre": "MARCOS BRIAN",
+   "camiseta": "24",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "66534",
+   "Nombre": "GONZALO MARTIN LLOVET",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "66335",
+   "Nombre": "AGUSTIN CUÑA",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "57788",
+   "Nombre": "MANUEL BERMUDEZ",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "59461",
+   "Nombre": "FEDERICO MAIORANA",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "65791",
+   "Nombre": "BENJAMIN MARTINEZ",
+   "camiseta": "44",
+   "Capitan": ""
+  },
+  {
+   "carne": "61802",
+   "Nombre": "MATEO ZOLESSI",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "62955",
+   "Nombre": "LAUTARO BENJAMIN DI GENOVA",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "68957",
+   "Nombre": "SANTIAGO TRIAS",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "63154",
+   "Nombre": "FELIPE GARZINA",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "64584",
+   "Nombre": "MANUEL SUAREZ",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "66051",
+   "Nombre": "GUILLERMO SANTIAGO RUSSO",
+   "camiseta": "9",
+   "Capitan": "(C)"
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "61085",
+   "Jug_Sale": "FABRIZIO PERRONE",
+   "CarneEntra": "68601",
+   "Jug_Entra": "LUCIANO ANTONIO SILVERA",
+   "camiseta": "25",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "69205",
+   "Jug_Sale": "THIAGO SANTO",
+   "CarneEntra": "61166",
+   "Jug_Entra": "ADRIAN NICOLAS BORDA",
+   "camiseta": "16",
+   "minutos": "27"
+  },
+  {
+   "CarneSale": "59062",
+   "Jug_Sale": "MARTIN ANDRES ALBORNOZ",
+   "CarneEntra": "69017",
+   "Jug_Entra": "FEDERICO ROBERTO RECOBA",
+   "camiseta": "49",
+   "minutos": "66"
+  },
+  {
+   "CarneSale": "64806",
+   "Jug_Sale": "JOAQUIN NAHUEL AQUINO",
+   "CarneEntra": "69018",
+   "Jug_Entra": "AARON NICOLAS GARCIA",
+   "camiseta": "99",
+   "minutos": "76"
+  },
+  {
+   "CarneSale": "65530",
+   "Jug_Sale": "JUAN PABLO ORREGO",
+   "CarneEntra": "64806",
+   "Jug_Entra": "JOAQUIN NAHUEL AQUINO",
+   "camiseta": "30",
+   "minutos": "85"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "63154",
+   "Jug_Sale": "FELIPE GARZINA",
+   "CarneEntra": "56059",
+   "Jug_Entra": "MARTIN REYES",
+   "camiseta": "17",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "63154",
+   "Jug_Sale": "FELIPE GARZINA",
+   "CarneEntra": "66090",
+   "Jug_Entra": "TEO CASAS",
+   "camiseta": "12",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "64584",
+   "Jug_Sale": "MANUEL SUAREZ",
+   "CarneEntra": "65989",
+   "Jug_Entra": "BENJAMIN EZEQUIEL MENDEZ",
+   "camiseta": "19",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "65791",
+   "Jug_Sale": "BENJAMIN MARTINEZ",
+   "CarneEntra": "66535",
+   "Jug_Entra": "PABLO CAPUTI",
+   "camiseta": "16",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "59461",
+   "Jug_Sale": "FEDERICO MAIORANA",
+   "CarneEntra": "63154",
+   "Jug_Entra": "FELIPE GARZINA",
+   "camiseta": "4",
+   "minutos": "74"
+  },
+  {
+   "CarneSale": "68957",
+   "Jug_Sale": "SANTIAGO TRIAS",
+   "CarneEntra": "64584",
+   "Jug_Entra": "MANUEL SUAREZ",
+   "camiseta": "15",
+   "minutos": "74"
+  },
+  {
+   "CarneSale": "61802",
+   "Jug_Sale": "MATEO ZOLESSI",
+   "CarneEntra": "65791",
+   "Jug_Entra": "BENJAMIN MARTINEZ",
+   "camiseta": "44",
+   "minutos": "76"
+  },
+  {
+   "CarneSale": "62955",
+   "Jug_Sale": "LAUTARO BENJAMIN DI GENOVA",
+   "CarneEntra": "59461",
+   "Jug_Entra": "FEDERICO MAIORANA",
+   "camiseta": "2",
+   "minutos": "85"
+  },
+  {
+   "CarneSale": "65791",
+   "Jug_Sale": "BENJAMIN MARTINEZ",
+   "CarneEntra": "68957",
+   "Jug_Entra": "SANTIAGO TRIAS",
+   "camiseta": "22",
+   "minutos": "88"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "65530",
+   "Nombre": "JUAN PABLO ORREGO",
+   "minutos": "50",
+   "EnContra": "0"
+  },
+  {
+   "carne": "68596",
+   "Nombre": "MARCOS BRIAN",
+   "minutos": "19",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "56059",
+   "Nombre": "MARTIN REYES",
+   "minutos": "85",
+   "EnContra": "1"
+  },
+  {
+   "carne": "57788",
+   "Nombre": "MANUEL BERMUDEZ",
+   "minutos": "10",
+   "EnContra": "1"
+  },
+  {
+   "carne": "64584",
+   "Nombre": "MANUEL SUAREZ",
+   "minutos": "21",
+   "EnContra": "1"
+  },
+  {
+   "carne": "64584",
+   "Nombre": "MANUEL SUAREZ",
+   "minutos": "25",
+   "EnContra": "1"
+  },
+  {
+   "carne": "64584",
+   "Nombre": "MANUEL SUAREZ",
+   "minutos": "58",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}
