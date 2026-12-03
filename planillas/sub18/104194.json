@@ -1,0 +1,306 @@
+{
+ "id": "104194",
+ "categoria": "sub18",
+ "serie": "18A",
+ "fecha": 9,
+ "fechaHora": "2026-12-02 20:30:00",
+ "cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+ "local": "LA BLANQUEADA",
+ "visitante": "SANTA ELENA LAGOMAR",
+ "gl": 2,
+ "gv": 2,
+ "detalle": {
+  "nro_partido": "528",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB 18 ",
+  "categoria": "SUB 18 MASCULINO",
+  "rueda": "3",
+  "Divisional": "SUB18 AMISTAD",
+  "Cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+  "Fecha_Inicio": "2026-12-02 22:20:00",
+  "Fecha_fin": "2026-12-02 22:20:00",
+  "Locatario": "LA BLANQUEADA",
+  "goles_locatario": "2",
+  "puntos_locatario": "1",
+  "Visitante": "SANTA ELENA LAGOMAR",
+  "goles_visitante": "2",
+  "puntos_visitante": "1",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "67890",
+   "Nombre": "LUCAS EZEQUIEL PASSADORE",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "64720",
+   "Nombre": "DANIEL MAXIMILIANO FUCE",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "66906",
+   "Nombre": "RENZO SANTIAGO CANZANI",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "67645",
+   "Nombre": "AGUSTIN DA SILVA",
+   "camiseta": "70",
+   "Capitan": ""
+  },
+  {
+   "carne": "68264",
+   "Nombre": "JOAQUIN MERCADO",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "64702",
+   "Nombre": "JUAN BAUTISTA POLERO",
+   "camiseta": "91",
+   "Capitan": ""
+  },
+  {
+   "carne": "66021",
+   "Nombre": "AGUSTIN FERNANDO VIDAL",
+   "camiseta": "0",
+   "Capitan": ""
+  },
+  {
+   "carne": "68514",
+   "Nombre": "LAUTARO ESCALANTE",
+   "camiseta": "99",
+   "Capitan": ""
+  },
+  {
+   "carne": "68661",
+   "Nombre": "GENNARO MAZZIOTTI",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "62312",
+   "Nombre": "MARCELO JAVIER SPANO",
+   "camiseta": "10",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "68245",
+   "Nombre": "RENZO MADAMO",
+   "camiseta": "41",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "57824",
+   "Nombre": "JOAQUIN DE AVILA",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "57455",
+   "Nombre": "DEVIN NOAH SALDAÑA",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "57817",
+   "Nombre": "SANTIAGO PALO",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "60617",
+   "Nombre": "MATEO SCARONE",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "57807",
+   "Nombre": "BENJAMIN BARLOCCI",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "60632",
+   "Nombre": "LEANDRO FERNANDEZ",
+   "camiseta": "25",
+   "Capitan": ""
+  },
+  {
+   "carne": "60633",
+   "Nombre": "MIRKO ANGEL IBARBURU",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "57813",
+   "Nombre": "BRUNO CAMADINI",
+   "camiseta": "92",
+   "Capitan": ""
+  },
+  {
+   "carne": "57797",
+   "Nombre": "JUAN CRUZ GÜENA",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "68856",
+   "Nombre": "JUAN VALENTINO BERRUTTI",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "66424",
+   "Nombre": "JUAN GUICHON",
+   "camiseta": "12",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "67890",
+   "Jug_Sale": "LUCAS EZEQUIEL PASSADORE",
+   "CarneEntra": "64229",
+   "Jug_Entra": "BRUNO GARAY",
+   "camiseta": "9",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "64720",
+   "Jug_Sale": "DANIEL MAXIMILIANO FUCE",
+   "CarneEntra": "59410",
+   "Jug_Entra": "SEBASTIAN MARTINEZ",
+   "camiseta": "4",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "66906",
+   "Jug_Sale": "RENZO SANTIAGO CANZANI",
+   "CarneEntra": "60153",
+   "Jug_Entra": "LAUTARO FRANCISCO MERNIES",
+   "camiseta": "7",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "67645",
+   "Jug_Sale": "AGUSTIN DA SILVA",
+   "CarneEntra": "68263",
+   "Jug_Entra": "LUCA SOCA",
+   "camiseta": "10",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "68264",
+   "Jug_Sale": "JOAQUIN MERCADO",
+   "CarneEntra": "63508",
+   "Jug_Entra": "MATEO DANIEL GREGORIO",
+   "camiseta": "10",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "64702",
+   "Jug_Sale": "JUAN BAUTISTA POLERO",
+   "CarneEntra": "59051",
+   "Jug_Entra": "IGNACIO DEL PRESTITO",
+   "camiseta": "21",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "66021",
+   "Jug_Sale": "AGUSTIN FERNANDO VIDAL",
+   "CarneEntra": "67428",
+   "Jug_Entra": "LUCAS CIMIRRO",
+   "camiseta": "15",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "68514",
+   "Jug_Sale": "LAUTARO ESCALANTE",
+   "CarneEntra": "59394",
+   "Jug_Entra": "MARTIN MORRA",
+   "camiseta": "25",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "68661",
+   "Jug_Sale": "GENNARO MAZZIOTTI",
+   "CarneEntra": "66024",
+   "Jug_Entra": "DANILO PABLO RODRIGUEZ",
+   "camiseta": "17",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "62312",
+   "Jug_Sale": "MARCELO JAVIER SPANO",
+   "CarneEntra": "62084",
+   "Jug_Entra": "SANTIAGO PEREIRA",
+   "camiseta": "3",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "68245",
+   "Jug_Sale": "RENZO MADAMO",
+   "CarneEntra": "65979",
+   "Jug_Entra": "THIAGO JOAQUIN MARTINEZ",
+   "camiseta": "8",
+   "minutos": "45"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "68856",
+   "Jug_Sale": "JUAN VALENTINO BERRUTTI",
+   "CarneEntra": "66424",
+   "Jug_Entra": "JUAN GUICHON",
+   "camiseta": "32",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "66424",
+   "Jug_Sale": "JUAN GUICHON",
+   "CarneEntra": "57806",
+   "Jug_Entra": "TOMAS ELIZEIRE",
+   "camiseta": "32",
+   "minutos": "45"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "62312",
+   "Nombre": "MARCELO JAVIER SPANO",
+   "minutos": "21",
+   "EnContra": "0"
+  },
+  {
+   "carne": "68264",
+   "Nombre": "JOAQUIN MERCADO",
+   "minutos": "38",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "57797",
+   "Nombre": "JUAN CRUZ GÜENA",
+   "minutos": "65",
+   "EnContra": "1"
+  },
+  {
+   "carne": "57797",
+   "Nombre": "JUAN CRUZ GÜENA",
+   "minutos": "85",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

@@ -15953,8 +15953,8 @@
  {
   "tipo": "fallo",
   "fecha": "2026-11-18",
-  "partido": "117",
-  "serie": "B-S20",
+  "partido": "1146",
+  "serie": "FTA",
   "carne": "43148",
   "nombre": "ELAL CAMILO SANS",
   "club": "PALLOTTI UNIVERSITARIO",
@@ -15979,8 +15979,8 @@
  {
   "tipo": "fallo",
   "fecha": "2026-11-18",
-  "partido": "117",
-  "serie": "B-S20",
+  "partido": "1146",
+  "serie": "FTA",
   "carne": "48519",
   "nombre": "NICOLAS ERNESTO SUBERBIE",
   "club": "PALLOTTI UNIVERSITARIO",
@@ -15992,8 +15992,8 @@
  {
   "tipo": "fallo",
   "fecha": "2026-11-18",
-  "partido": "117",
-  "serie": "B-S20",
+  "partido": "1146",
+  "serie": "FTA",
   "carne": "52350",
   "nombre": "MATIAS IRAZABAL",
   "club": "FLORES UNIVERSITARIO",
@@ -16005,8 +16005,8 @@
  {
   "tipo": "fallo",
   "fecha": "2026-11-18",
-  "partido": "117",
-  "serie": "B-S20",
+  "partido": "1146",
+  "serie": "FTA",
   "carne": "55085",
   "nombre": "MATIAS LIÑARES",
   "club": "PALLOTTI UNIVERSITARIO",
@@ -16018,8 +16018,8 @@
  {
   "tipo": "fallo",
   "fecha": "2026-11-18",
-  "partido": "117",
-  "serie": "B-S20",
+  "partido": "1146",
+  "serie": "FTA",
   "carne": "58096",
   "nombre": "SANTIAGO LUNGO",
   "club": "PALLOTTI UNIVERSITARIO",
@@ -16031,8 +16031,8 @@
  {
   "tipo": "fallo",
   "fecha": "2026-11-18",
-  "partido": "117",
-  "serie": "B-S20",
+  "partido": "1146",
+  "serie": "FTA",
   "carne": "58511",
   "nombre": "LUCAS MOLINA",
   "club": "FLORES UNIVERSITARIO",
@@ -16044,8 +16044,8 @@
  {
   "tipo": "fallo",
   "fecha": "2026-11-18",
-  "partido": "117",
-  "serie": "B-S20",
+  "partido": "1146",
+  "serie": "FTA",
   "carne": "61817",
   "nombre": "JHONATAN BALBINO VIERA",
   "club": "FLORES UNIVERSITARIO",
@@ -16362,8 +16362,8 @@
   "nombre": "BRUNO DANILO MOSERLE",
   "club": "NUESTRA SEÑORA DE LOURDES",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -16388,8 +16388,8 @@
   "nombre": "CRISTIAN CARBALLO",
   "club": "BELLA UNION UNIVERSITARIO",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -16479,8 +16479,8 @@
   "nombre": "MATEO ROLDOS",
   "club": "OLD WOODLANDS CLUB",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -16492,8 +16492,8 @@
   "nombre": "JUAN PABLO SILVIO NICOLETTI",
   "club": "SAN ISIDRO LOMAS UNIVERSITARIO",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -16505,8 +16505,8 @@
   "nombre": "JUAN IGNACIO VAZ",
   "club": "DEPORTIVO LS UNIVERSITARIO",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -16518,8 +16518,8 @@
   "nombre": "FACUNDO JAVIER GODOY",
   "club": "NACIONAL UNIVERSITARIO",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -16531,8 +16531,99 @@
   "nombre": "JOSE ANDRES MARQUEZ",
   "club": "DEPORTIVO LS UNIVERSITARIO",
   "sancion": "SANCIÓN AUTOMÁTICA",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
+  "texto": "Sanción generada automáticamente por expulsión en el partido"
+ },
+ {
+  "tipo": "automatica",
+  "fecha": "2026-12-02",
+  "partido": "1146",
+  "serie": "FTA",
+  "carne": "41494",
+  "nombre": "SERGIO JAVIER HEREDIA",
+  "club": "FLORES UNIVERSITARIO",
+  "sancion": "SANCIÓN AUTOMÁTICA",
   "fechas": 1,
   "detalle": "F:1 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-03",
+  "partido": "9",
+  "serie": "THM4",
+  "carne": "41519",
+  "nombre": "MATEO ROLDOS",
+  "club": "OLD WOODLANDS CLUB",
+  "sancion": "SUSPENDIDO",
+  "fechas": 2,
+  "detalle": "F:2 - UR:0",
+  "texto": "Art. 149 del C.P. Que cumpla en todas las categorías de la disciplina deportiva."
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-03",
+  "partido": "4",
+  "serie": "THM8",
+  "carne": "49701",
+  "nombre": "CRISTIAN CARBALLO",
+  "club": "BELLA UNION UNIVERSITARIO",
+  "sancion": "SUSPENDIDO",
+  "fechas": 1,
+  "detalle": "F:1 - UR:0",
+  "texto": "Art. 151 del C.P"
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-03",
+  "partido": "5",
+  "serie": "THM8",
+  "carne": "54357",
+  "nombre": "JUAN PEDRO GUERRA",
+  "club": "SAN ISIDRO LOMAS UNIVERSITARIO",
+  "sancion": "SUSPENDIDO",
+  "fechas": 1,
+  "detalle": "F:1 - UR:0",
+  "texto": "Art. 151 del C.P. Que cumpla en todas las categorías de la disciplina deportiva."
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-03",
+  "partido": "10",
+  "serie": "THM4",
+  "carne": "54846",
+  "nombre": "JUAN IGNACIO VAZ",
+  "club": "DEPORTIVO LS UNIVERSITARIO",
+  "sancion": "SUSPENDIDO",
+  "fechas": 2,
+  "detalle": "F:2 - UR:2",
+  "texto": "Art. 146 del C.P. Que cumpla en todas las categorías de la disciplina deportiva."
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-03",
+  "partido": "9",
+  "serie": "THM4",
+  "carne": "56666",
+  "nombre": "FACUNDO JAVIER GODOY",
+  "club": "NACIONAL UNIVERSITARIO",
+  "sancion": "SUSPENDIDO",
+  "fechas": 1,
+  "detalle": "F:1 - UR:1",
+  "texto": "Art. 149 del C.P. Que cumpla en todas las categorías de la disciplina deportiva."
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-03",
+  "partido": "10",
+  "serie": "THM4",
+  "carne": "59766",
+  "nombre": "JOSE ANDRES MARQUEZ",
+  "club": "DEPORTIVO LS UNIVERSITARIO",
+  "sancion": "SUSPENDIDO",
+  "fechas": 1,
+  "detalle": "F:1 - UR:1",
+  "texto": "Art. 146 del C.P. Que cumpla en todas las categorías de la disciplina deportiva."
  }
 ]

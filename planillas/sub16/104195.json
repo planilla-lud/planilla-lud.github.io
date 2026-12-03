@@ -1,0 +1,278 @@
+{
+ "id": "104195",
+ "categoria": "sub16",
+ "serie": "16P",
+ "fecha": 6,
+ "fechaHora": "2026-12-01 20:00:00",
+ "cancha": "CIUDAD DEPORTIVA LS",
+ "local": "DEPORTIVO MORON",
+ "visitante": "DEPORTIVO LS UNIVERSITARIO",
+ "gl": 2,
+ "gv": 3,
+ "detalle": {
+  "nro_partido": "331",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB 16 ",
+  "categoria": "SUB 16 MASCULINO",
+  "rueda": "3",
+  "Divisional": "SUB16 PLATA",
+  "Cancha": "CIUDAD DEPORTIVA LS",
+  "Fecha_Inicio": "2026-12-01 21:40:00",
+  "Fecha_fin": "2026-12-01 21:40:00",
+  "Locatario": "DEPORTIVO MORON",
+  "goles_locatario": "2",
+  "puntos_locatario": "0",
+  "Visitante": "DEPORTIVO LS UNIVERSITARIO",
+  "goles_visitante": "3",
+  "puntos_visitante": "3",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "66814",
+   "Nombre": "LUCIO AGUSTIN BENITEZ",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "63588",
+   "Nombre": "JUAN IGNACIO RAIMONDO",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "62923",
+   "Nombre": "FRANCISCO CROSSA",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "68912",
+   "Nombre": "JOHANN SANTIAGO FERNANDEZ",
+   "camiseta": "29",
+   "Capitan": ""
+  },
+  {
+   "carne": "67864",
+   "Nombre": "TOMAS FERRANDO",
+   "camiseta": "25",
+   "Capitan": ""
+  },
+  {
+   "carne": "67492",
+   "Nombre": "EZEQUIEL PERDOMO",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "61458",
+   "Nombre": "GERONIMO RODRIGUEZ",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "67862",
+   "Nombre": "LAUTARO GASTON GIORDANO",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "67499",
+   "Nombre": "FRANCO SILVA",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "61560",
+   "Nombre": "ANTONIO CARVALLIDO",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "61456",
+   "Nombre": "EMILIANO ANDRES OCAMPO",
+   "camiseta": "30",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "60380",
+   "Nombre": "MANUEL FERNANDEZ",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "61544",
+   "Nombre": "SANTINO CASTELLI",
+   "camiseta": "16",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "63049",
+   "Nombre": "EMILIANO MACIEL",
+   "camiseta": "26",
+   "Capitan": ""
+  },
+  {
+   "carne": "64051",
+   "Nombre": "JUAN MANUEL SOSA",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "64314",
+   "Nombre": "SANTIAGO MANUEL RODRIGUEZ",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "64297",
+   "Nombre": "LUCA MATEO ARDID",
+   "camiseta": "80",
+   "Capitan": ""
+  },
+  {
+   "carne": "64303",
+   "Nombre": "MATIAS OLARAN",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "64309",
+   "Nombre": "JANO ALFONSO ARGÜELLO",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "67871",
+   "Nombre": "MATEO EZEQUIEL PAGUA",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "62926",
+   "Nombre": "DIEGO GUIRADO",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "69152",
+   "Nombre": "RUBEN FELIPE GURIDI",
+   "camiseta": "27",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "67492",
+   "Jug_Sale": "EZEQUIEL PERDOMO",
+   "CarneEntra": "67497",
+   "Jug_Entra": "VALENTINO LOPEZ",
+   "camiseta": "77",
+   "minutos": "57"
+  },
+  {
+   "CarneSale": "67862",
+   "Jug_Sale": "LAUTARO GASTON GIORDANO",
+   "CarneEntra": "61494",
+   "Jug_Entra": "BAUTISTA MIRABAL",
+   "camiseta": "15",
+   "minutos": "57"
+  },
+  {
+   "CarneSale": "67492",
+   "Jug_Sale": "EZEQUIEL PERDOMO",
+   "CarneEntra": "67491",
+   "Jug_Entra": "FELIPE SABIANO",
+   "camiseta": "5",
+   "minutos": "60"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "64051",
+   "Jug_Sale": "JUAN MANUEL SOSA",
+   "CarneEntra": "64052",
+   "Jug_Entra": "NICOLAS VALENTINO IFRAN",
+   "camiseta": "22",
+   "minutos": "68"
+  },
+  {
+   "CarneSale": "62926",
+   "Jug_Sale": "DIEGO GUIRADO",
+   "CarneEntra": "67651",
+   "Jug_Entra": "BENJAMIN TRICOTTI",
+   "camiseta": "21",
+   "minutos": "68"
+  },
+  {
+   "CarneSale": "63049",
+   "Jug_Sale": "EMILIANO MACIEL",
+   "CarneEntra": "67077",
+   "Jug_Entra": "MAXIMILIANO ANDRES ACOSTA",
+   "camiseta": "18",
+   "minutos": "68"
+  },
+  {
+   "CarneSale": "64309",
+   "Jug_Sale": "JANO ALFONSO ARGÜELLO",
+   "CarneEntra": "62893",
+   "Jug_Entra": "AGUSTIN FERNANDEZ",
+   "camiseta": "20",
+   "minutos": "78"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "67499",
+   "Nombre": "FRANCO SILVA",
+   "minutos": "39",
+   "EnContra": "0"
+  },
+  {
+   "carne": "67499",
+   "Nombre": "FRANCO SILVA",
+   "minutos": "60",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "60380",
+   "Nombre": "MANUEL FERNANDEZ",
+   "minutos": "24",
+   "EnContra": "1"
+  },
+  {
+   "carne": "60380",
+   "Nombre": "MANUEL FERNANDEZ",
+   "minutos": "43",
+   "EnContra": "1"
+  },
+  {
+   "carne": "60380",
+   "Nombre": "MANUEL FERNANDEZ",
+   "minutos": "50",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [
+  {
+   "Nombre": "FRANCO SILVA",
+   "observaciones": ""
+  }
+ ],
+ "expulsadosV": [
+  {
+   "Nombre": "SANTIAGO MANUEL RODRIGUEZ",
+   "observaciones": ""
+  },
+  {
+   "Nombre": "RUBEN FELIPE GURIDI",
+   "observaciones": ""
+  }
+ ]
+}

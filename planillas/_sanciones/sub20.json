@@ -8042,8 +8042,8 @@
   "nombre": "JOAQUIN ARMANDO PIRIZ",
   "club": "ALEMAN UNIVERSITARIO",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -8068,8 +8068,8 @@
   "nombre": "JOAQUIN MUNIZ",
   "club": "ISASA UNIVERSITARIO",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -8081,8 +8081,8 @@
   "nombre": "SANTIAGO SARTI",
   "club": "CARRASCO POLO CLUB",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -8094,8 +8094,60 @@
   "nombre": "ELIAN SHARIM TEJERIA",
   "club": "COLEGIO SANTA ELENA",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-03",
+  "partido": "5",
+  "serie": "20THS",
+  "carne": "56489",
+  "nombre": "JOAQUIN MUNIZ",
+  "club": "ISASA UNIVERSITARIO",
+  "sancion": "SUSPENDIDO",
+  "fechas": 5,
+  "detalle": "F:5 - UR:0",
+  "texto": "Art. 132, 133 del C.P"
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-03",
+  "partido": "5",
+  "serie": "20THS",
+  "carne": "59446",
+  "nombre": "SANTIAGO SARTI",
+  "club": "CARRASCO POLO CLUB",
+  "sancion": "SUSPENDIDO",
+  "fechas": 3,
+  "detalle": "F:3 - UR:0",
+  "texto": "Art. 149 , 133 del C.P"
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-03",
+  "partido": "6",
+  "serie": "20THS",
+  "carne": "62530",
+  "nombre": "ELIAN SHARIM TEJERIA",
+  "club": "COLEGIO SANTA ELENA",
+  "sancion": "SUSPENDIDO",
+  "fechas": 2,
+  "detalle": "F:2 - UR:2",
+  "texto": "Art. 147 del C.P"
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-03",
+  "partido": "4",
+  "serie": "20TH4",
+  "carne": "62631",
+  "nombre": "JOAQUIN ARMANDO PIRIZ",
+  "club": "ALEMAN UNIVERSITARIO",
+  "sancion": "SUSPENDIDO",
+  "fechas": 2,
+  "detalle": "F:2 - UR:2",
+  "texto": "Art. 147 del C.P"
  }
 ]

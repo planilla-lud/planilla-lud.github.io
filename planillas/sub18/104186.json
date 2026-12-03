@@ -18,8 +18,8 @@
   "rueda": "3",
   "Divisional": "SUB18 BRONCE",
   "Cancha": "PICHINCHA",
-  "Fecha_Inicio": "2026-12-02 22:30:00",
-  "Fecha_fin": "2026-12-02 22:30:00",
+  "Fecha_Inicio": "2026-12-02 23:00:00",
+  "Fecha_fin": "2026-12-02 23:00:00",
   "Locatario": "LA ESCALINATA",
   "goles_locatario": "2",
   "puntos_locatario": "3",
@@ -29,12 +29,272 @@
   "walk_over": "0",
   "observaciones": null
  },
- "titularesL": [],
- "titularesV": [],
- "cambiosL": [],
- "cambiosV": [],
- "golesL": [],
- "golesV": [],
+ "titularesL": [
+  {
+   "carne": "68449",
+   "Nombre": "JHOAN ELIEN GOPAR",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "62117",
+   "Nombre": "EMILIO SANCHEZ",
+   "camiseta": "90",
+   "Capitan": ""
+  },
+  {
+   "carne": "68776",
+   "Nombre": "JOAQUIN GOMEZ",
+   "camiseta": "48",
+   "Capitan": ""
+  },
+  {
+   "carne": "62687",
+   "Nombre": "GUZMAN NANDE",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "60301",
+   "Nombre": "FEDERICO JAVIER AMILIVIA",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "58818",
+   "Nombre": "MAXIMILIANO BORDOLLI",
+   "camiseta": "6",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "58820",
+   "Nombre": "ARAM MOURADIAN",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "62900",
+   "Nombre": "FACUNDO FERREYRA",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "58821",
+   "Nombre": "MATEO BERTOLA",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "67974",
+   "Nombre": "GIANLUCA PEÑA",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "63490",
+   "Nombre": "FELIPE DIAZ",
+   "camiseta": "16",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "64823",
+   "Nombre": "SAID YAPOR",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "64828",
+   "Nombre": "JUAN AGUSTIN PUPPO",
+   "camiseta": "97",
+   "Capitan": ""
+  },
+  {
+   "carne": "64826",
+   "Nombre": "SEBASTIAN DANIEL URETA",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "64824",
+   "Nombre": "MAURO CAMI",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "64825",
+   "Nombre": "LORENZO MARTINEZ",
+   "camiseta": "10",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "63701",
+   "Nombre": "IGNACIO DANGLADA",
+   "camiseta": "69",
+   "Capitan": ""
+  },
+  {
+   "carne": "67402",
+   "Nombre": "MARTINO FRANCESCOLI",
+   "camiseta": "90",
+   "Capitan": ""
+  },
+  {
+   "carne": "65436",
+   "Nombre": "SANTINO ROMAGNOLI",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "65764",
+   "Nombre": "JOAQUIN CARRASCO",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "64488",
+   "Nombre": "JOAQUIN HECTOR CERRUDO",
+   "camiseta": "80",
+   "Capitan": ""
+  },
+  {
+   "carne": "64487",
+   "Nombre": "HUGO FELIPE CASAL",
+   "camiseta": "9",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "63490",
+   "Jug_Sale": "FELIPE DIAZ",
+   "CarneEntra": "68979",
+   "Jug_Entra": "GERONIMO CAJA",
+   "camiseta": "39",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "62687",
+   "Jug_Sale": "GUZMAN NANDE",
+   "CarneEntra": "62895",
+   "Jug_Entra": "ALEK MOURADIAN",
+   "camiseta": "10",
+   "minutos": "61"
+  },
+  {
+   "CarneSale": "68776",
+   "Jug_Sale": "JOAQUIN GOMEZ",
+   "CarneEntra": "65089",
+   "Jug_Entra": "IGNACIO VARELA",
+   "camiseta": "4",
+   "minutos": "61"
+  },
+  {
+   "CarneSale": "58821",
+   "Jug_Sale": "MATEO BERTOLA",
+   "CarneEntra": "63490",
+   "Jug_Entra": "FELIPE DIAZ",
+   "camiseta": "16",
+   "minutos": "75"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "64824",
+   "Jug_Sale": "MAURO CAMI",
+   "CarneEntra": "68528",
+   "Jug_Entra": "FRANCISCO CASTRILLON",
+   "camiseta": "34",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "64825",
+   "Jug_Sale": "LORENZO MARTINEZ",
+   "CarneEntra": "60280",
+   "Jug_Entra": "MATIAS MENDOZA",
+   "camiseta": "23",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "63701",
+   "Jug_Sale": "IGNACIO DANGLADA",
+   "CarneEntra": "64491",
+   "Jug_Entra": "GASTON SOSA MACHADO",
+   "camiseta": "87",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "65436",
+   "Jug_Sale": "SANTINO ROMAGNOLI",
+   "CarneEntra": "64490",
+   "Jug_Entra": "FACUNDO MORENO",
+   "camiseta": "21",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "67402",
+   "Jug_Sale": "MARTINO FRANCESCOLI",
+   "CarneEntra": "68329",
+   "Jug_Entra": "BENICIO ROCA",
+   "camiseta": "25",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "64487",
+   "Jug_Sale": "HUGO FELIPE CASAL",
+   "CarneEntra": "68529",
+   "Jug_Entra": "SANTIAGO DE LEON",
+   "camiseta": "19",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "64488",
+   "Jug_Sale": "JOAQUIN HECTOR CERRUDO",
+   "CarneEntra": "67401",
+   "Jug_Entra": "JUAN MANUEL GARCIA",
+   "camiseta": "20",
+   "minutos": "72"
+  },
+  {
+   "CarneSale": "64828",
+   "Jug_Sale": "JUAN AGUSTIN PUPPO",
+   "CarneEntra": "68531",
+   "Jug_Entra": "FRANCISCO SALABERRY",
+   "camiseta": "31",
+   "minutos": "72"
+  },
+  {
+   "CarneSale": "64826",
+   "Jug_Sale": "SEBASTIAN DANIEL URETA",
+   "CarneEntra": "63701",
+   "Jug_Entra": "IGNACIO DANGLADA",
+   "camiseta": "69",
+   "minutos": "72"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "62900",
+   "Nombre": "FACUNDO FERREYRA",
+   "minutos": "14",
+   "EnContra": "0"
+  },
+  {
+   "carne": "62900",
+   "Nombre": "FACUNDO FERREYRA",
+   "minutos": "70",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "64487",
+   "Nombre": "HUGO FELIPE CASAL",
+   "minutos": "26",
+   "EnContra": "1"
+  }
+ ],
  "expulsadosL": [],
  "expulsadosV": []
 }

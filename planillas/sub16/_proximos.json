@@ -7,27 +7,6 @@
   "visitante": "COLEGIO SANTA ELENA"
  },
  {
-  "serie": "16P",
-  "fechaHora": "2026-12-01 20:00:00",
-  "cancha": "CIUDAD DEPORTIVA LS",
-  "local": "DEPORTIVO MORON",
-  "visitante": "DEPORTIVO LS UNIVERSITARIO"
- },
- {
-  "serie": "16B",
-  "fechaHora": "2026-12-02 15:30:00",
-  "cancha": "COLEGIO ARETEIA",
-  "local": "PELOTA AL MEDIO UNIVERSITARIO",
-  "visitante": "DEP.de la C. ARETEIA BIMBULLY"
- },
- {
-  "serie": "16P",
-  "fechaHora": "2026-12-02 18:00:00",
-  "cancha": "ELF (LICEO FRANCES)",
-  "local": "CIRCULO DE TENIS MONTEVIDEO",
-  "visitante": "E.L.F."
- },
- {
   "serie": "16O",
   "fechaHora": "2026-12-03 19:00:00",
   "cancha": "ST. BRENDANS",
@@ -72,7 +51,7 @@
  {
   "serie": "16O",
   "fechaHora": "2026-12-06 13:30:00",
-  "cancha": "COMPLEJO SCHIAFFINO (LAVALLEJA",
+  "cancha": "COMPLEJO WOODLANDS SCHOOL",
   "local": "CLUB NAUTICO",
   "visitante": "OLD WOODLANDS CLUB"
  },
@@ -96,13 +75,6 @@
   "cancha": "COMPLEJO RUTA 48",
   "local": "ESCUELA L.P.",
   "visitante": "HEBRAICA UNIVERSITARIO"
- },
- {
-  "serie": "16C",
-  "fechaHora": "2026-12-06 13:30:00",
-  "cancha": "COMPLEJO SCHIAFFINO (LAVALLEJA",
-  "local": "NAUTICO CARRASCO Y PUNTA GORDA",
-  "visitante": "PERRY SEXTA UNIVERSITARIO"
  },
  {
   "serie": "16F",
@@ -208,6 +180,13 @@
   "cancha": "NO SE JUEGA",
   "local": "DLS CLUB",
   "visitante": "FECHA LIBRE"
+ },
+ {
+  "serie": "16C",
+  "fechaHora": "2026-12-30 00:00:00",
+  "cancha": "NO SE JUEGA",
+  "local": "NAUTICO CARRASCO Y PUNTA GORDA",
+  "visitante": "PERRY SEXTA UNIVERSITARIO"
  },
  {
   "serie": "16F",

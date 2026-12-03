@@ -10187,8 +10187,8 @@
   "nombre": "IGNACIO TRONCOSO",
   "club": "CLUB JESUS MARIA",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -10200,8 +10200,8 @@
   "nombre": "GUZMAN ARECHAVALETA",
   "club": "OLD CHRISTIANS BLANCO",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -10213,8 +10213,8 @@
   "nombre": "MARCOS VALDES",
   "club": "OLD CHRISTIANS VERDE",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -10226,8 +10226,8 @@
   "nombre": "IÑAKI GUDE",
   "club": "DEP.de la C. ARETEIA BIMBULLY",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -10239,8 +10239,8 @@
   "nombre": "ISMAEL DE DIOS",
   "club": "JUAN XXIII BLANCO",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -10252,8 +10252,8 @@
   "nombre": "FELIPE DABEZIES",
   "club": "",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "SANCIÓN GENERADA AUTOMÁTICAMENTE."
  },
  {
@@ -10265,8 +10265,8 @@
   "nombre": "FEDERICO JAVIER DE SIANO",
   "club": "LA BLANQUEADA",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -10278,8 +10278,8 @@
   "nombre": "NICOLAS POL",
   "club": "OLD CHRISTIANS NARANJA",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -10330,8 +10330,8 @@
   "nombre": "JUAN CRUZ DE AZPITARTE",
   "club": "OLD CHRISTIANS NARANJA",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -10343,8 +10343,8 @@
   "nombre": "DIEGO DABEZIES",
   "club": "OLD WOODLANDS CLUB",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -10356,8 +10356,8 @@
   "nombre": "SANTIAGO RODRIGUEZ",
   "club": "URUNDAY UNIVERSITARIO",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -10369,8 +10369,8 @@
   "nombre": "AGUSTIN GONZALEZ",
   "club": "J.M.L.M",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -10382,8 +10382,8 @@
   "nombre": "IANN BRUCE COLET",
   "club": "",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "SANCIÓN GENERADA AUTOMÁTICAMENTE."
  },
  {
@@ -10395,8 +10395,164 @@
   "nombre": "MAXIMILIANO EZEQUIEL PIRIZ",
   "club": "URUNDAY UNIVERSITARIO",
   "sancion": "SANCIÓN AUTOMÁTICA",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
+  "texto": "Sanción generada automáticamente por expulsión en el partido"
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-03",
+  "partido": "8",
+  "serie": "THR8",
+  "carne": "37736",
+  "nombre": "FELIPE DABEZIES",
+  "club": "OLD CHRISTIANS VERDE",
+  "sancion": "SUSPENDIDO",
+  "fechas": 1,
+  "detalle": "F:1 - UR:1",
+  "texto": "Art. 135 del C.P"
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-03",
+  "partido": "3",
+  "serie": "THR8",
+  "carne": "44291",
+  "nombre": "IGNACIO GEISINGER",
+  "club": "CARRASCO LAWN TENNIS",
+  "sancion": "SUSPENDIDO",
+  "fechas": 2,
+  "detalle": "F:2 - UR:0",
+  "texto": "Art. 147 del C.P. Que cumpla en todas las categorías de la disciplina deportiva."
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-03",
+  "partido": "10",
+  "serie": "THR4",
+  "carne": "47116",
+  "nombre": "SANTIAGO RODRIGUEZ",
+  "club": "URUNDAY UNIVERSITARIO",
+  "sancion": "SUSPENDIDO",
+  "fechas": 1,
+  "detalle": "F:1 - UR:1",
+  "texto": "Art. 132 del C.P. Que cumpla en todas las categorías de la disciplina deportiva."
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-03",
+  "partido": "3",
+  "serie": "THR8",
+  "carne": "48915",
+  "nombre": "FACUNDO CURT GEISINGER",
+  "club": "CARRASCO LAWN TENNIS",
+  "sancion": "SUSPENDIDO",
+  "fechas": 2,
+  "detalle": "F:2 - UR:2",
+  "texto": "Art. 132, 147 del C.P. Que cumpla en todas las categorías de la disciplina deportiva."
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-03",
+  "partido": "5",
+  "serie": "THR8",
+  "carne": "50659",
+  "nombre": "IGNACIO TRONCOSO",
+  "club": "CLUB JESUS MARIA",
+  "sancion": "SUSPENDIDO",
+  "fechas": 1,
+  "detalle": "F:1 - UR:1",
+  "texto": "Art. 132 del C.P. Que cumpla en todas las categorías de la disciplina deportiva."
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-03",
+  "partido": "4",
+  "serie": "THR8",
+  "carne": "52607",
+  "nombre": "GUZMAN ARECHAVALETA",
+  "club": "OLD CHRISTIANS CLUB",
+  "sancion": "SUSPENDIDO",
+  "fechas": 1,
+  "detalle": "F:1 - UR:1",
+  "texto": "Art. 132 del C.P. Que cumpla en todas las categorías de la disciplina deportiva."
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-03",
+  "partido": "10",
+  "serie": "THR4",
+  "carne": "53475",
+  "nombre": "IANN BRUCE COLET",
+  "club": "URUNDAY UNIVERSITARIO",
+  "sancion": "SUSPENDIDO",
   "fechas": 1,
   "detalle": "F:1 - UR:0",
-  "texto": "Sanción generada automáticamente por expulsión en el partido"
+  "texto": "Art. 135 del C.P. Que cumpla en todas las categorías de la disciplina deportiva."
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-03",
+  "partido": "8",
+  "serie": "THR8",
+  "carne": "54879",
+  "nombre": "MARCOS VALDES",
+  "club": "OLD CHRISTIANS VERDE",
+  "sancion": "SUSPENDIDO",
+  "fechas": 3,
+  "detalle": "F:3 - UR:0",
+  "texto": "Art. 135, 132 del C.P. Que cumpla en todas las categorías de la disciplina deportiva."
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-03",
+  "partido": "783",
+  "serie": "PRC",
+  "carne": "55122",
+  "nombre": "NICOLAS POL",
+  "club": "OLD CHRISTIANS NARANJA",
+  "sancion": "SUSPENDIDO",
+  "fechas": 1,
+  "detalle": "F:1 - UR:1",
+  "texto": "Art. 149 del C.P"
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-03",
+  "partido": "718",
+  "serie": "RSBPD",
+  "carne": "58842",
+  "nombre": "ISMAEL DE DIOS",
+  "club": "JUAN XXIII",
+  "sancion": "SUSPENDIDO",
+  "fechas": 2,
+  "detalle": "F:2 - UR:0",
+  "texto": "Art. 147 del C.P. Que cumpla en todas las categorías de la disciplina deportiva."
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-03",
+  "partido": "783",
+  "serie": "PRC",
+  "carne": "62604",
+  "nombre": "JUAN CRUZ DE AZPITARTE",
+  "club": "OLD CHRISTIANS NARANJA",
+  "sancion": "SUSPENDIDO",
+  "fechas": 5,
+  "detalle": "F:5 - UR:0",
+  "texto": "Art. 132 del C.P"
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-03",
+  "partido": "10",
+  "serie": "THR4",
+  "carne": "68952",
+  "nombre": "MAXIMILIANO EZEQUIEL PIRIZ",
+  "club": "URUNDAY UNIVERSITARIO",
+  "sancion": "SUSPENDIDO",
+  "fechas": 1,
+  "detalle": "F:1 - UR:1",
+  "texto": "Art. 133 del C.P. Que cumpla en todas las categorías de la disciplina deportiva."
  }
 ]

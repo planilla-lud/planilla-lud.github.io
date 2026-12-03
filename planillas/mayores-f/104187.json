@@ -1,0 +1,321 @@
+{
+ "id": "104187",
+ "categoria": "mayores-f",
+ "serie": "FTA",
+ "fecha": 7,
+ "fechaHora": "2026-12-02 21:01:00",
+ "cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+ "local": "PALLOTTI UNIVERSITARIO",
+ "visitante": "FLORES UNIVERSITARIO",
+ "gl": 2,
+ "gv": 1,
+ "detalle": {
+  "nro_partido": "1146",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "MAYORES",
+  "categoria": "MAYORES MASCULINO",
+  "rueda": "2",
+  "Divisional": "MAYORES \"F\" TIT. y ASC.",
+  "Cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+  "Fecha_Inicio": "2026-12-02 21:12:00",
+  "Fecha_fin": "2026-12-02 21:12:00",
+  "Locatario": "PALLOTTI UNIVERSITARIO",
+  "goles_locatario": "2",
+  "puntos_locatario": "3",
+  "Visitante": "FLORES UNIVERSITARIO",
+  "goles_visitante": "1",
+  "puntos_visitante": "0",
+  "walk_over": "0",
+  "observaciones": "Partido suspendido a los 85, se eleva nota."
+ },
+ "titularesL": [
+  {
+   "carne": "48519",
+   "Nombre": "NICOLAS ERNESTO SUBERBIE",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "67694",
+   "Nombre": "EMILIANO ISMAEL PEREZ",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "37050",
+   "Nombre": "FABRIZIO ZANONI",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "45027",
+   "Nombre": "MARCELO HERNANDEZ",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "43148",
+   "Nombre": "ELAL CAMILO SANS",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "46260",
+   "Nombre": "JUAN MANUEL SAN MARTIN",
+   "camiseta": "31",
+   "Capitan": ""
+  },
+  {
+   "carne": "58096",
+   "Nombre": "SANTIAGO LUNGO",
+   "camiseta": "24",
+   "Capitan": ""
+  },
+  {
+   "carne": "45268",
+   "Nombre": "FACUNDO ALANIZ",
+   "camiseta": "10",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "50495",
+   "Nombre": "EMILIANO ALANIZ",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "43145",
+   "Nombre": "JOAQUIN MATEO RODRIGUEZ",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "54030",
+   "Nombre": "GASTON MACHADO",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "42510",
+   "Nombre": "AGUSTIN ANSORENA",
+   "camiseta": "25",
+   "Capitan": ""
+  },
+  {
+   "carne": "43150",
+   "Nombre": "TOMAS DILEMA",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "55085",
+   "Nombre": "MATIAS LIÑARES",
+   "camiseta": "21",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "41557",
+   "Nombre": "FABRIZZIO DE ARMAS",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "60137",
+   "Nombre": "ELEAZAR TORRES",
+   "camiseta": "29",
+   "Capitan": ""
+  },
+  {
+   "carne": "47524",
+   "Nombre": "NAHUEL MOREIRA",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "60082",
+   "Nombre": "LUCIANO GARABEDIAN",
+   "camiseta": "25",
+   "Capitan": ""
+  },
+  {
+   "carne": "41475",
+   "Nombre": "DANIEL TORRES",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "61817",
+   "Nombre": "JHONATAN BALBINO VIERA",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "50321",
+   "Nombre": "FERNANDO AGUSTIN SEVERO",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "58511",
+   "Nombre": "LUCAS MOLINA",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "41494",
+   "Nombre": "SERGIO JAVIER HEREDIA",
+   "camiseta": "17",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "36968",
+   "Nombre": "MARTIN PRATO",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "35341",
+   "Nombre": "BRUNO DAMIAN BUENDIA",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "42894",
+   "Nombre": "MARTIN POLLERO",
+   "camiseta": "77",
+   "Capitan": ""
+  },
+  {
+   "carne": "41932",
+   "Nombre": "SANTIAGO DONO",
+   "camiseta": "33",
+   "Capitan": ""
+  },
+  {
+   "carne": "62231",
+   "Nombre": "SANTIAGO TABACAMBI GUERRA",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "61673",
+   "Nombre": "GUIDO NICOLAS SOSA ROLFO",
+   "camiseta": "27",
+   "Capitan": ""
+  },
+  {
+   "carne": "52350",
+   "Nombre": "MATIAS IRAZABAL",
+   "camiseta": "50",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "58096",
+   "Jug_Sale": "SANTIAGO LUNGO",
+   "CarneEntra": "58351",
+   "Jug_Entra": "JOAQUIN PAREDES",
+   "camiseta": "15",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "46260",
+   "Jug_Sale": "JUAN MANUEL SAN MARTIN",
+   "CarneEntra": "45027",
+   "Jug_Entra": "MARCELO HERNANDEZ",
+   "camiseta": "23",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "55085",
+   "Jug_Sale": "MATIAS LIÑARES",
+   "CarneEntra": "59854",
+   "Jug_Entra": "LUCAS MANUEL VILCHES",
+   "camiseta": "13",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "37050",
+   "Jug_Sale": "FABRIZIO ZANONI",
+   "CarneEntra": "55085",
+   "Jug_Entra": "MATIAS LIÑARES",
+   "camiseta": "21",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "42510",
+   "Jug_Sale": "AGUSTIN ANSORENA",
+   "CarneEntra": "46260",
+   "Jug_Entra": "JUAN MANUEL SAN MARTIN",
+   "camiseta": "31",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "58351",
+   "Jug_Sale": "JOAQUIN PAREDES",
+   "CarneEntra": "58096",
+   "Jug_Entra": "SANTIAGO LUNGO",
+   "camiseta": "24",
+   "minutos": "82"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "61817",
+   "Jug_Sale": "JHONATAN BALBINO VIERA",
+   "CarneEntra": "47524",
+   "Jug_Entra": "NAHUEL MOREIRA",
+   "camiseta": "20",
+   "minutos": "18"
+  },
+  {
+   "CarneSale": "36968",
+   "Jug_Sale": "MARTIN PRATO",
+   "CarneEntra": "61226",
+   "Jug_Entra": "GUILLERMO BAYARRES",
+   "camiseta": "9",
+   "minutos": "32"
+  },
+  {
+   "CarneSale": "35341",
+   "Jug_Sale": "BRUNO DAMIAN BUENDIA",
+   "CarneEntra": "37074",
+   "Jug_Entra": "BRUNO SANTIAGO ARBIA",
+   "camiseta": "6",
+   "minutos": "32"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "43145",
+   "Nombre": "JOAQUIN MATEO RODRIGUEZ",
+   "minutos": "48",
+   "EnContra": "0"
+  },
+  {
+   "carne": "43150",
+   "Nombre": "TOMAS DILEMA",
+   "minutos": "16",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "52350",
+   "Nombre": "MATIAS IRAZABAL",
+   "minutos": "25",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": [
+  {
+   "Nombre": "SERGIO JAVIER HEREDIA",
+   "observaciones": ""
+  }
+ ]
+}

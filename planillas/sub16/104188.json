@@ -1,0 +1,344 @@
+{
+ "id": "104188",
+ "categoria": "sub16",
+ "serie": "16B",
+ "fecha": 6,
+ "fechaHora": "2026-12-02 15:30:00",
+ "cancha": "COLEGIO ARETEIA",
+ "local": "PELOTA AL MEDIO UNIVERSITARIO",
+ "visitante": "DEP.de la C. ARETEIA BIMBULLY",
+ "gl": 3,
+ "gv": 2,
+ "detalle": {
+  "nro_partido": "358",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB 16 ",
+  "categoria": "SUB 16 MASCULINO",
+  "rueda": "3",
+  "Divisional": "SUB16 BRONCE",
+  "Cancha": "COLEGIO ARETEIA",
+  "Fecha_Inicio": "2026-12-02 17:10:00",
+  "Fecha_fin": "2026-12-02 17:10:00",
+  "Locatario": "PELOTA AL MEDIO UNIVERSITARIO",
+  "goles_locatario": "3",
+  "puntos_locatario": "3",
+  "Visitante": "DEP.de la C. ARETEIA BIMBULLY",
+  "goles_visitante": "2",
+  "puntos_visitante": "0",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "64810",
+   "Nombre": "DAMIAN PICASSO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "65865",
+   "Nombre": "JOAQUIN RAMOS",
+   "camiseta": "6",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "67831",
+   "Nombre": "ISMAEL PERDOMO",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "67821",
+   "Nombre": "EMILIANO FABRICIO ABRINES",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "67814",
+   "Nombre": "LUCA  MARTIN PASTORINO",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "67822",
+   "Nombre": "JOAQUIN ANDRES BELLO",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "63467",
+   "Nombre": "PABLO BESTRICOV",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "67811",
+   "Nombre": "MATIAS ALEJANDRO ROJAS",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "67806",
+   "Nombre": "JOAQUIN IPARRAGUIRRE",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "67818",
+   "Nombre": "LUCIANO AGUSTIN FUQUES",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "67820",
+   "Nombre": "DYLAN ALEXANDER VIERA",
+   "camiseta": "11",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "63045",
+   "Nombre": "RENZO FERNANDEZ",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "63941",
+   "Nombre": "FEDERICO DANERS",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "64178",
+   "Nombre": "MATEO BARRETO",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "64175",
+   "Nombre": "LUCAS COALLA",
+   "camiseta": "39",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "66549",
+   "Nombre": "JOAQUIN LOPEZ",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "64277",
+   "Nombre": "FRANCISCO BISELLI",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "66552",
+   "Nombre": "FACUNDO NICOLAS ORIBE",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "67724",
+   "Nombre": "TIZIANO AMADO",
+   "camiseta": "36",
+   "Capitan": ""
+  },
+  {
+   "carne": "66501",
+   "Nombre": "SANTINO ELLIOT",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "66547",
+   "Nombre": "TOMAS SALORT",
+   "camiseta": "74",
+   "Capitan": ""
+  },
+  {
+   "carne": "66551",
+   "Nombre": "EMANUEL CORREA",
+   "camiseta": "73",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "63467",
+   "Jug_Sale": "PABLO BESTRICOV",
+   "CarneEntra": "67825",
+   "Jug_Entra": "BRUNO AMARO VERRIEL",
+   "camiseta": "28",
+   "minutos": "32"
+  },
+  {
+   "CarneSale": "67806",
+   "Jug_Sale": "JOAQUIN IPARRAGUIRRE",
+   "CarneEntra": "64519",
+   "Jug_Entra": "NAHUEL AGUSTIN FARIAS",
+   "camiseta": "13",
+   "minutos": "32"
+  },
+  {
+   "CarneSale": "67822",
+   "Jug_Sale": "JOAQUIN ANDRES BELLO",
+   "CarneEntra": "67818",
+   "Jug_Entra": "LUCIANO AGUSTIN FUQUES",
+   "camiseta": "19",
+   "minutos": "32"
+  },
+  {
+   "CarneSale": "67821",
+   "Jug_Sale": "EMILIANO FABRICIO ABRINES",
+   "CarneEntra": "67814",
+   "Jug_Entra": "LUCA  MARTIN PASTORINO",
+   "camiseta": "22",
+   "minutos": "32"
+  },
+  {
+   "CarneSale": "67820",
+   "Jug_Sale": "DYLAN ALEXANDER VIERA",
+   "CarneEntra": "67811",
+   "Jug_Entra": "MATIAS ALEJANDRO ROJAS",
+   "camiseta": "7",
+   "minutos": "32"
+  },
+  {
+   "CarneSale": "67811",
+   "Jug_Sale": "MATIAS ALEJANDRO ROJAS",
+   "CarneEntra": "64521",
+   "Jug_Entra": "FRANCISCO MAXIMILIAN DE LA PEÑA",
+   "camiseta": "29",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "67818",
+   "Jug_Sale": "LUCIANO AGUSTIN FUQUES",
+   "CarneEntra": "67815",
+   "Jug_Entra": "ALAN SEBASTIAN CASTELLANOS",
+   "camiseta": "23",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "67814",
+   "Jug_Sale": "LUCA  MARTIN PASTORINO",
+   "CarneEntra": "67817",
+   "Jug_Entra": "LUCAS DANIEL BENITEZ",
+   "camiseta": "27",
+   "minutos": "40"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "66549",
+   "Jug_Sale": "JOAQUIN LOPEZ",
+   "CarneEntra": "64176",
+   "Jug_Entra": "MANUEL MENDARO",
+   "camiseta": "2",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "66547",
+   "Jug_Sale": "TOMAS SALORT",
+   "CarneEntra": "66866",
+   "Jug_Entra": "IGNACIO CENTURION",
+   "camiseta": "77",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "64277",
+   "Jug_Sale": "FRANCISCO BISELLI",
+   "CarneEntra": "62871",
+   "Jug_Entra": "BENJAMIN FERNANDEZ",
+   "camiseta": "26",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "66501",
+   "Jug_Sale": "SANTINO ELLIOT",
+   "CarneEntra": "64177",
+   "Jug_Entra": "VALENTIN GONZALEZ",
+   "camiseta": "7",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "64178",
+   "Jug_Sale": "MATEO BARRETO",
+   "CarneEntra": "64183",
+   "Jug_Entra": "CAMILO VEGA",
+   "camiseta": "44",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "64175",
+   "Jug_Sale": "LUCAS COALLA",
+   "CarneEntra": "66549",
+   "Jug_Entra": "JOAQUIN LOPEZ",
+   "camiseta": "20",
+   "minutos": "61"
+  },
+  {
+   "CarneSale": "64176",
+   "Jug_Sale": "MANUEL MENDARO",
+   "CarneEntra": "68201",
+   "Jug_Entra": "SALVADOR CALZADA",
+   "camiseta": "50",
+   "minutos": "61"
+  },
+  {
+   "CarneSale": "64177",
+   "Jug_Sale": "VALENTIN GONZALEZ",
+   "CarneEntra": "68713",
+   "Jug_Entra": "FEDERICO FERRARES",
+   "camiseta": "89",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "63941",
+   "Jug_Sale": "FEDERICO DANERS",
+   "CarneEntra": "66553",
+   "Jug_Entra": "MAURO GOMEZ",
+   "camiseta": "35",
+   "minutos": "72"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "65865",
+   "Nombre": "JOAQUIN RAMOS",
+   "minutos": "48",
+   "EnContra": "0"
+  },
+  {
+   "carne": "67806",
+   "Nombre": "JOAQUIN IPARRAGUIRRE",
+   "minutos": "55",
+   "EnContra": "0"
+  },
+  {
+   "carne": "67820",
+   "Nombre": "DYLAN ALEXANDER VIERA",
+   "minutos": "73",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "66551",
+   "Nombre": "EMANUEL CORREA",
+   "minutos": "45",
+   "EnContra": "1"
+  },
+  {
+   "carne": "68713",
+   "Nombre": "FEDERICO FERRARES",
+   "minutos": "73",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}
