@@ -2076,14 +2076,14 @@ function vSinCargar(d) {
 // del que sale de sus dos cruces anteriores. Los que faltan jugar aparecen sin resultado, con el día.
 const RONDAS = ['Octavos de final', 'Cuartos de final', 'Semifinales', 'Final'];
 function vLlave(d, cat) {
-  const pendientes = [...Object.values(d.previas || {}), ...(d.siguientes || [])];
+  const pendientes = [...Object.values(d.previas || {}), ...(d.siguientes || []), ...(d.sinResultado || []).map(f => ({ ...f, sin: true }))];
   const rondas = RONDAS.map(r => {
     const items = d.partidos.filter(p => p.etapa === r && p.gl != null && p.gv != null && p.gl !== '' && p.gv !== '')
       .map(p => ({ l: p.local, v: p.visitante, gl: Number(p.gl), gv: Number(p.gv), dia: p.dia, hora: p.hora, cancha: p.cancha, id: p.id }));
     const vistos = new Set();
     for (const f of pendientes) {
       const k = `${f.dia}|${f.l}|${f.v}`;
-      if (f.etapa === r && !vistos.has(k) && !items.some(p => p.l === f.l && p.v === f.v)) { vistos.add(k); items.push({ l: f.l, v: f.v, gl: null, gv: null, dia: f.dia, hora: f.hora, cancha: f.cancha }); }
+      if (f.etapa === r && !vistos.has(k) && !items.some(p => p.l === f.l && p.v === f.v)) { vistos.add(k); items.push({ l: f.l, v: f.v, gl: null, gv: null, dia: f.dia, hora: f.hora, cancha: f.cancha, sin: f.sin }); }
     }
     items.sort((a, b) => (a.dia + a.hora).localeCompare(b.dia + b.hora));
     return { r, items };
@@ -2104,8 +2104,8 @@ function vLlave(d, cat) {
   for (let i = primera + 1; i < rondas.length; i++) if (!rondas[i].items.length) rondas[i].vacios = Math.max(1, Math.ceil(rondas[i - 1].items.length / 2 || rondas[i - 1].vacios / 2));
   const fila = (eq, g, pasa) => `<div class="br-t${pasa ? ' w' : ''}">${crest(eq)}<span class="n">${esc(eq)}</span><b>${g == null ? '' : g}</b></div>`;
   const tarjeta = m => {
-    const cuando = [fDia(m.dia), m.hora && m.hora !== '00:00' && m.gl == null ? m.hora : ''].filter(Boolean).join(' ');
-    const html = `${fila(m.l, m.gl, m.pasa === m.l)}${fila(m.v, m.gv, m.pasa === m.v)}<small>${esc(cuando)}${m.gl == null ? ' · por jugar' : ''}</small>`;
+    const cuando = [fDia(m.dia), m.hora && m.hora !== '00:00' && m.gl == null && !m.sin ? m.hora : ''].filter(Boolean).join(' ');
+    const html = `${fila(m.l, m.gl, m.pasa === m.l)}${fila(m.v, m.gv, m.pasa === m.v)}<small>${esc(cuando)}${m.gl == null ? (m.sin ? ' · resultado sin cargar' : ' · por jugar') : ''}</small>`;
     return m.id ? `<a class="br-m" href="${link(cat, 'partido', m.id)}">${html}</a>` : `<div class="br-m">${html}</div>`;
   };
   const vacio = '<div class="br-m vac"><div class="br-t"><span class="n">A definir</span></div><div class="br-t"><span class="n">A definir</span></div></div>';
