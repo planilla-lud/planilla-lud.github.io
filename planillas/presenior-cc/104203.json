@@ -1,0 +1,275 @@
+{
+ "id": "104203",
+ "categoria": "presenior-cc",
+ "serie": "THPS8",
+ "fecha": 1,
+ "fechaHora": "2026-12-03 22:00:00",
+ "cancha": "COMPLEJO LAS CASUARINAS",
+ "local": "CENTRO CRISTOBAL COLON",
+ "visitante": "SCUOLA PALERMO",
+ "gl": 3,
+ "gv": 0,
+ "detalle": {
+  "nro_partido": "7",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "PRE-SENIOR MASCULINO",
+  "rueda": "1",
+  "Divisional": "COPA DE CAMP. PRESENIOR8v",
+  "Cancha": "COMPLEJO LAS CASUARINAS",
+  "Fecha_Inicio": "2026-12-03 00:00:00",
+  "Fecha_fin": "2026-12-03 00:00:00",
+  "Locatario": "CENTRO CRISTOBAL COLON",
+  "goles_locatario": "3",
+  "puntos_locatario": "3",
+  "Visitante": "SCUOLA PALERMO",
+  "goles_visitante": "0",
+  "puntos_visitante": "0",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "29107",
+   "Nombre": "FABRIZIO DANIEL BORSANI",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "35668",
+   "Nombre": "MATTIAS JOAN ALVEZ",
+   "camiseta": "24",
+   "Capitan": ""
+  },
+  {
+   "carne": "45399",
+   "Nombre": "MATIAS DANIEL AGUIRREZABAL",
+   "camiseta": "22",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "24898",
+   "Nombre": "MATIAS SENTANARO",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "31583",
+   "Nombre": "ADRIAN MAYOR",
+   "camiseta": "25",
+   "Capitan": ""
+  },
+  {
+   "carne": "31424",
+   "Nombre": "DIEGO ALBERTO LOPEZ",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "40038",
+   "Nombre": "EMILIANO DARIO WUNSCH",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "30910",
+   "Nombre": "LEANDRO MARCELO KENES",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "28194",
+   "Nombre": "CHRISTIAN GABRIEL QUINTERO",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "30822",
+   "Nombre": "MAXIMILIANO GABRIEL CODEVILA",
+   "camiseta": "92",
+   "Capitan": ""
+  },
+  {
+   "carne": "36351",
+   "Nombre": "DANIEL ALEJANDRO TUCUNA",
+   "camiseta": "99",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "27630",
+   "Nombre": "SANTIAGO IRIGOYEN",
+   "camiseta": "25",
+   "Capitan": ""
+  },
+  {
+   "carne": "56003",
+   "Nombre": "MARTIN DUMAS RODRIGUEZ",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "20987",
+   "Nombre": "MAXIMILIANO SANTIAGO",
+   "camiseta": "28",
+   "Capitan": ""
+  },
+  {
+   "carne": "31871",
+   "Nombre": "GIANCARLO RAFAEL DIPAULO",
+   "camiseta": "44",
+   "Capitan": ""
+  },
+  {
+   "carne": "21647",
+   "Nombre": "HERNAN NOVICK",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "67780",
+   "Nombre": "CRISTIAN CANOSA",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "64712",
+   "Nombre": "SANTIAGO MARTINEZ",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "21437",
+   "Nombre": "FRANCISCO BREGSTEIN",
+   "camiseta": "41",
+   "Capitan": ""
+  },
+  {
+   "carne": "37896",
+   "Nombre": "JUAN IGNACIO VITUREIRA",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "39983",
+   "Nombre": "DAMIAN BARES",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "64370",
+   "Nombre": "FACUNDO ANDRADA",
+   "camiseta": "12",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "30910",
+   "Jug_Sale": "LEANDRO MARCELO KENES",
+   "CarneEntra": "59789",
+   "Jug_Entra": "DANIEL LUZ",
+   "camiseta": "70",
+   "minutos": "30"
+  },
+  {
+   "CarneSale": "35668",
+   "Jug_Sale": "MATTIAS JOAN ALVEZ",
+   "CarneEntra": "27306",
+   "Jug_Entra": "FABRICIO GASTON BONILLA",
+   "camiseta": "17",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "28194",
+   "Jug_Sale": "CHRISTIAN GABRIEL QUINTERO",
+   "CarneEntra": "41674",
+   "Jug_Entra": "GERMAN ARAUJO",
+   "camiseta": "13",
+   "minutos": "62"
+  },
+  {
+   "CarneSale": "30822",
+   "Jug_Sale": "MAXIMILIANO GABRIEL CODEVILA",
+   "CarneEntra": "30355",
+   "Jug_Entra": "SEBASTIAN SANTOS",
+   "camiseta": "28",
+   "minutos": "62"
+  },
+  {
+   "CarneSale": "24898",
+   "Jug_Sale": "MATIAS SENTANARO",
+   "CarneEntra": "30068",
+   "Jug_Entra": "MAURIZIO ADRIAN BORSANI",
+   "camiseta": "5",
+   "minutos": "62"
+  },
+  {
+   "CarneSale": "36351",
+   "Jug_Sale": "DANIEL ALEJANDRO TUCUNA",
+   "CarneEntra": "68895",
+   "Jug_Entra": "DIEGO FERNANDO QUINTERO",
+   "camiseta": "4",
+   "minutos": "71"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "31871",
+   "Jug_Sale": "GIANCARLO RAFAEL DIPAULO",
+   "CarneEntra": "61258",
+   "Jug_Entra": "ULISES LACUESTA",
+   "camiseta": "80",
+   "minutos": "25"
+  },
+  {
+   "CarneSale": "39983",
+   "Jug_Sale": "DAMIAN BARES",
+   "CarneEntra": "62799",
+   "Jug_Entra": "BRUNO FEDERICO BARRETO",
+   "camiseta": "88",
+   "minutos": "53"
+  },
+  {
+   "CarneSale": "21437",
+   "Jug_Sale": "FRANCISCO BREGSTEIN",
+   "CarneEntra": "26656",
+   "Jug_Entra": "LEONARDO FRANCISCO SERGIO",
+   "camiseta": "5",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "37896",
+   "Jug_Sale": "JUAN IGNACIO VITUREIRA",
+   "CarneEntra": "40173",
+   "Jug_Entra": "GONZALO ENZO ROQUE",
+   "camiseta": "19",
+   "minutos": "45"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "36351",
+   "Nombre": "DANIEL ALEJANDRO TUCUNA",
+   "minutos": "16",
+   "EnContra": "0"
+  },
+  {
+   "carne": "36351",
+   "Nombre": "DANIEL ALEJANDRO TUCUNA",
+   "minutos": "59",
+   "EnContra": "0"
+  },
+  {
+   "carne": "45399",
+   "Nombre": "MATIAS DANIEL AGUIRREZABAL",
+   "minutos": "70",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

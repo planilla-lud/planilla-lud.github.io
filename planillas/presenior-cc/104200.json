@@ -1,0 +1,286 @@
+{
+ "id": "104200",
+ "categoria": "presenior-cc",
+ "serie": "THPS8",
+ "fecha": 1,
+ "fechaHora": "2026-12-03 20:00:00",
+ "cancha": "COMPLEJO LAS CASUARINAS",
+ "local": "WANDERERS",
+ "visitante": "RESISTENCIA",
+ "gl": 1,
+ "gv": 1,
+ "detalle": {
+  "nro_partido": "1",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "PRE-SENIOR MASCULINO",
+  "rueda": "1",
+  "Divisional": "COPA DE CAMP. PRESENIOR8v",
+  "Cancha": "COMPLEJO LAS CASUARINAS",
+  "Fecha_Inicio": "2026-12-03 22:10:00",
+  "Fecha_fin": "2026-12-03 22:10:00",
+  "Locatario": "WANDERERS",
+  "goles_locatario": "1",
+  "puntos_locatario": "1",
+  "Visitante": "RESISTENCIA",
+  "goles_visitante": "1",
+  "puntos_visitante": "1",
+  "walk_over": "0",
+  "observaciones": "Partido se define desde el punto penal, ganando el equipo de Wanderers 4-3."
+ },
+ "titularesL": [
+  {
+   "carne": "25866",
+   "Nombre": "DIEGO ANDRES LOPEZ",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "48560",
+   "Nombre": "HERNAN FABRICIO DI MATTIA",
+   "camiseta": "4",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "44958",
+   "Nombre": "FERNANDO GONZALEZ",
+   "camiseta": "41",
+   "Capitan": ""
+  },
+  {
+   "carne": "35393",
+   "Nombre": "MATIAS NICOLAS SOMMA",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "32102",
+   "Nombre": "MAURICIO NICOLAS WURTH",
+   "camiseta": "69",
+   "Capitan": ""
+  },
+  {
+   "carne": "32667",
+   "Nombre": "AGUSTIN IGNACIO FLIELLER",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "41786",
+   "Nombre": "MATHIAS EZEQUIEL BONILLA",
+   "camiseta": "24",
+   "Capitan": ""
+  },
+  {
+   "carne": "44673",
+   "Nombre": "SANTIAGO ISAIAS SOLE",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "37872",
+   "Nombre": "JONATHAN EMANUEL CABRERA",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "49734",
+   "Nombre": "MAXIMILIANO TEJERA",
+   "camiseta": "35",
+   "Capitan": ""
+  },
+  {
+   "carne": "51999",
+   "Nombre": "DIEGO GODOY",
+   "camiseta": "9",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "32833",
+   "Nombre": "JUAN JAVIER CARBALLO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "23456",
+   "Nombre": "SERGIO SEBASTIAN MATTOS",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "23840",
+   "Nombre": "RODRIGO AÑON",
+   "camiseta": "29",
+   "Capitan": ""
+  },
+  {
+   "carne": "27066",
+   "Nombre": "SANTIAGO JULIAN LAGOMARSINO",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "23532",
+   "Nombre": "RODRIGO IBACETA",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "25651",
+   "Nombre": "CRISTIAN AROCHA",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "49863",
+   "Nombre": "JUAN IGNACIO PRADO",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "26846",
+   "Nombre": "RODRIGO ROCHA",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "25142",
+   "Nombre": "ADRIAN RODRIGO SILVA",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "26679",
+   "Nombre": "PABLO FREIRE",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "31507",
+   "Nombre": "JOAQUIN BADO",
+   "camiseta": "2",
+   "Capitan": "(C)"
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "51999",
+   "Jug_Sale": "DIEGO GODOY",
+   "CarneEntra": "44857",
+   "Jug_Entra": "FRANCO SORMANI",
+   "camiseta": "33",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "37872",
+   "Jug_Sale": "JONATHAN EMANUEL CABRERA",
+   "CarneEntra": "66785",
+   "Jug_Entra": "RODRIGO ARCE",
+   "camiseta": "37",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "49734",
+   "Jug_Sale": "MAXIMILIANO TEJERA",
+   "CarneEntra": "40769",
+   "Jug_Entra": "NICOLAS ANDRES PORTERO",
+   "camiseta": "32",
+   "minutos": "67"
+  },
+  {
+   "CarneSale": "32102",
+   "Jug_Sale": "MAURICIO NICOLAS WURTH",
+   "CarneEntra": "46824",
+   "Jug_Entra": "ERNESTO FERNANDEZ",
+   "camiseta": "12",
+   "minutos": "67"
+  },
+  {
+   "CarneSale": "66785",
+   "Jug_Sale": "RODRIGO ARCE",
+   "CarneEntra": "42323",
+   "Jug_Entra": "FEDERICO MOREIRA",
+   "camiseta": "21",
+   "minutos": "80"
+  },
+  {
+   "CarneSale": "44673",
+   "Jug_Sale": "SANTIAGO ISAIAS SOLE",
+   "CarneEntra": "29805",
+   "Jug_Entra": "LEON MAURICIO BO",
+   "camiseta": "29",
+   "minutos": "85"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "23532",
+   "Jug_Sale": "RODRIGO IBACETA",
+   "CarneEntra": "22462",
+   "Jug_Entra": "PEDRO CAPRANI",
+   "camiseta": "14",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "26846",
+   "Jug_Sale": "RODRIGO ROCHA",
+   "CarneEntra": "23452",
+   "Jug_Entra": "IGNACIO SPANGENBERG",
+   "camiseta": "17",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "25142",
+   "Jug_Sale": "ADRIAN RODRIGO SILVA",
+   "CarneEntra": "24879",
+   "Jug_Entra": "DIEGO NICOLAS RIOLFO",
+   "camiseta": "18",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "26679",
+   "Jug_Sale": "PABLO FREIRE",
+   "CarneEntra": "24175",
+   "Jug_Entra": "LUCAS METHOL",
+   "camiseta": "4",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "23840",
+   "Jug_Sale": "RODRIGO AÑON",
+   "CarneEntra": "28831",
+   "Jug_Entra": "JOSE IGNACIO SANCHEZ",
+   "camiseta": "19",
+   "minutos": "56"
+  },
+  {
+   "CarneSale": "49863",
+   "Jug_Sale": "JUAN IGNACIO PRADO",
+   "CarneEntra": "24879",
+   "Jug_Entra": "DIEGO NICOLAS RIOLFO",
+   "camiseta": "18",
+   "minutos": "94"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "51999",
+   "Nombre": "DIEGO GODOY",
+   "minutos": "4",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "26679",
+   "Nombre": "PABLO FREIRE",
+   "minutos": "93",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

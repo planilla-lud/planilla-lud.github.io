@@ -1,0 +1,276 @@
+{
+ "id": "104205",
+ "categoria": "sub18",
+ "serie": "18C",
+ "fecha": 6,
+ "fechaHora": "2026-12-03 20:00:00",
+ "cancha": "CAMPUS JESUS MARIA (S. GOMEZ)",
+ "local": "TENIS EL PINAR",
+ "visitante": "CLUB JESUS MARIA",
+ "gl": 1,
+ "gv": 2,
+ "detalle": {
+  "nro_partido": "452",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB 18 ",
+  "categoria": "SUB 18 MASCULINO",
+  "rueda": "3",
+  "Divisional": "SUB18 COMPETENCIA",
+  "Cancha": "CAMPUS JESUS MARIA (S. GOMEZ)",
+  "Fecha_Inicio": "2026-12-03 22:00:00",
+  "Fecha_fin": "2026-12-03 22:00:00",
+  "Locatario": "TENIS EL PINAR",
+  "goles_locatario": "1",
+  "puntos_locatario": "0",
+  "Visitante": "CLUB JESUS MARIA",
+  "goles_visitante": "2",
+  "puntos_visitante": "3",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "56185",
+   "Nombre": "JUAN ANDRES BAYARDI",
+   "camiseta": "1",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "61615",
+   "Nombre": "SEBASTIAN VAITKEVICIUS",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "61625",
+   "Nombre": "FACUNDO GOLDARACENA",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "61091",
+   "Nombre": "GERMAN AGUSTIN LEAL",
+   "camiseta": "40",
+   "Capitan": ""
+  },
+  {
+   "carne": "60889",
+   "Nombre": "MATEO OLIVEIRA",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "61856",
+   "Nombre": "TOMAS AICARDI",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "61622",
+   "Nombre": "MATEO OMAR ROLAND",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "63690",
+   "Nombre": "BRUNO LEAL",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "62853",
+   "Nombre": "GUILLERMO BAROFFIO",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "61620",
+   "Nombre": "FACUNDO PORRAS",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "66346",
+   "Nombre": "FELIPE PACHECO",
+   "camiseta": "3",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "63266",
+   "Nombre": "JUAN MANUEL LOPEZ",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "58819",
+   "Nombre": "GERONIMO ACUÑA",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "60473",
+   "Nombre": "JUAN AGUSTIN LOPEZ",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "62063",
+   "Nombre": "RODRIGO RUBIO",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "62065",
+   "Nombre": "FEDERICO RUBIO",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "62476",
+   "Nombre": "MATIAS NICOLAS CABRERA",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "61918",
+   "Nombre": "LORENZO SILVA",
+   "camiseta": "55",
+   "Capitan": ""
+  },
+  {
+   "carne": "62059",
+   "Nombre": "FELIPE RUBIO",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "64905",
+   "Nombre": "TOMAS GALLO",
+   "camiseta": "0",
+   "Capitan": ""
+  },
+  {
+   "carne": "62069",
+   "Nombre": "SANTIAGO SILVA",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "57870",
+   "Nombre": "SANTINO BARATE",
+   "camiseta": "9",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "62853",
+   "Jug_Sale": "GUILLERMO BAROFFIO",
+   "CarneEntra": "66600",
+   "Jug_Entra": "AGUSTIN MARCHETTI",
+   "camiseta": "16",
+   "minutos": "58"
+  },
+  {
+   "CarneSale": "61625",
+   "Jug_Sale": "FACUNDO GOLDARACENA",
+   "CarneEntra": "58649",
+   "Jug_Entra": "IVAN MILDAZIS",
+   "camiseta": "61",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "60889",
+   "Jug_Sale": "MATEO OLIVEIRA",
+   "CarneEntra": "61614",
+   "Jug_Entra": "GERONIMO  ARTURO MUÑOZ",
+   "camiseta": "51",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "61856",
+   "Jug_Sale": "TOMAS AICARDI",
+   "CarneEntra": "63940",
+   "Jug_Entra": "GERONIMO SPERANZA",
+   "camiseta": "15",
+   "minutos": "75"
+  },
+  {
+   "CarneSale": "63690",
+   "Jug_Sale": "BRUNO LEAL",
+   "CarneEntra": "60921",
+   "Jug_Entra": "TEO OLAVE",
+   "camiseta": "18",
+   "minutos": "75"
+  },
+  {
+   "CarneSale": "66346",
+   "Jug_Sale": "FELIPE PACHECO",
+   "CarneEntra": "63948",
+   "Jug_Entra": "MATIAS FERNANDEZ",
+   "camiseta": "25",
+   "minutos": "45"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "62059",
+   "Jug_Sale": "FELIPE RUBIO",
+   "CarneEntra": "62062",
+   "Jug_Entra": "AFONSO COSTA",
+   "camiseta": "13",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "62476",
+   "Jug_Sale": "MATIAS NICOLAS CABRERA",
+   "CarneEntra": "64903",
+   "Jug_Entra": "GUILLERMO LOPEZ",
+   "camiseta": "88",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "58819",
+   "Jug_Sale": "GERONIMO ACUÑA",
+   "CarneEntra": "66114",
+   "Jug_Entra": "LUDOVICO PEIRANO",
+   "camiseta": "22",
+   "minutos": "81"
+  },
+  {
+   "CarneSale": "62063",
+   "Jug_Sale": "RODRIGO RUBIO",
+   "CarneEntra": "62070",
+   "Jug_Entra": "FABRICIO ROMEO RUVERTONI",
+   "camiseta": "23",
+   "minutos": "88"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "61091",
+   "Nombre": "GERMAN AGUSTIN LEAL",
+   "minutos": "40",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "62062",
+   "Nombre": "AFONSO COSTA",
+   "minutos": "86",
+   "EnContra": "1"
+  },
+  {
+   "carne": "64905",
+   "Nombre": "TOMAS GALLO",
+   "minutos": "69",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

@@ -1,0 +1,314 @@
+{
+ "id": "104204",
+ "categoria": "presenior-cc",
+ "serie": "THPS8",
+ "fecha": 1,
+ "fechaHora": "2026-12-03 20:00:00",
+ "cancha": "COMPLEJO LAS CASUARINAS",
+ "local": "OLD WOODLANDS CLUB",
+ "visitante": "JUAN XXIII",
+ "gl": 2,
+ "gv": 2,
+ "detalle": {
+  "nro_partido": "8",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "PRE-SENIOR MASCULINO",
+  "rueda": "1",
+  "Divisional": "COPA DE CAMP. PRESENIOR8v",
+  "Cancha": "COMPLEJO LAS CASUARINAS",
+  "Fecha_Inicio": "2026-12-03 22:00:00",
+  "Fecha_fin": "2026-12-03 22:00:00",
+  "Locatario": "OLD WOODLANDS CLUB",
+  "goles_locatario": "2",
+  "puntos_locatario": "1",
+  "Visitante": "JUAN XXIII",
+  "goles_visitante": "2",
+  "puntos_visitante": "1",
+  "walk_over": "0",
+  "observaciones": "Partido se define desde el punto penal, ganando el equipo de Juan XXIII    5-4."
+ },
+ "titularesL": [
+  {
+   "carne": "35217",
+   "Nombre": "GONZALO SILBERSTEIN",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "31120",
+   "Nombre": "JUAN MANUEL DELUCCA",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "32011",
+   "Nombre": "JOAQUIN DELUCCA",
+   "camiseta": "23",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "44965",
+   "Nombre": "MAX ALEGRE",
+   "camiseta": "31",
+   "Capitan": ""
+  },
+  {
+   "carne": "37661",
+   "Nombre": "JUAN AGUSTIN DIAZ",
+   "camiseta": "42",
+   "Capitan": ""
+  },
+  {
+   "carne": "34974",
+   "Nombre": "FRANCO COLELLA",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "39865",
+   "Nombre": "JUAN MANUEL BIDEGAIN",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "31892",
+   "Nombre": "TOMAS DELUCCA",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "18017",
+   "Nombre": "NICOLAS PIROTTO",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "32402",
+   "Nombre": "FERNANDO VALDEZ",
+   "camiseta": "35",
+   "Capitan": ""
+  },
+  {
+   "carne": "31455",
+   "Nombre": "IGNACIO ALEJANDRO NIN",
+   "camiseta": "2",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "36530",
+   "Nombre": "MATIAS IROLDI",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "21348",
+   "Nombre": "PABLO CORREA",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "33489",
+   "Nombre": "JUAN MANUEL YAÑEZ",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "27083",
+   "Nombre": "NICOLAS DIEGO MOURE",
+   "camiseta": "31",
+   "Capitan": ""
+  },
+  {
+   "carne": "35845",
+   "Nombre": "GABRIEL TARUSELLI",
+   "camiseta": "27",
+   "Capitan": ""
+  },
+  {
+   "carne": "28086",
+   "Nombre": "GUZMAN PRESNO",
+   "camiseta": "8",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "28887",
+   "Nombre": "JAVIER URRESTARAZU",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "37774",
+   "Nombre": "RICHARD FERNANDO BARBOZA",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "29212",
+   "Nombre": "ALFONSO MARIA CASTELLS",
+   "camiseta": "80",
+   "Capitan": ""
+  },
+  {
+   "carne": "29899",
+   "Nombre": "ALEJANDRO PUCHIELE",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "18778",
+   "Nombre": "SANTIAGO WALTER CAMPO",
+   "camiseta": "7",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "32402",
+   "Jug_Sale": "FERNANDO VALDEZ",
+   "CarneEntra": "36481",
+   "Jug_Entra": "JUAN PABLO VIANA",
+   "camiseta": "4",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "39865",
+   "Jug_Sale": "JUAN MANUEL BIDEGAIN",
+   "CarneEntra": "31356",
+   "Jug_Entra": "MATHIAS DIENA",
+   "camiseta": "7",
+   "minutos": "48"
+  },
+  {
+   "CarneSale": "32011",
+   "Jug_Sale": "JOAQUIN DELUCCA",
+   "CarneEntra": "28996",
+   "Jug_Entra": "FRANCISCO INCIARTE",
+   "camiseta": "91",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "31455",
+   "Jug_Sale": "IGNACIO ALEJANDRO NIN",
+   "CarneEntra": "35465",
+   "Jug_Entra": "JUAN IGNACIO MONTANS",
+   "camiseta": "9",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "31892",
+   "Jug_Sale": "TOMAS DELUCCA",
+   "CarneEntra": "18017",
+   "Jug_Entra": "NICOLAS PIROTTO",
+   "camiseta": "15",
+   "minutos": "80"
+  },
+  {
+   "CarneSale": "37661",
+   "Jug_Sale": "JUAN AGUSTIN DIAZ",
+   "CarneEntra": "35344",
+   "Jug_Entra": "SANTIAGO CASTELO",
+   "camiseta": "13",
+   "minutos": "85"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "35845",
+   "Jug_Sale": "GABRIEL TARUSELLI",
+   "CarneEntra": "40583",
+   "Jug_Entra": "NICOLAS BRANCATO",
+   "camiseta": "14",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "36530",
+   "Jug_Sale": "MATIAS IROLDI",
+   "CarneEntra": "22065",
+   "Jug_Entra": "PABLO JAVIER VERGES",
+   "camiseta": "11",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "28887",
+   "Jug_Sale": "JAVIER URRESTARAZU",
+   "CarneEntra": "32536",
+   "Jug_Entra": "DIEGO ALBERTO PEREZ",
+   "camiseta": "12",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "21348",
+   "Jug_Sale": "PABLO CORREA",
+   "CarneEntra": "33743",
+   "Jug_Entra": "DIEGO CAYOTA",
+   "camiseta": "12",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "29899",
+   "Jug_Sale": "ALEJANDRO PUCHIELE",
+   "CarneEntra": "22120",
+   "Jug_Entra": "SANTIAGO ESCOBAR",
+   "camiseta": "24",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "37774",
+   "Jug_Sale": "RICHARD FERNANDO BARBOZA",
+   "CarneEntra": "21478",
+   "Jug_Entra": "RENZO SEBASTIAN CHIMELIR",
+   "camiseta": "15",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "33489",
+   "Jug_Sale": "JUAN MANUEL YAÑEZ",
+   "CarneEntra": "54395",
+   "Jug_Entra": "ANDRES VECINO",
+   "camiseta": "13",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "40583",
+   "Jug_Sale": "NICOLAS BRANCATO",
+   "CarneEntra": "37774",
+   "Jug_Entra": "RICHARD FERNANDO BARBOZA",
+   "camiseta": "30",
+   "minutos": "89"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "31120",
+   "Nombre": "JUAN MANUEL DELUCCA",
+   "minutos": "6",
+   "EnContra": "0"
+  },
+  {
+   "carne": "39865",
+   "Nombre": "JUAN MANUEL BIDEGAIN",
+   "minutos": "46",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "18778",
+   "Nombre": "SANTIAGO WALTER CAMPO",
+   "minutos": "52",
+   "EnContra": "1"
+  },
+  {
+   "carne": "21478",
+   "Nombre": "RENZO SEBASTIAN CHIMELIR",
+   "minutos": "65",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

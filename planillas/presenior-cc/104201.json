@@ -1,0 +1,315 @@
+{
+ "id": "104201",
+ "categoria": "presenior-cc",
+ "serie": "THPS8",
+ "fecha": 1,
+ "fechaHora": "2026-12-03 20:00:00",
+ "cancha": "COMPLEJO LAS CASUARINAS",
+ "local": "SAN JUAN BAUTISTA",
+ "visitante": "CLUB RICHARD ANDERSON UNIV.",
+ "gl": 4,
+ "gv": 2,
+ "detalle": {
+  "nro_partido": "4",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "PRE-SENIOR MASCULINO",
+  "rueda": "1",
+  "Divisional": "COPA DE CAMP. PRESENIOR8v",
+  "Cancha": "COMPLEJO LAS CASUARINAS",
+  "Fecha_Inicio": "2026-12-03 21:50:00",
+  "Fecha_fin": "2026-12-03 21:50:00",
+  "Locatario": "SAN JUAN BAUTISTA",
+  "goles_locatario": "4",
+  "puntos_locatario": "3",
+  "Visitante": "CLUB RICHARD ANDERSON UNIV.",
+  "goles_visitante": "2",
+  "puntos_visitante": "0",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "48274",
+   "Nombre": "BRUNO IGNACIO VITACCA",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "31579",
+   "Nombre": "MATIAS JAVIER GONZALEZ",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "19891",
+   "Nombre": "ANDRES LAMAS",
+   "camiseta": "39",
+   "Capitan": ""
+  },
+  {
+   "carne": "18492",
+   "Nombre": "LEANDRO MAGALLANES",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "41310",
+   "Nombre": "JORGE AGUSTIN VIZCAINO",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "26404",
+   "Nombre": "FEDERICO DE LEON",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "33796",
+   "Nombre": "HERNAN NUÑEZ",
+   "camiseta": "24",
+   "Capitan": ""
+  },
+  {
+   "carne": "37683",
+   "Nombre": "PABLO GASTON OLIVERA",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "32100",
+   "Nombre": "FEDERICO FARACHIO",
+   "camiseta": "7",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "22171",
+   "Nombre": "MARTIN JAVIER SOSA",
+   "camiseta": "38",
+   "Capitan": ""
+  },
+  {
+   "carne": "68241",
+   "Nombre": "JUAN PEDRO PACHECO",
+   "camiseta": "45",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "33713",
+   "Nombre": "FERNANDO JOSE BARCALA",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "41244",
+   "Nombre": "DIEGO MARTIN PEREYRA",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "31594",
+   "Nombre": "ALAN VACCARO",
+   "camiseta": "4",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "31708",
+   "Nombre": "DIEGO VELASCO",
+   "camiseta": "26",
+   "Capitan": ""
+  },
+  {
+   "carne": "33278",
+   "Nombre": "MARTIN FAGIOLI",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "43161",
+   "Nombre": "JOSE LUIS FERNANDEZ",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "38345",
+   "Nombre": "IGNACIO DANIEL VARELA",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "38658",
+   "Nombre": "GERMAN FERNANDEZ",
+   "camiseta": "31",
+   "Capitan": ""
+  },
+  {
+   "carne": "33116",
+   "Nombre": "GUILLERMO EDUARDO BELZA",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "31254",
+   "Nombre": "FEDERICO DANIEL ZANETTI",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "26708",
+   "Nombre": "FRANCISCO CALVIÑO",
+   "camiseta": "5",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "18492",
+   "Jug_Sale": "LEANDRO MAGALLANES",
+   "CarneEntra": "23529",
+   "Jug_Entra": "SANTIAGO MARIA PUIG",
+   "camiseta": "44",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "33796",
+   "Jug_Sale": "HERNAN NUÑEZ",
+   "CarneEntra": "25371",
+   "Jug_Entra": "SANTIAGO RAMIS",
+   "camiseta": "6",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "37683",
+   "Jug_Sale": "PABLO GASTON OLIVERA",
+   "CarneEntra": "41550",
+   "Jug_Entra": "SEBASTIAN EIRALDI",
+   "camiseta": "11",
+   "minutos": "62"
+  },
+  {
+   "CarneSale": "68241",
+   "Jug_Sale": "JUAN PEDRO PACHECO",
+   "CarneEntra": "35178",
+   "Jug_Entra": "ANDRES GARCIA",
+   "camiseta": "5",
+   "minutos": "62"
+  },
+  {
+   "CarneSale": "22171",
+   "Jug_Sale": "MARTIN JAVIER SOSA",
+   "CarneEntra": "31447",
+   "Jug_Entra": "DAVID PEREZ",
+   "camiseta": "10",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "26404",
+   "Jug_Sale": "FEDERICO DE LEON",
+   "CarneEntra": "22830",
+   "Jug_Entra": "JUAN MANUEL CASTALDI",
+   "camiseta": "17",
+   "minutos": "75"
+  },
+  {
+   "CarneSale": "19891",
+   "Jug_Sale": "ANDRES LAMAS",
+   "CarneEntra": "31320",
+   "Jug_Entra": "SANTIAGO AGUSTIN OCHOA",
+   "camiseta": "8",
+   "minutos": "77"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "31254",
+   "Jug_Sale": "FEDERICO DANIEL ZANETTI",
+   "CarneEntra": "35461",
+   "Jug_Entra": "FABRIZIO PEROTTI",
+   "camiseta": "10",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "38345",
+   "Jug_Sale": "IGNACIO DANIEL VARELA",
+   "CarneEntra": "41257",
+   "Jug_Entra": "DIEGO ANDRES ROCCA",
+   "camiseta": "69",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "33116",
+   "Jug_Sale": "GUILLERMO EDUARDO BELZA",
+   "CarneEntra": "38345",
+   "Jug_Entra": "IGNACIO DANIEL VARELA",
+   "camiseta": "7",
+   "minutos": "67"
+  },
+  {
+   "CarneSale": "43161",
+   "Jug_Sale": "JOSE LUIS FERNANDEZ",
+   "CarneEntra": "34939",
+   "Jug_Entra": "SANTIAGO DANIEL RODRIGUEZ",
+   "camiseta": "10",
+   "minutos": "67"
+  },
+  {
+   "CarneSale": "41244",
+   "Jug_Sale": "DIEGO MARTIN PEREYRA",
+   "CarneEntra": "29132",
+   "Jug_Entra": "JUAN MARTIN CASAL",
+   "camiseta": "8",
+   "minutos": "86"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "22171",
+   "Nombre": "MARTIN JAVIER SOSA",
+   "minutos": "11",
+   "EnContra": "0"
+  },
+  {
+   "carne": "22171",
+   "Nombre": "MARTIN JAVIER SOSA",
+   "minutos": "20",
+   "EnContra": "0"
+  },
+  {
+   "carne": "32100",
+   "Nombre": "FEDERICO FARACHIO",
+   "minutos": "67",
+   "EnContra": "0"
+  },
+  {
+   "carne": "68241",
+   "Nombre": "JUAN PEDRO PACHECO",
+   "minutos": "3",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "26708",
+   "Nombre": "FRANCISCO CALVIÑO",
+   "minutos": "6",
+   "EnContra": "1"
+  },
+  {
+   "carne": "33278",
+   "Nombre": "MARTIN FAGIOLI",
+   "minutos": "39",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": [
+  {
+   "Nombre": "FEDERICO DANIEL ZANETTI",
+   "observaciones": ""
+  }
+ ]
+}

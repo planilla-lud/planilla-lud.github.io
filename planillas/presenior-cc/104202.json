@@ -1,0 +1,282 @@
+{
+ "id": "104202",
+ "categoria": "presenior-cc",
+ "serie": "THPS8",
+ "fecha": 1,
+ "fechaHora": "2026-12-03 22:00:00",
+ "cancha": "COMPLEJO LAS CASUARINAS",
+ "local": "URUNDAY UNIVERSITARIO",
+ "visitante": "ALEMAN UNIVERSITARIO",
+ "gl": 2,
+ "gv": 2,
+ "detalle": {
+  "nro_partido": "5",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "PRE-SENIOR MASCULINO",
+  "rueda": "1",
+  "Divisional": "COPA DE CAMP. PRESENIOR8v",
+  "Cancha": "COMPLEJO LAS CASUARINAS",
+  "Fecha_Inicio": "2026-12-03 00:00:00",
+  "Fecha_fin": "2026-12-03 00:00:00",
+  "Locatario": "URUNDAY UNIVERSITARIO",
+  "goles_locatario": "2",
+  "puntos_locatario": "1",
+  "Visitante": "ALEMAN UNIVERSITARIO",
+  "goles_visitante": "2",
+  "puntos_visitante": "1",
+  "walk_over": "0",
+  "observaciones": "Partido se define desde el punto penal, ganando el equipo de Alemán 5-3."
+ },
+ "titularesL": [
+  {
+   "carne": "20902",
+   "Nombre": "WALTER JAVIER PEREZ",
+   "camiseta": "29",
+   "Capitan": ""
+  },
+  {
+   "carne": "32218",
+   "Nombre": "IGNACIO DANIEL SIRIANI",
+   "camiseta": "27",
+   "Capitan": ""
+  },
+  {
+   "carne": "63605",
+   "Nombre": "JAVIER ADRIAN GUERRA",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "41163",
+   "Nombre": "JUAN IGNACIO GOMEZ",
+   "camiseta": "34",
+   "Capitan": ""
+  },
+  {
+   "carne": "35042",
+   "Nombre": "GUILLERMO SEBASTIAN SUAREZ",
+   "camiseta": "3",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "33442",
+   "Nombre": "ANTONIO GABRIEL BERMUDEZ",
+   "camiseta": "51",
+   "Capitan": ""
+  },
+  {
+   "carne": "57337",
+   "Nombre": "LEONARDO DAMIAN PANZARIELLO",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "49591",
+   "Nombre": "YONATAN GONZALEZ",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "52326",
+   "Nombre": "ALEXIS BAYON",
+   "camiseta": "35",
+   "Capitan": ""
+  },
+  {
+   "carne": "38368",
+   "Nombre": "JUAN MANUEL BOGADO",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "66202",
+   "Nombre": "MAURICIO ANTONIO DE LOS SANTOS",
+   "camiseta": "26",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "29820",
+   "Nombre": "LUCAS MILTON ACEVEDO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "28020",
+   "Nombre": "JOAQUIN JOSE CURA",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "39835",
+   "Nombre": "FRANCISCO HELMUT QUINCKE",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "27147",
+   "Nombre": "JUAN IGNACIO LEONE",
+   "camiseta": "99",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "30718",
+   "Nombre": "RUDOLF RAUHUT",
+   "camiseta": "92",
+   "Capitan": ""
+  },
+  {
+   "carne": "31527",
+   "Nombre": "ANDRES BERNARDO LEGNANI",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "38064",
+   "Nombre": "TEOFILO SCHAICH",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "29507",
+   "Nombre": "ANTONIO SOTO",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "27930",
+   "Nombre": "SANTIAGO DE AZPITARTE",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "40039",
+   "Nombre": "ANDRES FORTE",
+   "camiseta": "96",
+   "Capitan": ""
+  },
+  {
+   "carne": "23517",
+   "Nombre": "ALEXANDER REINER KOSSMANN",
+   "camiseta": "9",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "52326",
+   "Jug_Sale": "ALEXIS BAYON",
+   "CarneEntra": "21795",
+   "Jug_Entra": "MAXIMILIANO PEREZ",
+   "camiseta": "11",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "66202",
+   "Jug_Sale": "MAURICIO ANTONIO DE LOS SANTOS",
+   "CarneEntra": "42139",
+   "Jug_Entra": "RODRIGO DANIEL SIRIANI",
+   "camiseta": "30",
+   "minutos": "67"
+  },
+  {
+   "CarneSale": "41163",
+   "Jug_Sale": "JUAN IGNACIO GOMEZ",
+   "CarneEntra": "31721",
+   "Jug_Entra": "AGUSTIN CHIAPPINI",
+   "camiseta": "94",
+   "minutos": "72"
+  },
+  {
+   "CarneSale": "49591",
+   "Jug_Sale": "YONATAN GONZALEZ",
+   "CarneEntra": "62698",
+   "Jug_Entra": "ALBERTO PAOLO GORDANO",
+   "camiseta": "15",
+   "minutos": "72"
+  },
+  {
+   "CarneSale": "57337",
+   "Jug_Sale": "LEONARDO DAMIAN PANZARIELLO",
+   "CarneEntra": "29982",
+   "Jug_Entra": "JUAN ESTEBAN ELHORDOY",
+   "camiseta": "77",
+   "minutos": "90"
+  },
+  {
+   "CarneSale": "33442",
+   "Jug_Sale": "ANTONIO GABRIEL BERMUDEZ",
+   "CarneEntra": "29714",
+   "Jug_Entra": "JUAN ANDRES LEZAMA",
+   "camiseta": "18",
+   "minutos": "90"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "39835",
+   "Jug_Sale": "FRANCISCO HELMUT QUINCKE",
+   "CarneEntra": "37177",
+   "Jug_Entra": "DIEGO GARRONE",
+   "camiseta": "11",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "40039",
+   "Jug_Sale": "ANDRES FORTE",
+   "CarneEntra": "32273",
+   "Jug_Entra": "NICOLAS SCHAICH",
+   "camiseta": "31",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "30718",
+   "Jug_Sale": "RUDOLF RAUHUT",
+   "CarneEntra": "57860",
+   "Jug_Entra": "ALFRED GOLLER",
+   "camiseta": "6",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "27930",
+   "Jug_Sale": "SANTIAGO DE AZPITARTE",
+   "CarneEntra": "39836",
+   "Jug_Entra": "NICOLAS ALEJANDRO BORDAGORRI",
+   "camiseta": "7",
+   "minutos": "56"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "35042",
+   "Nombre": "GUILLERMO SEBASTIAN SUAREZ",
+   "minutos": "71",
+   "EnContra": "0"
+  },
+  {
+   "carne": "38368",
+   "Nombre": "JUAN MANUEL BOGADO",
+   "minutos": "15",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "27147",
+   "Nombre": "JUAN IGNACIO LEONE",
+   "minutos": "44",
+   "EnContra": "1"
+  },
+  {
+   "carne": "27147",
+   "Nombre": "JUAN IGNACIO LEONE",
+   "minutos": "84",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

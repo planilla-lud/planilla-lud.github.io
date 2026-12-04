@@ -18,8 +18,8 @@
   "rueda": "1",
   "Divisional": "COPA DE CAMP. PRESENIOR8v",
   "Cancha": "COMPLEJO LAS CASUARINAS",
-  "Fecha_Inicio": "2026-12-03 23:30:00",
-  "Fecha_fin": "2026-12-03 23:30:00",
+  "Fecha_Inicio": "2026-12-03 23:45:00",
+  "Fecha_fin": "2026-12-03 23:45:00",
   "Locatario": "CARRASCO LAWN TENNIS",
   "goles_locatario": "4",
   "puntos_locatario": "3",
@@ -29,11 +29,260 @@
   "walk_over": "0",
   "observaciones": null
  },
- "titularesL": [],
- "titularesV": [],
- "cambiosL": [],
- "cambiosV": [],
- "golesL": [],
+ "titularesL": [
+  {
+   "carne": "28362",
+   "Nombre": "JUAN PABLO MARSICANO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "18574",
+   "Nombre": "PABLO AGUSTIN FERNANDEZ",
+   "camiseta": "25",
+   "Capitan": ""
+  },
+  {
+   "carne": "18137",
+   "Nombre": "MATIAS VALENTIN ROSENDE",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "25821",
+   "Nombre": "JOAQUIN MAGALLAN",
+   "camiseta": "86",
+   "Capitan": ""
+  },
+  {
+   "carne": "29072",
+   "Nombre": "BRUNO RODRIGUEZ",
+   "camiseta": "69",
+   "Capitan": ""
+  },
+  {
+   "carne": "28144",
+   "Nombre": "ANDRES ANTONIO BESIO",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "34400",
+   "Nombre": "CARLOS MANUEL DE MELLO",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "22166",
+   "Nombre": "FEDERICO PUA",
+   "camiseta": "50",
+   "Capitan": ""
+  },
+  {
+   "carne": "26011",
+   "Nombre": "MAURO GIAMMARCHI",
+   "camiseta": "7",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "23708",
+   "Nombre": "LEANDRO JOSE FERNANDEZ",
+   "camiseta": "46",
+   "Capitan": ""
+  },
+  {
+   "carne": "29653",
+   "Nombre": "MARTIN MUSETTI",
+   "camiseta": "21",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "42159",
+   "Nombre": "SIGFRIDO VETTORAZZI",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "49909",
+   "Nombre": "PABLO MAYOBRE",
+   "camiseta": "27",
+   "Capitan": ""
+  },
+  {
+   "carne": "62180",
+   "Nombre": "AGUSTIN LAVENTURE",
+   "camiseta": "24",
+   "Capitan": ""
+  },
+  {
+   "carne": "45674",
+   "Nombre": "NAHUEL ENRIQUE RUIZ",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "22726",
+   "Nombre": "JUAN ANDRES ALDECOA",
+   "camiseta": "25",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "29552",
+   "Nombre": "NICOLAS LEONARDO ZABALETA",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "38201",
+   "Nombre": "NICOLAS RODRIGUEZ",
+   "camiseta": "33",
+   "Capitan": ""
+  },
+  {
+   "carne": "60806",
+   "Nombre": "RODRIGO DAMIAN KAHRS",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "23668",
+   "Nombre": "MAURO ANDRES SERRA",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "35129",
+   "Nombre": "PABLO FARIAS",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "28805",
+   "Nombre": "FEDERICO ROSSO",
+   "camiseta": "14",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "25821",
+   "Jug_Sale": "JOAQUIN MAGALLAN",
+   "CarneEntra": "48257",
+   "Jug_Entra": "RODRIGO CABRAL",
+   "camiseta": "14",
+   "minutos": "46"
+  },
+  {
+   "CarneSale": "18574",
+   "Jug_Sale": "PABLO AGUSTIN FERNANDEZ",
+   "CarneEntra": "29289",
+   "Jug_Entra": "ANKIN APRAHAMIAN",
+   "camiseta": "23",
+   "minutos": "46"
+  },
+  {
+   "CarneSale": "29072",
+   "Jug_Sale": "BRUNO RODRIGUEZ",
+   "CarneEntra": "31952",
+   "Jug_Entra": "JOAQUIN REBELLATO",
+   "camiseta": "33",
+   "minutos": "46"
+  },
+  {
+   "CarneSale": "29653",
+   "Jug_Sale": "MARTIN MUSETTI",
+   "CarneEntra": "28371",
+   "Jug_Entra": "MAXIMILIANO JAVIER CRISTIANI",
+   "camiseta": "25",
+   "minutos": "63"
+  },
+  {
+   "CarneSale": "34400",
+   "Jug_Sale": "CARLOS MANUEL DE MELLO",
+   "CarneEntra": "20483",
+   "Jug_Entra": "NICOLAS KARDJIAN",
+   "camiseta": "15",
+   "minutos": "78"
+  },
+  {
+   "CarneSale": "18137",
+   "Jug_Sale": "MATIAS VALENTIN ROSENDE",
+   "CarneEntra": "28298",
+   "Jug_Entra": "IGNACIO FEDERICO TORRES",
+   "camiseta": "22",
+   "minutos": "78"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "35129",
+   "Jug_Sale": "PABLO FARIAS",
+   "CarneEntra": "36207",
+   "Jug_Entra": "AGUSTIN CLEFFI",
+   "camiseta": "30",
+   "minutos": "64"
+  },
+  {
+   "CarneSale": "22726",
+   "Jug_Sale": "JUAN ANDRES ALDECOA",
+   "CarneEntra": "31219",
+   "Jug_Entra": "MARCIO ADRIAN SERRA",
+   "camiseta": "17",
+   "minutos": "46"
+  },
+  {
+   "CarneSale": "45674",
+   "Jug_Sale": "NAHUEL ENRIQUE RUIZ",
+   "CarneEntra": "32033",
+   "Jug_Entra": "ENRIQUE MARTINEZ",
+   "camiseta": "15",
+   "minutos": "64"
+  },
+  {
+   "CarneSale": "23668",
+   "Jug_Sale": "MAURO ANDRES SERRA",
+   "CarneEntra": "30062",
+   "Jug_Entra": "MICHAEL MACRINO",
+   "camiseta": "29",
+   "minutos": "75"
+  },
+  {
+   "CarneSale": "28805",
+   "Jug_Sale": "FEDERICO ROSSO",
+   "CarneEntra": "32032",
+   "Jug_Entra": "SANTIAGO BORGIA",
+   "camiseta": "31",
+   "minutos": "85"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "18574",
+   "Nombre": "PABLO AGUSTIN FERNANDEZ",
+   "minutos": "10",
+   "EnContra": "0"
+  },
+  {
+   "carne": "23708",
+   "Nombre": "LEANDRO JOSE FERNANDEZ",
+   "minutos": "27",
+   "EnContra": "0"
+  },
+  {
+   "carne": "23708",
+   "Nombre": "LEANDRO JOSE FERNANDEZ",
+   "minutos": "81",
+   "EnContra": "0"
+  },
+  {
+   "carne": "26011",
+   "Nombre": "MAURO GIAMMARCHI",
+   "minutos": "85",
+   "EnContra": "0"
+  }
+ ],
  "golesV": [],
  "expulsadosL": [],
  "expulsadosV": []

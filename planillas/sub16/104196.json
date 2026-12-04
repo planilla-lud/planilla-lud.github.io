@@ -29,12 +29,309 @@
   "walk_over": "0",
   "observaciones": null
  },
- "titularesL": [],
- "titularesV": [],
- "cambiosL": [],
- "cambiosV": [],
+ "titularesL": [
+  {
+   "carne": "65716",
+   "Nombre": "MATEO DEVITA",
+   "camiseta": "1",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "61927",
+   "Nombre": "SANTIAGO BRUN",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "68376",
+   "Nombre": "JUAN IGNACIO MUÑOZ",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "65602",
+   "Nombre": "MATIAS GESTO",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "68690",
+   "Nombre": "MARTIN PALLAS",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "63514",
+   "Nombre": "LUCAS TAROCO",
+   "camiseta": "44",
+   "Capitan": ""
+  },
+  {
+   "carne": "65604",
+   "Nombre": "LUCCA LUIS CERRI",
+   "camiseta": "36",
+   "Capitan": ""
+  },
+  {
+   "carne": "65613",
+   "Nombre": "JUAN SEBASTIAN MATEO",
+   "camiseta": "45",
+   "Capitan": ""
+  },
+  {
+   "carne": "65610",
+   "Nombre": "LUCA GONZALEZ",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "65607",
+   "Nombre": "AUGUSTO SILVEIRA",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "65887",
+   "Nombre": "FABRIZIO BISOGNO",
+   "camiseta": "14",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "64544",
+   "Nombre": "JOAQUIN SEBASTIAN MEDINA",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "64841",
+   "Nombre": "THIAGO DOMINGUEZ",
+   "camiseta": "67",
+   "Capitan": ""
+  },
+  {
+   "carne": "64534",
+   "Nombre": "JORDAN SANTIAGO BORBA",
+   "camiseta": "42",
+   "Capitan": ""
+  },
+  {
+   "carne": "63362",
+   "Nombre": "TOMAS VALENTINO MARRONE",
+   "camiseta": "45",
+   "Capitan": ""
+  },
+  {
+   "carne": "64541",
+   "Nombre": "VALENTINO SANCHEZ",
+   "camiseta": "52",
+   "Capitan": ""
+  },
+  {
+   "carne": "62764",
+   "Nombre": "PATRICIO TADEO LARROSA",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "67314",
+   "Nombre": "SEBASTIAN FALERO",
+   "camiseta": "61",
+   "Capitan": ""
+  },
+  {
+   "carne": "64528",
+   "Nombre": "SANTIAGO COPATTI",
+   "camiseta": "43",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "67313",
+   "Nombre": "LAUTARO SALVARREY",
+   "camiseta": "66",
+   "Capitan": ""
+  },
+  {
+   "carne": "69025",
+   "Nombre": "BRUNO MELIAN",
+   "camiseta": "57",
+   "Capitan": ""
+  },
+  {
+   "carne": "64496",
+   "Nombre": "NICOLAS MARTINEZ",
+   "camiseta": "15",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "61927",
+   "Jug_Sale": "SANTIAGO BRUN",
+   "CarneEntra": "60477",
+   "Jug_Entra": "LUCA LORIETO",
+   "camiseta": "33",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "65607",
+   "Jug_Sale": "AUGUSTO SILVEIRA",
+   "CarneEntra": "64160",
+   "Jug_Entra": "ALFONSO BROCH",
+   "camiseta": "23",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "65602",
+   "Jug_Sale": "MATIAS GESTO",
+   "CarneEntra": "65718",
+   "Jug_Entra": "VICENTE VALENTIN VIERA",
+   "camiseta": "29",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "68690",
+   "Jug_Sale": "MARTIN PALLAS",
+   "CarneEntra": "68377",
+   "Jug_Entra": "THIAN BAUTISTA MORALES",
+   "camiseta": "18",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "63514",
+   "Jug_Sale": "LUCAS TAROCO",
+   "CarneEntra": "60764",
+   "Jug_Entra": "FACUNDO CARAMBULA",
+   "camiseta": "37",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "65613",
+   "Jug_Sale": "JUAN SEBASTIAN MATEO",
+   "CarneEntra": "60475",
+   "Jug_Entra": "AGUSTIN ANTELO",
+   "camiseta": "56",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "65610",
+   "Jug_Sale": "LUCA GONZALEZ",
+   "CarneEntra": "64862",
+   "Jug_Entra": "THIAGO PORTEIRO",
+   "camiseta": "47",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "65887",
+   "Jug_Sale": "FABRIZIO BISOGNO",
+   "CarneEntra": "64380",
+   "Jug_Entra": "FRANCO MOLFINO",
+   "camiseta": "3",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "68376",
+   "Jug_Sale": "JUAN IGNACIO MUÑOZ",
+   "CarneEntra": "65887",
+   "Jug_Entra": "FABRIZIO BISOGNO",
+   "camiseta": "14",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "65604",
+   "Jug_Sale": "LUCCA LUIS CERRI",
+   "CarneEntra": "65610",
+   "Jug_Entra": "LUCA GONZALEZ",
+   "camiseta": "19",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "64160",
+   "Jug_Sale": "ALFONSO BROCH",
+   "CarneEntra": "65602",
+   "Jug_Entra": "MATIAS GESTO",
+   "camiseta": "16",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "64862",
+   "Jug_Sale": "THIAGO PORTEIRO",
+   "CarneEntra": "61927",
+   "Jug_Entra": "SANTIAGO BRUN",
+   "camiseta": "2",
+   "minutos": "65"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "69025",
+   "Jug_Sale": "BRUNO MELIAN",
+   "CarneEntra": "69024",
+   "Jug_Entra": "NAHUEL ORTIZ",
+   "camiseta": "56",
+   "minutos": "61"
+  },
+  {
+   "CarneSale": "67314",
+   "Jug_Sale": "SEBASTIAN FALERO",
+   "CarneEntra": "60538",
+   "Jug_Entra": "RODRIGO BIANCO",
+   "camiseta": "63",
+   "minutos": "67"
+  },
+  {
+   "CarneSale": "64541",
+   "Jug_Sale": "VALENTINO SANCHEZ",
+   "CarneEntra": "60542",
+   "Jug_Entra": "ALEJO BALESTRA",
+   "camiseta": "30",
+   "minutos": "75"
+  },
+  {
+   "CarneSale": "64534",
+   "Jug_Sale": "JORDAN SANTIAGO BORBA",
+   "CarneEntra": "65250",
+   "Jug_Entra": "MARIANO ESTRELLA",
+   "camiseta": "44",
+   "minutos": "75"
+  },
+  {
+   "CarneSale": "67313",
+   "Jug_Sale": "LAUTARO SALVARREY",
+   "CarneEntra": "65792",
+   "Jug_Entra": "JOAQUIN NICOLAS RECAETA",
+   "camiseta": "57",
+   "minutos": "75"
+  }
+ ],
  "golesL": [],
- "golesV": [],
+ "golesV": [
+  {
+   "carne": "64496",
+   "Nombre": "NICOLAS MARTINEZ",
+   "minutos": "37",
+   "EnContra": "1"
+  },
+  {
+   "carne": "64496",
+   "Nombre": "NICOLAS MARTINEZ",
+   "minutos": "46",
+   "EnContra": "1"
+  },
+  {
+   "carne": "64528",
+   "Nombre": "SANTIAGO COPATTI",
+   "minutos": "42",
+   "EnContra": "1"
+  },
+  {
+   "carne": "69025",
+   "Nombre": "BRUNO MELIAN",
+   "minutos": "1",
+   "EnContra": "1"
+  }
+ ],
  "expulsadosL": [],
  "expulsadosV": []
 }
