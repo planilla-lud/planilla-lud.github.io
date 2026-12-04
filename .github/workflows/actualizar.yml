@@ -17,7 +17,7 @@ on:
     - cron: '5 11-23/2 * * 1-5'
     - cron: '5 1 * * 2-6'
   push:
-    branches: [main, copa-campeones] # copa-campeones: solo para la prueba, se saca al pasar a main
+    branches: [main]
     paths: ['scripts/**', '.github/workflows/actualizar.yml']
   workflow_dispatch: {}
 
