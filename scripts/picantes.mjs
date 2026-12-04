@@ -135,6 +135,7 @@ export async function armarPicantes() {
   const partidos = [], tablas = {};
   let oficiales = 0, calculadas = 0;
   for (const [orden, div] of VISTAS.entries()) { // las copas de Sub 18 y Sub 16, cada una por separado
+    if (div.campeones) continue; // la Copa de Campeones es una llave: no tiene tabla ni descenso
     const archivo = new URL(`${div.id}.json`, OUT);
     if (!existsSync(archivo)) continue;
     const d = JSON.parse(readFileSync(archivo));

@@ -1881,7 +1881,10 @@ function gruposDe(d) {
   return g;
 }
 // La tabla de una etapa: { fuente: 'oficial' | 'calculada', filas: [[equipo, PJ, G, E, P, GF, GC, Pts], ...] }.
+// La Copa de Campeones (id "<categoria>-cc") es una llave de eliminación directa: no tiene tabla ni posiciones.
+const esCopaCamp = id => /-cc$/.test(id || '');
 function tablaDe(d, etapa) {
+  if (esCopaCamp(d.id)) return null;
   const t = POSICIONES?.divisionales?.[d.id]?.[etapa];
   const g = !t?.filas && gruposDe(d)[etapa];
   const T = t?.filas ? { fuente: t.fuente, filas: t.filas } : g ? { fuente: 'calculada', filas: filasCalculadas(d, etapa, g) } : null;
@@ -1911,6 +1914,7 @@ const tablas = new WeakMap();
 function posiciones(d) {
   if (tablas.has(d)) return tablas.get(d);
   const pos = {};
+  if (esCopaCamp(d.id)) { tablas.set(d, pos); return pos; }
   for (const [et, g] of Object.entries(gruposDe(d))) pos[et] = Object.fromEntries(filasCalculadas(d, et, g).map((f, i) => [f[0], i + 1]));
   for (const [et, t] of Object.entries(POSICIONES?.divisionales?.[d.id] || {})) if (t.pos) pos[et] = t.pos;
   tablas.set(d, pos);
@@ -2054,7 +2058,37 @@ function vSinCargar(d) {
       <span class="nota">${f.etapa ? esc(f.etapa) + ' · ' : ''}${fDia(f.dia)}${f.hora && f.hora !== '00:00' ? ' ' + f.hora : ''} · ${p ? '<span class="tag prov">provisorio</span> cargado a mano, la Liga todavía no lo subió' : 'la Liga todavía no cargó el resultado'}</span></div>`;
   }).join('')}</div></div>`;
 }
+// Llave de la Copa de Campeones: cada ronda con sus partidos jugados (y el que avanzó en negrita) y los que
+// faltan. La ronda más avanzada va primero. Una ronda sin partidos cargados no se muestra.
+const RONDAS = ['Final', 'Semifinales', 'Cuartos de final', 'Octavos de final'];
+function vLlave(d, cat) {
+  const pendientes = [...Object.values(d.previas || {}), ...(d.siguientes || [])];
+  const rondas = RONDAS.map(r => {
+    const jugados = d.partidos.filter(p => p.etapa === r && p.gl != null && p.gv != null && p.gl !== '' && p.gv !== '')
+      .sort((a, b) => (a.dia + a.hora).localeCompare(b.dia + b.hora));
+    const vistos = new Set(), faltan = [];
+    for (const f of pendientes) {
+      const k = `${f.dia}|${f.l}|${f.v}`;
+      if (f.etapa === r && !vistos.has(k) && !jugados.some(p => p.local === f.l && p.visitante === f.v)) { vistos.add(k); faltan.push(f); }
+    }
+    faltan.sort((a, b) => (a.dia + a.hora).localeCompare(b.dia + b.hora));
+    return { r, jugados, faltan };
+  }).filter(x => x.jugados.length || x.faltan.length);
+  if (!rondas.length) return `<div class="page-h"><h2>Llave</h2></div><div class="empty">Todavía no hay partidos de la ${esc(DIVS[cat].nombre)}.</div>`;
+  const equipo = (eq, gana, v) => `<span class="t${v ? ' v' : ''}">${crest(eq)}<span${gana ? ' style="font-weight:800"' : ''}>${esc(eq)}</span></span>`;
+  const jugado = p => {
+    const gl = Number(p.gl), gv = Number(p.gv), nota = [fDia(p.dia), p.cancha].filter(Boolean).join(' · ');
+    return `<a class="sc-r" href="${link(cat, 'partido', p.id)}" style="color:inherit;text-decoration:none">${equipo(p.local, gl > gv)}<span class="m">${gl}-${gv}</span>${equipo(p.visitante, gv > gl, true)}
+      <span class="nota">${esc(nota)}${gl === gv ? ' · empate' : ''}</span></a>`;
+  };
+  const falta = f => `<div class="sc-r">${equipo(f.l)}<span class="m">vs</span>${equipo(f.v, false, true)}
+      <span class="nota">${esc(fDia(f.dia))}${f.hora && f.hora !== '00:00' ? ' ' + esc(f.hora) : ''}${f.cancha ? ' · ' + esc(f.cancha) : ''} · por jugar</span></div>`;
+  return `<div class="page-h"><h2>Llave</h2></div>
+  ${rondas.map(x => `<div class="stack"><div class="sec-h"><h3>${esc(x.r)}</h3></div><div class="panel">${x.jugados.map(jugado).join('')}${x.faltan.map(falta).join('')}</div></div>`).join('')}
+  <div class="tb-pie"><span>Es a eliminación directa: no hay tabla. Se arma con los partidos que la Liga ya cargó; las rondas siguientes aparecen cuando la Liga las programa.</span></div>`;
+}
 function vTabla(d, cat, arg) {
+  if (esCopaCamp(d.id)) return vLlave(d, cat);
   const etapas = etapasTabla(d, DIVS[cat].letra);
   if (!etapas.length) return `<div class="page-h"><h2>Tabla</h2></div><div class="empty">Todavía no hay partidos jugados en ${esc(DIVS[cat].nombre)}.</div>`;
   const et = etapas.includes(arg) ? arg : etapas[0];
@@ -2187,7 +2221,7 @@ function vPrevia(d, cat, k) {
     <div class="two"><div class="panel"><div class="panel-h"><b>${esc(f.l)}</b></div>${vTramos(d, f.l)}</div><div class="panel"><div class="panel-h"><b>${esc(f.v)}</b></div>${vTramos(d, f.v)}</div></div></section>
     <section class="stack"><div class="sec-h"><div><h3>Goleadores en racha</h3><span class="sub">Goles en los últimos 5 partidos.</span></div></div>
     <div class="panel"><div class="gol-r"><b>${esc(f.l)}</b>${gf(f.l)}</div><div class="gol-r"><b>${esc(f.v)}</b>${gf(f.v)}</div></div></section>`)}
-  ${P.panel('tabla', vQueSeJuegan(d, cat, f) || '<div class="empty">Todavía no hay tabla de este grupo.</div>')}
+  ${P.panel('tabla', vQueSeJuegan(d, cat, f) || (esCopaCamp(d.id) ? '<div class="empty">La Copa de Campeones es a eliminación directa: no hay tabla.</div>' : '<div class="empty">Todavía no hay tabla de este grupo.</div>'))}
   ${P.panel('h2h', `<div class="sec-h"><div><h3>Cara a cara en la temporada</h3><span class="sub">Todos los partidos entre estos clubes, en todas las categorías.</span></div></div>
     ${h2h.length ? `<div class="panel">${h2h.map(lineaH).join('')}</div>` : '<div class="empty">No se cruzaron esta temporada.</div>'}`)}`;
 }

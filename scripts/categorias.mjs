@@ -11,6 +11,12 @@ const M40 = { torneo: 40, categoria: 40 };
 const S18 = { torneo: 18, categoria: 18 };
 const S16 = { torneo: 16, categoria: 16, duracion: 80 };
 const div = (base, id, letra, series, extra = {}) => ({ ...base, id, letra, series, ...extra });
+// Copa de Campeones: una llave por categoría (octavos, cuartos, semifinales y final) con equipos de todas las
+// divisionales. La Liga la carga en el torneo 1 con series propias (THM8, THM4, THSF y FCCM en Mayores, etc.);
+// las series que una categoría no usa, o que la Liga todavía no abrió, devuelven lista vacía y se saltean.
+// No tiene tabla ni descenso: la web la muestra como llave y no entra en "lo más picante".
+const OCT = 'Octavos de final', CUA = 'Cuartos de final', SEM = 'Semifinales', FIN = 'Final';
+const copaCampeones = (cat, nombre, categoria, series) => div({ torneo: 1, categoria }, `${cat}-cc`, 'Camp.', series, { nombre: `${nombre} Copa de Campeones`, campeones: true });
 // Sub 18 y Sub 16 no tienen divisionales: una primera fase en series, una segunda rueda y después copas.
 // Se bajan y analizan como un solo bloque (así cada equipo conserva su historia de las series), y la web
 // muestra una "divisional" por copa: los equipos de esa copa, con todos sus partidos de la temporada.
@@ -30,6 +36,7 @@ export const CATEGORIAS = [
       div(M, 'mayores-e', 'E', { E: 'Primera rueda', ETA: 'Título y ascenso', EPD: 'Permanencia' }),
       div(M, 'mayores-f', 'F', { F: 'Primera rueda', FTA: 'Título y ascenso', FPD: 'Permanencia' }),
       div(M, 'mayores-g', 'G', { G: 'Primera rueda', GTA: 'Título y ascenso', GPD: 'Copa de Plata' }),
+      copaCampeones('mayores', 'Mayores', 1, { THM8: OCT, THM4: CUA, THSF: SEM, FCCM: FIN }),
     ],
   },
   {
@@ -37,6 +44,7 @@ export const CATEGORIAS = [
       div(S20, 'sub20-a', 'A', { '20A': 'Primera rueda', '20AT': 'Título', '20APD': 'Permanencia' }),
       div(S20, 'sub20-b', 'B', { '20B': 'Primera rueda', '20BTA': 'Título y ascenso', '20BPD': 'Permanencia' }),
       div(S20, 'sub20-c', 'C', { '20C': 'Primera rueda', '20C2': 'Título y ascenso', '20CP': 'Copa de Plata' }),
+      copaCampeones('sub20', 'Sub 20', 20, { '20TH4': CUA, '20THS': SEM, FCC20: FIN }),
     ],
   },
   {
@@ -45,6 +53,8 @@ export const CATEGORIAS = [
       div(R, 'reserva-b', 'B', { RS2: 'Primera rueda', RSBTA: 'Título y ascenso', RSBPD: 'Permanencia' }),
       div(R, 'reserva-c', 'C', { RS31: 'Primera rueda', RSCTA: 'Título y ascenso', RSCPD: 'Permanencia' }),
       div(R, 'reserva-d', 'D', { RS32: 'Serie 1', RS33: 'Serie 2', RSDTA: 'Título y ascenso', RSDPD: 'Copa de Plata' }),
+      // Reserva: la Liga usa dos grafías para los cuartos (THR4, RTH4 y RHT4).
+      copaCampeones('reserva', 'Reserva', 2, { THR8: OCT, THR4: CUA, RTH4: CUA, RHT4: CUA, RTHS: SEM, RFCC: FIN }),
     ],
   },
   {
@@ -55,6 +65,7 @@ export const CATEGORIAS = [
       div(PS, 'presenior-d', 'D', { PSD: 'Primera rueda', PSDTA: 'Título y ascenso', PSDPD: 'Permanencia' }),
       div(PS, 'presenior-e', 'E', { PSE1: 'Serie 1', PSE2: 'Serie 2', PSETA: 'Título y ascenso', PSET2: 'Título y ascenso (2.ª rueda)',
         PSEP: 'Copa de Plata', PSEP2: 'Copa de Plata (2.ª rueda)', PSEB: 'Copa de Bronce', PSEB2: 'Copa de Bronce (2.ª rueda)' }),
+      copaCampeones('presenior', 'Pre Senior', 32, { THPS8: OCT, '32TH4': CUA, THPSS: SEM, FPSCC: FIN }),
     ],
   },
   {
@@ -63,6 +74,8 @@ export const CATEGORIAS = [
       div(M40, 'mas40-b', 'B', { M40S2: 'Primera rueda', '40CB': 'Título y ascenso', '40CC': 'Permanencia' }),
       div(M40, 'mas40-c', 'C', { '40S22': 'Serie 1', '40S23': 'Serie 2', M40O: 'Copa de Oro',
         M40P: 'Copa de Plata', M40P2: 'Copa de Plata (2.ª rueda)', M40B: 'Copa de Bronce', M40B2: 'Copa de Bronce (2.ª rueda)' }),
+      // Más 40: la Liga todavía no tiene serie de final cargada (solo cuartos y semifinales).
+      copaCampeones('mas40', 'Más 40', 40, { CC404: CUA, CC40S: SEM }),
     ],
   },
   {

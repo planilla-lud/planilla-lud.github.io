@@ -41,6 +41,11 @@ link por WhatsApp.
   equipo y las bajas más importantes. En Inicio, Previas y Bajas los partidos van ordenados por importancia:
   primero el grupo de arriba (título / título y ascenso), después la copa de plata y la permanencia, y dentro
   de cada grupo los cruces entre los mejor ubicados. Cada partido muestra la posición de los dos equipos.
+- **Copa de Campeones:** en Mayores, Sub 20, Reserva, Pre Senior y Más 40 hay una divisional más, "Camp." (`mayores-cc`,
+  `sub20-cc`, etc.), con la llave que la Liga carga en el torneo 1: octavos, cuartos, semifinales y final, con equipos de
+  todas las divisionales. Se define en `categorias.mjs` (`copaCampeones()`); las series que la Liga no abrió todavía quedan
+  vacías. Es eliminación directa: la sección Tabla se ve como Llave, no tiene posiciones y no entra en "lo más picante".
+  Más 40 todavía no tiene serie de final en la config de la Liga. Sub 18 y Sub 16 no tienen copa de campeones.
 - **Bajas:** para cada partido de la próxima fecha, los jugadores de cada equipo que pueden faltar:
   expulsados, suspendidos probables, titulares habituales que no jugaron el último partido,
   lesiones probables (salió temprano y no jugó el siguiente) y titulares que salieron antes del entretiempo.
