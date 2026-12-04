@@ -663,6 +663,19 @@ th[aria-sort]{color:var(--accent)}
   .tb-r{grid-template-columns:30px minmax(0,1fr) 34px 30px 30px 30px 62px 44px 44px}
   .tb-x{display:block}
 }
+.br{display:flex;gap:14px;overflow-x:auto;padding:2px 2px 12px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+.br-c{flex:0 0 min(78%,290px);display:flex;flex-direction:column;scroll-snap-align:start}
+.br-h{text-align:center;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:6px 0 10px}
+.br-b{flex:1;display:flex;flex-direction:column;justify-content:space-around;gap:12px}
+.br-m{display:block;border:1px solid var(--line);border-radius:var(--r-sm);overflow:hidden;color:var(--fg);text-decoration:none}
+.br-m:hover{border-color:var(--line-strong);text-decoration:none}
+.br-m small{display:block;padding:5px 12px;font-size:.72rem;color:var(--muted);border-top:1px solid var(--line)}
+.br-m.vac{opacity:.5}
+.br-t{display:flex;align-items:center;gap:8px;padding:9px 12px;color:var(--muted)}
+.br-t+.br-t{border-top:1px solid var(--line)}
+.br-t .n{flex:1;min-width:0;font-size:.9rem;line-height:1.2;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.br-t b{font-family:var(--font-score);font-size:1.1rem}
+.br-t.w{background:var(--accent-soft);color:var(--fg);font-weight:800}
 .sc-r{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;align-items:center;padding:11px 16px;border-top:1px solid var(--line)}
 .sc-r:first-child{border-top:0}
 .sc-r .t{display:flex;align-items:center;gap:8px;min-width:0;font-weight:600}.sc-r .t span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -2058,34 +2071,48 @@ function vSinCargar(d) {
       <span class="nota">${f.etapa ? esc(f.etapa) + ' · ' : ''}${fDia(f.dia)}${f.hora && f.hora !== '00:00' ? ' ' + f.hora : ''} · ${p ? '<span class="tag prov">provisorio</span> cargado a mano, la Liga todavía no lo subió' : 'la Liga todavía no cargó el resultado'}</span></div>`;
   }).join('')}</div></div>`;
 }
-// Llave de la Copa de Campeones: cada ronda con sus partidos jugados (y el que avanzó en negrita) y los que
-// faltan. La ronda más avanzada va primero. Una ronda sin partidos cargados no se muestra.
-const RONDAS = ['Final', 'Semifinales', 'Cuartos de final', 'Octavos de final'];
+// Llave de la Copa de Campeones: columnas por ronda (octavos a final), cada partido como una tarjeta con los dos
+// equipos y el resultado; el que avanzó va en negrita. Las rondas se ordenan para que cada partido quede al lado
+// del que sale de sus dos cruces anteriores. Los que faltan jugar aparecen sin resultado, con el día.
+const RONDAS = ['Octavos de final', 'Cuartos de final', 'Semifinales', 'Final'];
 function vLlave(d, cat) {
   const pendientes = [...Object.values(d.previas || {}), ...(d.siguientes || [])];
   const rondas = RONDAS.map(r => {
-    const jugados = d.partidos.filter(p => p.etapa === r && p.gl != null && p.gv != null && p.gl !== '' && p.gv !== '')
-      .sort((a, b) => (a.dia + a.hora).localeCompare(b.dia + b.hora));
-    const vistos = new Set(), faltan = [];
+    const items = d.partidos.filter(p => p.etapa === r && p.gl != null && p.gv != null && p.gl !== '' && p.gv !== '')
+      .map(p => ({ l: p.local, v: p.visitante, gl: Number(p.gl), gv: Number(p.gv), dia: p.dia, hora: p.hora, cancha: p.cancha, id: p.id }));
+    const vistos = new Set();
     for (const f of pendientes) {
       const k = `${f.dia}|${f.l}|${f.v}`;
-      if (f.etapa === r && !vistos.has(k) && !jugados.some(p => p.local === f.l && p.visitante === f.v)) { vistos.add(k); faltan.push(f); }
+      if (f.etapa === r && !vistos.has(k) && !items.some(p => p.l === f.l && p.v === f.v)) { vistos.add(k); items.push({ l: f.l, v: f.v, gl: null, gv: null, dia: f.dia, hora: f.hora, cancha: f.cancha }); }
     }
-    faltan.sort((a, b) => (a.dia + a.hora).localeCompare(b.dia + b.hora));
-    return { r, jugados, faltan };
-  }).filter(x => x.jugados.length || x.faltan.length);
-  if (!rondas.length) return `<div class="page-h"><h2>Llave</h2></div><div class="empty">Todavía no hay partidos de la ${esc(DIVS[cat].nombre)}.</div>`;
-  const equipo = (eq, gana, v) => `<span class="t${v ? ' v' : ''}">${crest(eq)}<span${gana ? ' style="font-weight:800"' : ''}>${esc(eq)}</span></span>`;
-  const jugado = p => {
-    const gl = Number(p.gl), gv = Number(p.gv), nota = [fDia(p.dia), p.cancha].filter(Boolean).join(' · ');
-    return `<a class="sc-r" href="${link(cat, 'partido', p.id)}" style="color:inherit;text-decoration:none">${equipo(p.local, gl > gv)}<span class="m">${gl}-${gv}</span>${equipo(p.visitante, gv > gl, true)}
-      <span class="nota">${esc(nota)}${gl === gv ? ' · empate' : ''}</span></a>`;
+    items.sort((a, b) => (a.dia + a.hora).localeCompare(b.dia + b.hora));
+    return { r, items };
+  });
+  const primera = rondas.findIndex(x => x.items.length);
+  if (primera < 0) return `<div class="page-h"><h2>Llave</h2></div><div class="empty">Todavía no hay partidos de la ${esc(DIVS[cat].nombre)}.</div>`;
+  // Quién avanzó de cada partido: el que aparece en la ronda siguiente o, si todavía no hay, el que ganó.
+  for (let i = rondas.length - 2; i >= primera; i--) for (const m of rondas[i].items) {
+    const sig = rondas[i + 1].items;
+    m.pasa = [m.l, m.v].find(e => sig.some(x => x.l === e || x.v === e)) || (m.gl == null || m.gl === m.gv ? null : m.gl > m.gv ? m.l : m.v);
+    m.sig = sig.findIndex(x => x.l === m.pasa || x.v === m.pasa);
+  }
+  const ult = rondas[rondas.length - 1].items[0];
+  if (ult) ult.pasa = ult.gl == null || ult.gl === ult.gv ? null : ult.gl > ult.gv ? ult.l : ult.v;
+  // Orden dentro de cada ronda, de atrás para adelante: por el partido de la ronda siguiente al que van.
+  for (let i = rondas.length - 2; i >= primera; i--) rondas[i].items.sort((a, b) => (a.sig < 0 ? 99 : a.sig) - (b.sig < 0 ? 99 : b.sig));
+  // Rondas que todavía no tienen partidos: un casillero "a definir" por cada dos de la anterior.
+  for (let i = primera + 1; i < rondas.length; i++) if (!rondas[i].items.length) rondas[i].vacios = Math.max(1, Math.ceil(rondas[i - 1].items.length / 2 || rondas[i - 1].vacios / 2));
+  const fila = (eq, g, pasa) => `<div class="br-t${pasa ? ' w' : ''}">${crest(eq)}<span class="n">${esc(eq)}</span><b>${g == null ? '' : g}</b></div>`;
+  const tarjeta = m => {
+    const cuando = [fDia(m.dia), m.hora && m.hora !== '00:00' && m.gl == null ? m.hora : ''].filter(Boolean).join(' ');
+    const html = `${fila(m.l, m.gl, m.pasa === m.l)}${fila(m.v, m.gv, m.pasa === m.v)}<small>${esc(cuando)}${m.gl == null ? ' · por jugar' : ''}</small>`;
+    return m.id ? `<a class="br-m" href="${link(cat, 'partido', m.id)}">${html}</a>` : `<div class="br-m">${html}</div>`;
   };
-  const falta = f => `<div class="sc-r">${equipo(f.l)}<span class="m">vs</span>${equipo(f.v, false, true)}
-      <span class="nota">${esc(fDia(f.dia))}${f.hora && f.hora !== '00:00' ? ' ' + esc(f.hora) : ''}${f.cancha ? ' · ' + esc(f.cancha) : ''} · por jugar</span></div>`;
+  const vacio = '<div class="br-m vac"><div class="br-t"><span class="n">A definir</span></div><div class="br-t"><span class="n">A definir</span></div></div>';
   return `<div class="page-h"><h2>Llave</h2></div>
-  ${rondas.map(x => `<div class="stack"><div class="sec-h"><h3>${esc(x.r)}</h3></div><div class="panel">${x.jugados.map(jugado).join('')}${x.faltan.map(falta).join('')}</div></div>`).join('')}
-  <div class="tb-pie"><span>Es a eliminación directa: no hay tabla. Se arma con los partidos que la Liga ya cargó; las rondas siguientes aparecen cuando la Liga las programa.</span></div>`;
+  <div class="br" role="region" aria-label="Llave de la Copa de Campeones">${rondas.slice(primera).map(x => `<div class="br-c"><div class="br-h">${esc(x.r)}</div>
+    <div class="br-b">${x.items.length ? x.items.map(tarjeta).join('') : vacio.repeat(x.vacios || 1)}</div></div>`).join('')}</div>
+  <div class="tb-pie"><span>Eliminación directa: no hay tabla. Deslizá para ver las rondas. Se arma con lo que la Liga ya cargó; las rondas que siguen aparecen cuando las programa.</span></div>`;
 }
 function vTabla(d, cat, arg) {
   if (esCopaCamp(d.id)) return vLlave(d, cat);
