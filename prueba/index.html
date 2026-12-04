@@ -1622,18 +1622,23 @@ function vEquipo(d, cat, eq) {
   </tbody></table></div>`)}`;
 }
 
+// Orden de la tabla de Jugadores: se cambia tocando PJ, Tit, Min o Gol (de nuevo, para invertirlo).
+let ordenJug = { k: 'min', dir: -1 };
+const NOMBRE_ORDEN = { nombre: 'nombre', pj: 'partidos jugados', tit: 'partidos de titular', min: 'minutos', gol: 'goles' };
 function vJugadores(d, cat, q) {
   q = (q || '').trim();
   const nq = slug(q);
   const mios = new Set(d.equipos);
   let lista = Object.entries(d.jugadores).filter(([, j]) => mios.has(j.equipo)).map(([c, j]) => ({ c, ...j, ...(d.stats[c] || {}) }));
   if (nq) lista = lista.filter(j => slug(j.nombre).includes(nq) || slug(j.equipo).includes(nq));
-  lista.sort((a, b) => (b.min || 0) - (a.min || 0));
+  const { k, dir } = ordenJug;
+  lista.sort((a, b) => k === 'nombre' ? dir * a.nombre.localeCompare(b.nombre) : dir * ((a[k] || 0) - (b[k] || 0)) || (b.min || 0) - (a.min || 0) || a.nombre.localeCompare(b.nombre));
   const total = lista.length; lista = lista.slice(0, 80);
+  const thj = (key, txt) => `<th data-j="${key}"${k === key ? ' aria-sort="' + (dir < 0 ? 'descending' : 'ascending') + '"' : ''} style="cursor:pointer">${txt}</th>`;
   return `<div class="page-h"><h2>Jugadores</h2></div>
   <input class="search" id="q" type="search" placeholder="Buscar por nombre o equipo" value="${esc(q)}" autocomplete="off">
-  <p class="lede small">${nq ? `${total} resultado${total === 1 ? '' : 's'}` : `Los ${lista.length} con más minutos de ${total} jugadores`}.</p>
-  <div class="tablewrap"><table><thead><tr><th>Jugador</th><th>PJ</th><th>Tit</th><th>Min</th><th>Gol</th></tr></thead><tbody>
+  <p class="lede small">${nq ? `${total} resultado${total === 1 ? '' : 's'}` : `Los ${lista.length} primeros de ${total} jugadores, por ${NOMBRE_ORDEN[k]} (${dir < 0 ? 'de más a menos' : 'de menos a más'})`}. Tocá un encabezado para ordenar.</p>
+  <div class="tablewrap"><table><thead><tr>${thj('nombre', 'Jugador')}${thj('pj', 'PJ')}${thj('tit', 'Tit')}${thj('min', 'Min')}${thj('gol', 'Gol')}</tr></thead><tbody>
   ${lista.map(j => `<tr><td class="name"><a href="${link(cat, 'jugador', j.c)}">${esc(j.nombre)}</a><div class="small muted">${esc(j.equipo)}</div></td><td>${j.pj || 0}</td><td>${j.tit || 0}</td><td><b>${j.min || 0}</b></td><td>${j.gol || ''}</td></tr>`).join('')}
   </tbody></table></div>`;
 }
@@ -4799,6 +4804,7 @@ async function render() {
   pintarSinRed();
   const q = $('#q');
   if (q) {
+    bindOrdenJug(cat, d);
     q.addEventListener('input', () => { history.replaceState(null, '', link(cat, 'jugadores', q.value)); main.innerHTML = vJugadores(d, cat, q.value); bindSearch(cat, d); });
     if (arg) { q.focus(); q.setSelectionRange(q.value.length, q.value.length); }
   }
@@ -4811,7 +4817,14 @@ async function render() {
   if (ac) { ac.open = true; ac.scrollIntoView({ block: 'start' }); }
   else if (!['jugadores'].includes(tab)) window.scrollTo({ top: 0 });
 }
+function bindOrdenJug(cat, d) {
+  document.querySelectorAll('th[data-j]').forEach(th => th.addEventListener('click', () => {
+    const k = th.dataset.j; ordenJug = { k, dir: ordenJug.k === k ? -ordenJug.dir : (k === 'nombre' ? 1 : -1) };
+    const q = $('#q'); $('#main').innerHTML = vJugadores(d, cat, q ? q.value : ''); bindSearch(cat, d);
+  }));
+}
 function bindSearch(cat, d) {
+  bindOrdenJug(cat, d);
   const q = $('#q');
   q.focus(); q.setSelectionRange(q.value.length, q.value.length);
   q.addEventListener('input', () => { history.replaceState(null, '', link(cat, 'jugadores', q.value)); $('#main').innerHTML = vJugadores(d, cat, q.value); bindSearch(cat, d); });
