@@ -1,0 +1,301 @@
+{
+ "id": "104097",
+ "categoria": "mayores-cc",
+ "serie": "THM8",
+ "fecha": 1,
+ "fechaHora": "2026-11-25 20:00:00",
+ "cancha": "COMPLEJO LAS CASUARINAS",
+ "local": "URUNDAY UNIVERSITARIO",
+ "visitante": "COLEGIO SANTA ELENA",
+ "gl": 2,
+ "gv": 0,
+ "detalle": {
+  "nro_partido": "8",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "MAYORES MASCULINO",
+  "rueda": "1",
+  "Divisional": "COPA DE CAMP. MAYORES 8vs",
+  "Cancha": "COMPLEJO LAS CASUARINAS",
+  "Fecha_Inicio": "2026-11-25 21:58:00",
+  "Fecha_fin": "2026-11-25 21:58:00",
+  "Locatario": "URUNDAY UNIVERSITARIO",
+  "goles_locatario": "2",
+  "puntos_locatario": "3",
+  "Visitante": "COLEGIO SANTA ELENA",
+  "goles_visitante": "0",
+  "puntos_visitante": "0",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "56381",
+   "Nombre": "THIAGO NICOLAS ROMANO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "36910",
+   "Nombre": "GERMAN CAYON",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "62723",
+   "Nombre": "TOMAS GABRIEL ERRECARTT",
+   "camiseta": "27",
+   "Capitan": ""
+  },
+  {
+   "carne": "54332",
+   "Nombre": "AGUSTIN PENELA",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "66692",
+   "Nombre": "FACUNDO MOLINA",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "41114",
+   "Nombre": "FACUNDO MEDEIROS",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "54315",
+   "Nombre": "JUAN ANDRES VILARIÑO",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "46496",
+   "Nombre": "RODRIGO AGUSTIN VEGA",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "55417",
+   "Nombre": "DIEGO HERNAN TABORDA",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "58206",
+   "Nombre": "TOMAS ARAGUSTO",
+   "camiseta": "92",
+   "Capitan": ""
+  },
+  {
+   "carne": "56470",
+   "Nombre": "BRUNO AGUSTIN FANTONI",
+   "camiseta": "7",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "60725",
+   "Nombre": "ALESSANDRO EZEQUIEL PEREIRA",
+   "camiseta": "32",
+   "Capitan": ""
+  },
+  {
+   "carne": "42937",
+   "Nombre": "DIEGO PENINO",
+   "camiseta": "30",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "66258",
+   "Nombre": "LEANDRO PEREZ",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "41088",
+   "Nombre": "PEDRO MOREIRA",
+   "camiseta": "66",
+   "Capitan": ""
+  },
+  {
+   "carne": "49735",
+   "Nombre": "HECTOR GASTON RODRIGUEZ",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "51604",
+   "Nombre": "JUAN GABRIEL RUSSO",
+   "camiseta": "28",
+   "Capitan": ""
+  },
+  {
+   "carne": "33869",
+   "Nombre": "JOAQUIN DANIEL GARCIA",
+   "camiseta": "24",
+   "Capitan": ""
+  },
+  {
+   "carne": "49318",
+   "Nombre": "FABRIZIO BEIROA",
+   "camiseta": "92",
+   "Capitan": ""
+  },
+  {
+   "carne": "54884",
+   "Nombre": "NAHUEL LOPEZ",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "41791",
+   "Nombre": "SANTIAGO MARTIN GONZALEZ",
+   "camiseta": "93",
+   "Capitan": ""
+  },
+  {
+   "carne": "57202",
+   "Nombre": "JUAN DIEGO VARELA",
+   "camiseta": "11",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "58206",
+   "Jug_Sale": "TOMAS ARAGUSTO",
+   "CarneEntra": "36942",
+   "Jug_Entra": "NICOLAS LOPEZ",
+   "camiseta": "9",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "54315",
+   "Jug_Sale": "JUAN ANDRES VILARIÑO",
+   "CarneEntra": "52533",
+   "Jug_Entra": "GUZMAN FERNANDEZ",
+   "camiseta": "77",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "46496",
+   "Jug_Sale": "RODRIGO AGUSTIN VEGA",
+   "CarneEntra": "62165",
+   "Jug_Entra": "JUAN IGNACIO AFFONSO",
+   "camiseta": "25",
+   "minutos": "58"
+  },
+  {
+   "CarneSale": "54332",
+   "Jug_Sale": "AGUSTIN PENELA",
+   "CarneEntra": "50454",
+   "Jug_Entra": "RENZO LEMMO",
+   "camiseta": "23",
+   "minutos": "58"
+  },
+  {
+   "CarneSale": "55417",
+   "Jug_Sale": "DIEGO HERNAN TABORDA",
+   "CarneEntra": "29713",
+   "Jug_Entra": "PAOLO ADRIAN DI VINCENZO",
+   "camiseta": "8",
+   "minutos": "76"
+  },
+  {
+   "CarneSale": "56470",
+   "Jug_Sale": "BRUNO AGUSTIN FANTONI",
+   "CarneEntra": "39228",
+   "Jug_Entra": "SANTIAGO FERNANDO PICABEA",
+   "camiseta": "19",
+   "minutos": "85"
+  },
+  {
+   "CarneSale": "41114",
+   "Jug_Sale": "FACUNDO MEDEIROS",
+   "CarneEntra": "66801",
+   "Jug_Entra": "JUAN IGNACIO LOPEZ",
+   "camiseta": "50",
+   "minutos": "89"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "49318",
+   "Jug_Sale": "FABRIZIO BEIROA",
+   "CarneEntra": "32511",
+   "Jug_Entra": "MATHIAS TORRES",
+   "camiseta": "10",
+   "minutos": "58"
+  },
+  {
+   "CarneSale": "54884",
+   "Jug_Sale": "NAHUEL LOPEZ",
+   "CarneEntra": "56715",
+   "Jug_Entra": "GERMAN MÜLLER",
+   "camiseta": "80",
+   "minutos": "58"
+  },
+  {
+   "CarneSale": "41791",
+   "Jug_Sale": "SANTIAGO MARTIN GONZALEZ",
+   "CarneEntra": "44549",
+   "Jug_Entra": "SANTIAGO MARTIN RIBEIRO",
+   "camiseta": "9",
+   "minutos": "61"
+  },
+  {
+   "CarneSale": "41088",
+   "Jug_Sale": "PEDRO MOREIRA",
+   "CarneEntra": "53403",
+   "Jug_Entra": "DIEGO FERNANDO AGUILERA",
+   "camiseta": "20",
+   "minutos": "73"
+  },
+  {
+   "CarneSale": "57202",
+   "Jug_Sale": "JUAN DIEGO VARELA",
+   "CarneEntra": "32390",
+   "Jug_Entra": "JUAN PABLO HERRERO",
+   "camiseta": "4",
+   "minutos": "73"
+  },
+  {
+   "CarneSale": "51604",
+   "Jug_Sale": "JUAN GABRIEL RUSSO",
+   "CarneEntra": "42936",
+   "Jug_Entra": "LEANDRO LOPEZ",
+   "camiseta": "7",
+   "minutos": "85"
+  },
+  {
+   "CarneSale": "42937",
+   "Jug_Sale": "DIEGO PENINO",
+   "CarneEntra": "45390",
+   "Jug_Entra": "MATHIAS PILIPAUSKAS",
+   "camiseta": "19",
+   "minutos": "90"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "36942",
+   "Nombre": "NICOLAS LOPEZ",
+   "minutos": "66",
+   "EnContra": "0"
+  },
+  {
+   "carne": "56470",
+   "Nombre": "BRUNO AGUSTIN FANTONI",
+   "minutos": "48",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

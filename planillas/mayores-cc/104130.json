@@ -1,0 +1,259 @@
+{
+ "id": "104130",
+ "categoria": "mayores-cc",
+ "serie": "THM4",
+ "fecha": 1,
+ "fechaHora": "2026-11-29 09:00:00",
+ "cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+ "local": "SAN ISIDRO LOMAS UNIVERSITARIO",
+ "visitante": "BODY FACTORY",
+ "gl": 1,
+ "gv": 1,
+ "detalle": {
+  "nro_partido": "11",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "MAYORES MASCULINO",
+  "rueda": "2",
+  "Divisional": "COPA DE CAMP. MAYORES 4to",
+  "Cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+  "Fecha_Inicio": "2026-11-29 11:00:00",
+  "Fecha_fin": "2026-11-29 11:00:00",
+  "Locatario": "SAN ISIDRO LOMAS UNIVERSITARIO",
+  "goles_locatario": "1",
+  "puntos_locatario": "1",
+  "Visitante": "BODY FACTORY",
+  "goles_visitante": "1",
+  "puntos_visitante": "1",
+  "walk_over": "0",
+  "observaciones": "Partido se define desde el punto penal, ganando el equipo de San Isidro Lomas 6-5."
+ },
+ "titularesL": [
+  {
+   "carne": "67584",
+   "Nombre": "MATIAS SANTIAGO VILLAR",
+   "camiseta": "25",
+   "Capitan": ""
+  },
+  {
+   "carne": "52683",
+   "Nombre": "FRANCO CHEMELLO",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "43591",
+   "Nombre": "BRUNO LENZUE",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "52781",
+   "Nombre": "MAXIMILIANO ZUNINO",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "56507",
+   "Nombre": "LUCAS OLIVERA",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "60073",
+   "Nombre": "MAXIMILIANO CAMBON",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "40527",
+   "Nombre": "SANTIAGO LARRALDE",
+   "camiseta": "22",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "47677",
+   "Nombre": "JUAN PABLO SILVIO NICOLETTI",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "63027",
+   "Nombre": "NICOLAS IÑAKY GUERRA",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "52991",
+   "Nombre": "FRANCO MICHELENA",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "53965",
+   "Nombre": "BRUNO MICHELENA",
+   "camiseta": "8",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "60127",
+   "Nombre": "NAHUEL VIERA",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "47286",
+   "Nombre": "CLAUDIO MAXIMILIANO RODRIGUEZ",
+   "camiseta": "18",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "68878",
+   "Nombre": "EMILIANO NERES",
+   "camiseta": "91",
+   "Capitan": ""
+  },
+  {
+   "carne": "44961",
+   "Nombre": "WALTER RENZO SERVETTI",
+   "camiseta": "24",
+   "Capitan": ""
+  },
+  {
+   "carne": "66188",
+   "Nombre": "JUAN DIEGO NOZAR",
+   "camiseta": "39",
+   "Capitan": ""
+  },
+  {
+   "carne": "52329",
+   "Nombre": "DIEGO ENRIQUE EMENS",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "42480",
+   "Nombre": "FACUNDO ABAD",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "44017",
+   "Nombre": "EDUARDO LUIS SUAREZ",
+   "camiseta": "48",
+   "Capitan": ""
+  },
+  {
+   "carne": "41743",
+   "Nombre": "LUCAS EXEQUIEL DIANESSI",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "39998",
+   "Nombre": "BRANDON MAVERINO",
+   "camiseta": "32",
+   "Capitan": ""
+  },
+  {
+   "carne": "35440",
+   "Nombre": "DIEGO MARTIN BEGUE",
+   "camiseta": "9",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "52781",
+   "Jug_Sale": "MAXIMILIANO ZUNINO",
+   "CarneEntra": "56143",
+   "Jug_Entra": "CARLOS ROBERTO SARDEÑA",
+   "camiseta": "11",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "63027",
+   "Jug_Sale": "NICOLAS IÑAKY GUERRA",
+   "CarneEntra": "43407",
+   "Jug_Entra": "LAUTARO GALINIANES",
+   "camiseta": "16",
+   "minutos": "77"
+  },
+  {
+   "CarneSale": "53965",
+   "Jug_Sale": "BRUNO MICHELENA",
+   "CarneEntra": "29926",
+   "Jug_Entra": "JOAQUIN TEJERIA",
+   "camiseta": "9",
+   "minutos": "77"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "35440",
+   "Jug_Sale": "DIEGO MARTIN BEGUE",
+   "CarneEntra": "64072",
+   "Jug_Entra": "CHARLES GASTON BORBAS",
+   "camiseta": "20",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "47286",
+   "Jug_Sale": "CLAUDIO MAXIMILIANO RODRIGUEZ",
+   "CarneEntra": "43511",
+   "Jug_Entra": "FABIAN AUGUSTO SUAREZ",
+   "camiseta": "8",
+   "minutos": "52"
+  },
+  {
+   "CarneSale": "44017",
+   "Jug_Sale": "EDUARDO LUIS SUAREZ",
+   "CarneEntra": "67711",
+   "Jug_Entra": "ISMAEL DESCALZI",
+   "camiseta": "33",
+   "minutos": "61"
+  },
+  {
+   "CarneSale": "44961",
+   "Jug_Sale": "WALTER RENZO SERVETTI",
+   "CarneEntra": "52122",
+   "Jug_Entra": "FRANCO GABRIEL PEREZ",
+   "camiseta": "2",
+   "minutos": "73"
+  },
+  {
+   "CarneSale": "41743",
+   "Jug_Sale": "LUCAS EXEQUIEL DIANESSI",
+   "CarneEntra": "27735",
+   "Jug_Entra": "MATIAS PAIS",
+   "camiseta": "31",
+   "minutos": "85"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "47677",
+   "Nombre": "JUAN PABLO SILVIO NICOLETTI",
+   "minutos": "43",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "64072",
+   "Nombre": "CHARLES GASTON BORBAS",
+   "minutos": "46",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [
+  {
+   "Nombre": "JUAN PABLO SILVIO NICOLETTI",
+   "observaciones": ""
+  }
+ ],
+ "expulsadosV": []
+}

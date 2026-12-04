@@ -1,0 +1,262 @@
+{
+ "id": "104089",
+ "categoria": "mayores-cc",
+ "serie": "THM8",
+ "fecha": 1,
+ "fechaHora": "2026-11-25 22:00:00",
+ "cancha": "COMPLEJO LAS CASUARINAS",
+ "local": "DEP.de la C. ARETEIA BIMBULLY",
+ "visitante": "CEIBOS CLUB",
+ "gl": 1,
+ "gv": 1,
+ "detalle": {
+  "nro_partido": "3",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "MAYORES MASCULINO",
+  "rueda": "1",
+  "Divisional": "COPA DE CAMP. MAYORES 8vs",
+  "Cancha": "COMPLEJO LAS CASUARINAS",
+  "Fecha_Inicio": "2026-11-25 23:50:00",
+  "Fecha_fin": "2026-11-25 23:50:00",
+  "Locatario": "DEP.de la C. ARETEIA BIMBULLY",
+  "goles_locatario": "1",
+  "puntos_locatario": "1",
+  "Visitante": "CEIBOS CLUB",
+  "goles_visitante": "1",
+  "puntos_visitante": "1",
+  "walk_over": "0",
+  "observaciones": "Partido se define desde el punto penal, ganando el equipo de Ceibos 5-4"
+ },
+ "titularesL": [
+  {
+   "carne": "57095",
+   "Nombre": "ENZO NAHUEL MOLITERNO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "58394",
+   "Nombre": "JUAN PEDRO MONTAÑES",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "48961",
+   "Nombre": "MATIAS NICOLAS LOPEZ",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "66500",
+   "Nombre": "CESAR MANUEL GARCIA",
+   "camiseta": "71",
+   "Capitan": ""
+  },
+  {
+   "carne": "66498",
+   "Nombre": "FACUNDO ECHEVERRIA",
+   "camiseta": "26",
+   "Capitan": ""
+  },
+  {
+   "carne": "57109",
+   "Nombre": "MATEO DE LOS SANTOS",
+   "camiseta": "72",
+   "Capitan": ""
+  },
+  {
+   "carne": "57092",
+   "Nombre": "JOAQUIN DE LOS SANTOS",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "62869",
+   "Nombre": "IGNACIO GERMAN",
+   "camiseta": "80",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "58011",
+   "Nombre": "OCTAVIO GERONIMO CABRERA",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "58365",
+   "Nombre": "FEDERICO NAVARRO",
+   "camiseta": "36",
+   "Capitan": ""
+  },
+  {
+   "carne": "57883",
+   "Nombre": "ISMAEL SOTO",
+   "camiseta": "11",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "48416",
+   "Nombre": "NICOLAS HOBBINS",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "60669",
+   "Nombre": "ISMAEL MAESO",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "56580",
+   "Nombre": "RODRIGO FERNANDEZ",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "56663",
+   "Nombre": "IGNACIO SERE",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "56664",
+   "Nombre": "SANTIAGO MIGUEL ROCCA",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "67223",
+   "Nombre": "MARIANO DIAZ",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "50651",
+   "Nombre": "JUAN PEDRO IRURETA-GOYENA",
+   "camiseta": "10",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "58164",
+   "Nombre": "SANTIAGO PONS",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "57406",
+   "Nombre": "JUAN MARTIN SZELAGOWSKI",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "60875",
+   "Nombre": "ALFONSO FERBER",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "55123",
+   "Nombre": "RAFAEL MARIANO BERAMENDI",
+   "camiseta": "17",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "66498",
+   "Jug_Sale": "FACUNDO ECHEVERRIA",
+   "CarneEntra": "45228",
+   "Jug_Entra": "SEBASTIAN PACHECO",
+   "camiseta": "6",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "57109",
+   "Jug_Sale": "MATEO DE LOS SANTOS",
+   "CarneEntra": "59893",
+   "Jug_Entra": "GERONIMO MANUEL ACOSTA",
+   "camiseta": "66",
+   "minutos": "55"
+  },
+  {
+   "CarneSale": "58365",
+   "Jug_Sale": "FEDERICO NAVARRO",
+   "CarneEntra": "64271",
+   "Jug_Entra": "THIAGO OTERO",
+   "camiseta": "90",
+   "minutos": "55"
+  },
+  {
+   "CarneSale": "57092",
+   "Jug_Sale": "JOAQUIN DE LOS SANTOS",
+   "CarneEntra": "58366",
+   "Jug_Entra": "MARCO MARCELO BORDON",
+   "camiseta": "18",
+   "minutos": "55"
+  },
+  {
+   "CarneSale": "58011",
+   "Jug_Sale": "OCTAVIO GERONIMO CABRERA",
+   "CarneEntra": "66551",
+   "Jug_Entra": "EMANUEL CORREA",
+   "camiseta": "7",
+   "minutos": "67"
+  },
+  {
+   "CarneSale": "57883",
+   "Jug_Sale": "ISMAEL SOTO",
+   "CarneEntra": "59875",
+   "Jug_Entra": "FACUNDO RODRIGO BARITUSSIO",
+   "camiseta": "19",
+   "minutos": "65"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "60875",
+   "Jug_Sale": "ALFONSO FERBER",
+   "CarneEntra": "61844",
+   "Jug_Entra": "GERONIMO RODRIGO",
+   "camiseta": "9",
+   "minutos": "57"
+  },
+  {
+   "CarneSale": "58164",
+   "Jug_Sale": "SANTIAGO PONS",
+   "CarneEntra": "43260",
+   "Jug_Entra": "JUAN DIEGO TORRES NEGREIRA",
+   "camiseta": "21",
+   "minutos": "57"
+  },
+  {
+   "CarneSale": "50651",
+   "Jug_Sale": "JUAN PEDRO IRURETA-GOYENA",
+   "CarneEntra": "62071",
+   "Jug_Entra": "JOAQUIN MARIA BARTOL",
+   "camiseta": "18",
+   "minutos": "75"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "58394",
+   "Nombre": "JUAN PEDRO MONTAÑES",
+   "minutos": "90",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "57406",
+   "Nombre": "JUAN MARTIN SZELAGOWSKI",
+   "minutos": "30",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

@@ -1,0 +1,282 @@
+{
+ "id": "104095",
+ "categoria": "mayores-cc",
+ "serie": "THM8",
+ "fecha": 1,
+ "fechaHora": "2026-11-25 22:20:00",
+ "cancha": "COMPLEJO LAS CASUARINAS",
+ "local": "MATURANA UNIVERSITARIO",
+ "visitante": "BODY FACTORY",
+ "gl": 1,
+ "gv": 3,
+ "detalle": {
+  "nro_partido": "6",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "MAYORES MASCULINO",
+  "rueda": "1",
+  "Divisional": "COPA DE CAMP. MAYORES 8vs",
+  "Cancha": "COMPLEJO LAS CASUARINAS",
+  "Fecha_Inicio": "2026-11-25 00:20:00",
+  "Fecha_fin": "2026-11-25 00:20:00",
+  "Locatario": "MATURANA UNIVERSITARIO",
+  "goles_locatario": "1",
+  "puntos_locatario": "0",
+  "Visitante": "BODY FACTORY",
+  "goles_visitante": "3",
+  "puntos_visitante": "3",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "44518",
+   "Nombre": "MATIAS DA ROSA",
+   "camiseta": "99",
+   "Capitan": ""
+  },
+  {
+   "carne": "54633",
+   "Nombre": "MATEO GARCIA",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "56633",
+   "Nombre": "GONZALO PINTADO",
+   "camiseta": "44",
+   "Capitan": ""
+  },
+  {
+   "carne": "59289",
+   "Nombre": "VALENTIN HARETCHE",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "63888",
+   "Nombre": "TOMAS NAHUEL AREOSA",
+   "camiseta": "92",
+   "Capitan": ""
+  },
+  {
+   "carne": "50431",
+   "Nombre": "RODRIGO PELETEIRO",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "54807",
+   "Nombre": "BRUNO ZARZAY",
+   "camiseta": "28",
+   "Capitan": ""
+  },
+  {
+   "carne": "48968",
+   "Nombre": "LUCAS ALONSO",
+   "camiseta": "57",
+   "Capitan": ""
+  },
+  {
+   "carne": "41765",
+   "Nombre": "NICOLAS LABAT",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "63603",
+   "Nombre": "JOAQUIN VIDEGAIN",
+   "camiseta": "27",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "54634",
+   "Nombre": "SANTIAGO PORLEY",
+   "camiseta": "8",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "61129",
+   "Nombre": "LUIS MIGUEL MORA",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "47286",
+   "Nombre": "CLAUDIO MAXIMILIANO RODRIGUEZ",
+   "camiseta": "18",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "35440",
+   "Nombre": "DIEGO MARTIN BEGUE",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "60127",
+   "Nombre": "NAHUEL VIERA",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "42480",
+   "Nombre": "FACUNDO ABAD",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "39998",
+   "Nombre": "BRANDON MAVERINO",
+   "camiseta": "32",
+   "Capitan": ""
+  },
+  {
+   "carne": "44961",
+   "Nombre": "WALTER RENZO SERVETTI",
+   "camiseta": "24",
+   "Capitan": ""
+  },
+  {
+   "carne": "52329",
+   "Nombre": "DIEGO ENRIQUE EMENS",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "66188",
+   "Nombre": "JUAN DIEGO NOZAR",
+   "camiseta": "39",
+   "Capitan": ""
+  },
+  {
+   "carne": "44017",
+   "Nombre": "EDUARDO LUIS SUAREZ",
+   "camiseta": "48",
+   "Capitan": ""
+  },
+  {
+   "carne": "41743",
+   "Nombre": "LUCAS EXEQUIEL DIANESSI",
+   "camiseta": "10",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "54634",
+   "Jug_Sale": "SANTIAGO PORLEY",
+   "CarneEntra": "64808",
+   "Jug_Entra": "MANUEL TIAGO LIARD",
+   "camiseta": "16",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "41765",
+   "Jug_Sale": "NICOLAS LABAT",
+   "CarneEntra": "54695",
+   "Jug_Entra": "MARTIN ALONSO",
+   "camiseta": "30",
+   "minutos": "68"
+  },
+  {
+   "CarneSale": "50431",
+   "Jug_Sale": "RODRIGO PELETEIRO",
+   "CarneEntra": "55870",
+   "Jug_Entra": "MAURO ORONA",
+   "camiseta": "13",
+   "minutos": "82"
+  },
+  {
+   "CarneSale": "54633",
+   "Jug_Sale": "MATEO GARCIA",
+   "CarneEntra": "59701",
+   "Jug_Entra": "MATIAS JAVIER GATTO",
+   "camiseta": "99",
+   "minutos": "92"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "35440",
+   "Jug_Sale": "DIEGO MARTIN BEGUE",
+   "CarneEntra": "64072",
+   "Jug_Entra": "CHARLES GASTON BORBAS",
+   "camiseta": "20",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "41743",
+   "Jug_Sale": "LUCAS EXEQUIEL DIANESSI",
+   "CarneEntra": "43511",
+   "Jug_Entra": "FABIAN AUGUSTO SUAREZ",
+   "camiseta": "8",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "44961",
+   "Jug_Sale": "WALTER RENZO SERVETTI",
+   "CarneEntra": "68878",
+   "Jug_Entra": "EMILIANO NERES",
+   "camiseta": "91",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "44017",
+   "Jug_Sale": "EDUARDO LUIS SUAREZ",
+   "CarneEntra": "67711",
+   "Jug_Entra": "ISMAEL DESCALZI",
+   "camiseta": "33",
+   "minutos": "75"
+  },
+  {
+   "CarneSale": "39998",
+   "Jug_Sale": "BRANDON MAVERINO",
+   "CarneEntra": "27735",
+   "Jug_Entra": "MATIAS PAIS",
+   "camiseta": "31",
+   "minutos": "85"
+  },
+  {
+   "CarneSale": "60127",
+   "Jug_Sale": "NAHUEL VIERA",
+   "CarneEntra": "44961",
+   "Jug_Entra": "WALTER RENZO SERVETTI",
+   "camiseta": "24",
+   "minutos": "95"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "59289",
+   "Nombre": "VALENTIN HARETCHE",
+   "minutos": "67",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "39998",
+   "Nombre": "BRANDON MAVERINO",
+   "minutos": "58",
+   "EnContra": "1"
+  },
+  {
+   "carne": "64072",
+   "Nombre": "CHARLES GASTON BORBAS",
+   "minutos": "75",
+   "EnContra": "1"
+  },
+  {
+   "carne": "64072",
+   "Nombre": "CHARLES GASTON BORBAS",
+   "minutos": "89",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

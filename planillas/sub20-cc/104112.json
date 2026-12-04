@@ -1,0 +1,280 @@
+{
+ "id": "104112",
+ "categoria": "sub20-cc",
+ "serie": "20TH4",
+ "fecha": 1,
+ "fechaHora": "2026-11-26 20:00:00",
+ "cancha": "COMPLEJO LAS CASUARINAS",
+ "local": "MARISTAS DEPORTIVO",
+ "visitante": "COLEGIO SANTA ELENA",
+ "gl": 0,
+ "gv": 0,
+ "detalle": {
+  "nro_partido": "3",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "SUB 20 MASCULINO",
+  "rueda": "1",
+  "Divisional": "COPA DE CAMP. SUB20 4tos.",
+  "Cancha": "COMPLEJO LAS CASUARINAS",
+  "Fecha_Inicio": "2026-11-26 22:00:00",
+  "Fecha_fin": "2026-11-26 22:00:00",
+  "Locatario": "MARISTAS DEPORTIVO",
+  "goles_locatario": "0",
+  "puntos_locatario": "1",
+  "Visitante": "COLEGIO SANTA ELENA",
+  "goles_visitante": "0",
+  "puntos_visitante": "1",
+  "walk_over": "0",
+  "observaciones": "Partido se define desde el punto penal, ganando el equipo de Colegio Santa Elena 3-0."
+ },
+ "titularesL": [
+  {
+   "carne": "67542",
+   "Nombre": "GONZALO EZEQUIEL EGIRUBELLO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "68220",
+   "Nombre": "GUILLERMO BENTANCOUR",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "59049",
+   "Nombre": "SANTIAGO CABRERA",
+   "camiseta": "35",
+   "Capitan": ""
+  },
+  {
+   "carne": "55113",
+   "Nombre": "FRANCISCO FERREYRA",
+   "camiseta": "29",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "66011",
+   "Nombre": "FRANCO MARTIN REY",
+   "camiseta": "32",
+   "Capitan": ""
+  },
+  {
+   "carne": "60829",
+   "Nombre": "SANTIAGO MORALES",
+   "camiseta": "31",
+   "Capitan": ""
+  },
+  {
+   "carne": "60754",
+   "Nombre": "FELIPE DIAZ",
+   "camiseta": "26",
+   "Capitan": ""
+  },
+  {
+   "carne": "57414",
+   "Nombre": "VALENTIN MONTADO",
+   "camiseta": "33",
+   "Capitan": ""
+  },
+  {
+   "carne": "67026",
+   "Nombre": "JUAN PABLO CANEPA",
+   "camiseta": "27",
+   "Capitan": ""
+  },
+  {
+   "carne": "58726",
+   "Nombre": "CAMILO CORRALES",
+   "camiseta": "28",
+   "Capitan": ""
+  },
+  {
+   "carne": "61761",
+   "Nombre": "IGNACIO ALGIBAR",
+   "camiseta": "10",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "62694",
+   "Nombre": "NOAH ELIAS LEFKARITIS",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "62457",
+   "Nombre": "JUAN MANUEL NOCERINO",
+   "camiseta": "41",
+   "Capitan": ""
+  },
+  {
+   "carne": "64978",
+   "Nombre": "FELIPE DOS SANTOS",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "65966",
+   "Nombre": "FELIPE LEGUISAMO",
+   "camiseta": "80",
+   "Capitan": ""
+  },
+  {
+   "carne": "56315",
+   "Nombre": "RODRIGO BEISSO",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "56319",
+   "Nombre": "CRISTIAN LOPEZ",
+   "camiseta": "32",
+   "Capitan": ""
+  },
+  {
+   "carne": "56434",
+   "Nombre": "FACUNDO ALONZO",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "63760",
+   "Nombre": "JUAN MANUEL RODRIGUEZ",
+   "camiseta": "81",
+   "Capitan": ""
+  },
+  {
+   "carne": "62530",
+   "Nombre": "ELIAN SHARIM TEJERIA",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "58136",
+   "Nombre": "MATEO BENSASSON",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "58031",
+   "Nombre": "MATEO NICOLAS CODINA",
+   "camiseta": "8",
+   "Capitan": "(C)"
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "58726",
+   "Jug_Sale": "CAMILO CORRALES",
+   "CarneEntra": "58706",
+   "Jug_Entra": "MATIAS ORTIZ",
+   "camiseta": "37",
+   "minutos": "58"
+  },
+  {
+   "CarneSale": "60754",
+   "Jug_Sale": "FELIPE DIAZ",
+   "CarneEntra": "65867",
+   "Jug_Entra": "FACUNDO AGUSTIN FERNANDEZ",
+   "camiseta": "43",
+   "minutos": "68"
+  },
+  {
+   "CarneSale": "60829",
+   "Jug_Sale": "SANTIAGO MORALES",
+   "CarneEntra": "63099",
+   "Jug_Entra": "JOAQUIN FERNANDO HERNANDEZ",
+   "camiseta": "40",
+   "minutos": "77"
+  },
+  {
+   "CarneSale": "57414",
+   "Jug_Sale": "VALENTIN MONTADO",
+   "CarneEntra": "67545",
+   "Jug_Entra": "JOAQUIN TEO FUSTES",
+   "camiseta": "38",
+   "minutos": "77"
+  },
+  {
+   "CarneSale": "68220",
+   "Jug_Sale": "GUILLERMO BENTANCOUR",
+   "CarneEntra": "62890",
+   "Jug_Entra": "BAUTISTA ALBERTO SPENCER",
+   "camiseta": "34",
+   "minutos": "80"
+  },
+  {
+   "CarneSale": "66011",
+   "Jug_Sale": "FRANCO MARTIN REY",
+   "CarneEntra": "63195",
+   "Jug_Entra": "LAUTARO GOBBI",
+   "camiseta": "36",
+   "minutos": "87"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "63760",
+   "Jug_Sale": "JUAN MANUEL RODRIGUEZ",
+   "CarneEntra": "64914",
+   "Jug_Entra": "FEDERICO ABREU",
+   "camiseta": "28",
+   "minutos": "16"
+  },
+  {
+   "CarneSale": "56434",
+   "Jug_Sale": "FACUNDO ALONZO",
+   "CarneEntra": "57679",
+   "Jug_Entra": "JUAN MANUEL BELLO",
+   "camiseta": "6",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "64978",
+   "Jug_Sale": "FELIPE DOS SANTOS",
+   "CarneEntra": "68956",
+   "Jug_Entra": "LUCAS ROMAN",
+   "camiseta": "15",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "58136",
+   "Jug_Sale": "MATEO BENSASSON",
+   "CarneEntra": "58409",
+   "Jug_Entra": "LUCIANO CABRERA",
+   "camiseta": "11",
+   "minutos": "74"
+  },
+  {
+   "CarneSale": "64914",
+   "Jug_Sale": "FEDERICO ABREU",
+   "CarneEntra": "68808",
+   "Jug_Entra": "FRANCISCO FERNANDEZ",
+   "camiseta": "27",
+   "minutos": "85"
+  },
+  {
+   "CarneSale": "62457",
+   "Jug_Sale": "JUAN MANUEL NOCERINO",
+   "CarneEntra": "69178",
+   "Jug_Entra": "SEBASTIAN BALDOUIN",
+   "camiseta": "96",
+   "minutos": "85"
+  },
+  {
+   "CarneSale": "62530",
+   "Jug_Sale": "ELIAN SHARIM TEJERIA",
+   "CarneEntra": "58135",
+   "Jug_Entra": "TIAGO JULIEN ALVAREZ",
+   "camiseta": "10",
+   "minutos": "85"
+  }
+ ],
+ "golesL": [],
+ "golesV": [],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

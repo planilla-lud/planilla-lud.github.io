@@ -1,0 +1,293 @@
+{
+ "id": "104183",
+ "categoria": "mas40-cc",
+ "serie": "CC40S",
+ "fecha": 1,
+ "fechaHora": "2026-12-01 21:00:00",
+ "cancha": "COMPLEJO LAS CASUARINAS",
+ "local": "OLD CHRISTIANS CLUB",
+ "visitante": "J.M.L.M",
+ "gl": 0,
+ "gv": 2,
+ "detalle": {
+  "nro_partido": "6",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "MÁS 40 MASCULINO",
+  "rueda": "2",
+  "Divisional": "COPA DE CAMP. 40 SEMIFINA",
+  "Cancha": "COMPLEJO LAS CASUARINAS",
+  "Fecha_Inicio": "2026-12-01 22:50:00",
+  "Fecha_fin": "2026-12-01 22:50:00",
+  "Locatario": "OLD CHRISTIANS CLUB",
+  "goles_locatario": "0",
+  "puntos_locatario": "0",
+  "Visitante": "J.M.L.M",
+  "goles_visitante": "2",
+  "puntos_visitante": "3",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "16062",
+   "Nombre": "JUAN MARTIN GONNET",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "20220",
+   "Nombre": "SANTIAGO EDUARDO SUAREZ",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "43379",
+   "Nombre": "FEDERICO RODOLFO MENDEZ",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "15491",
+   "Nombre": "ALBERTO CARRACEDO",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "20807",
+   "Nombre": "AGUSTIN MANUEL RACHETTI",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "22202",
+   "Nombre": "GERARDO GARCIA PINTOS",
+   "camiseta": "5",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "57117",
+   "Nombre": "LUIS PEDRO GARCIA",
+   "camiseta": "26",
+   "Capitan": ""
+  },
+  {
+   "carne": "16336",
+   "Nombre": "DIEGO SEBASTIAN SUAREZ",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "24441",
+   "Nombre": "NICOLAS GARCIA PINTOS",
+   "camiseta": "88",
+   "Capitan": ""
+  },
+  {
+   "carne": "18059",
+   "Nombre": "FEDERICO GREGORIO YOFFE",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "18570",
+   "Nombre": "SANTIAGO DE VITTA",
+   "camiseta": "28",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "21539",
+   "Nombre": "JUAN PABLO MARTIN",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "21747",
+   "Nombre": "JAVIER ALFREDO GONZALEZ",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "42983",
+   "Nombre": "DANIEL DELMONTE",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "20406",
+   "Nombre": "ALVARO MARTIN ODINO",
+   "camiseta": "6",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "20670",
+   "Nombre": "MARTIN MUSACCO",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "20441",
+   "Nombre": "MARTIN PEDRANA",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "18773",
+   "Nombre": "JUAN ANDRES BECERRA",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "29496",
+   "Nombre": "DIEGO FERRARI",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "17945",
+   "Nombre": "SEBASTIAN PANARIO",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "21490",
+   "Nombre": "JUAN PABLO GIMENEZ",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "22144",
+   "Nombre": "DIEGO HORACIO ODIZZIO",
+   "camiseta": "7",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "43379",
+   "Jug_Sale": "FEDERICO RODOLFO MENDEZ",
+   "CarneEntra": "17786",
+   "Jug_Entra": "RODRIGO LUSSICH",
+   "camiseta": "82",
+   "minutos": "18"
+  },
+  {
+   "CarneSale": "57117",
+   "Jug_Sale": "LUIS PEDRO GARCIA",
+   "CarneEntra": "16903",
+   "Jug_Entra": "JORGE CARLOS RACHETTI",
+   "camiseta": "8",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "18059",
+   "Jug_Sale": "FEDERICO GREGORIO YOFFE",
+   "CarneEntra": "21636",
+   "Jug_Entra": "NICOLAS HENDERSON",
+   "camiseta": "9",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "18570",
+   "Jug_Sale": "SANTIAGO DE VITTA",
+   "CarneEntra": "21006",
+   "Jug_Entra": "MAURO FERNANDO SORRENTINO",
+   "camiseta": "32",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "20807",
+   "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+   "CarneEntra": "15560",
+   "Jug_Entra": "FEDERICO MANGINO",
+   "camiseta": "71",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "21006",
+   "Jug_Sale": "MAURO FERNANDO SORRENTINO",
+   "CarneEntra": "21675",
+   "Jug_Entra": "ALEJO AUGUSTO FERBER",
+   "camiseta": "39",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "20220",
+   "Jug_Sale": "SANTIAGO EDUARDO SUAREZ",
+   "CarneEntra": "14507",
+   "Jug_Entra": "JOSE MARIA OBES",
+   "camiseta": "15",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "15491",
+   "Jug_Sale": "ALBERTO CARRACEDO",
+   "CarneEntra": "16695",
+   "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+   "camiseta": "99",
+   "minutos": "80"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "20670",
+   "Jug_Sale": "MARTIN MUSACCO",
+   "CarneEntra": "25367",
+   "Jug_Entra": "ANDRES BERNARDO ODIZZIO",
+   "camiseta": "29",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "21490",
+   "Jug_Sale": "JUAN PABLO GIMENEZ",
+   "CarneEntra": "20405",
+   "Jug_Entra": "STEFANO MARCELO CARISSI",
+   "camiseta": "21",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "20405",
+   "Jug_Sale": "STEFANO MARCELO CARISSI",
+   "CarneEntra": "15338",
+   "Jug_Entra": "DANIEL FABIAN ALONSO",
+   "camiseta": "16",
+   "minutos": "56"
+  },
+  {
+   "CarneSale": "18773",
+   "Jug_Sale": "JUAN ANDRES BECERRA",
+   "CarneEntra": "20536",
+   "Jug_Entra": "SEBASTIAN NICOLAS ORICCHIO",
+   "camiseta": "10",
+   "minutos": "81"
+  },
+  {
+   "CarneSale": "22144",
+   "Jug_Sale": "DIEGO HORACIO ODIZZIO",
+   "CarneEntra": "54454",
+   "Jug_Entra": "DANIEL ANDRES GUITAL",
+   "camiseta": "3",
+   "minutos": "88"
+  }
+ ],
+ "golesL": [],
+ "golesV": [
+  {
+   "carne": "21539",
+   "Nombre": "JUAN PABLO MARTIN",
+   "minutos": "85",
+   "EnContra": "1"
+  },
+  {
+   "carne": "22144",
+   "Nombre": "DIEGO HORACIO ODIZZIO",
+   "minutos": "77",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

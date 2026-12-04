@@ -1,0 +1,270 @@
+{
+ "id": "104109",
+ "categoria": "sub20-cc",
+ "serie": "20TH4",
+ "fecha": 1,
+ "fechaHora": "2026-11-26 20:00:00",
+ "cancha": "COMPLEJO LAS CASUARINAS",
+ "local": "E.L.F.",
+ "visitante": "ISASA UNIVERSITARIO",
+ "gl": 1,
+ "gv": 1,
+ "detalle": {
+  "nro_partido": "1",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "SUB 20 MASCULINO",
+  "rueda": "1",
+  "Divisional": "COPA DE CAMP. SUB20 4tos.",
+  "Cancha": "COMPLEJO LAS CASUARINAS",
+  "Fecha_Inicio": "2026-11-26 22:30:00",
+  "Fecha_fin": "2026-11-26 22:30:00",
+  "Locatario": "E.L.F.",
+  "goles_locatario": "1",
+  "puntos_locatario": "1",
+  "Visitante": "ISASA UNIVERSITARIO",
+  "goles_visitante": "1",
+  "puntos_visitante": "1",
+  "walk_over": "0",
+  "observaciones": "Partido se define desde el punto de penal, ganando el equipo de ISASA 6-5."
+ },
+ "titularesL": [
+  {
+   "carne": "56750",
+   "Nombre": "JOAQUIN BLANCO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "57687",
+   "Nombre": "RAMIRO MENDEZ",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "56266",
+   "Nombre": "JUAN FRANCISCO CASTELLANOS",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "55273",
+   "Nombre": "JUAN SARACCO",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "54773",
+   "Nombre": "JUAN IGNACIO PODESTA",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "60555",
+   "Nombre": "MARCOS TRIGO",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "56768",
+   "Nombre": "MATIAS DUPUY",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "62703",
+   "Nombre": "MATIAS AGUSTIN RIPOLL",
+   "camiseta": "24",
+   "Capitan": ""
+  },
+  {
+   "carne": "54658",
+   "Nombre": "JUAN MANUEL DUPUY",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "67158",
+   "Nombre": "LUCIANO DOS SANTOS",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "56764",
+   "Nombre": "IGNACIO VERANO",
+   "camiseta": "9",
+   "Capitan": "(C)"
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "53537",
+   "Nombre": "MATEO VAZQUEZ",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "57805",
+   "Nombre": "MATEO UBERTI",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "68033",
+   "Nombre": "FRANCO MARTINEZ",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "56489",
+   "Nombre": "JOAQUIN MUNIZ",
+   "camiseta": "24",
+   "Capitan": ""
+  },
+  {
+   "carne": "62779",
+   "Nombre": "MIRKO DAMIAN MALAN",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "58729",
+   "Nombre": "MATIAS CAMACHO",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "63384",
+   "Nombre": "AGUSTIN YERLE",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "68916",
+   "Nombre": "THIAGO MOMBRU",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "56838",
+   "Nombre": "LUCA ALESSANDRO COCINA",
+   "camiseta": "10",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "57367",
+   "Nombre": "VALENTIN BARRETO",
+   "camiseta": "99",
+   "Capitan": ""
+  },
+  {
+   "carne": "56668",
+   "Nombre": "TADDEO BASSI",
+   "camiseta": "9",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "54658",
+   "Jug_Sale": "JUAN MANUEL DUPUY",
+   "CarneEntra": "61161",
+   "Jug_Entra": "FACUNDO CORREA",
+   "camiseta": "12",
+   "minutos": "54"
+  },
+  {
+   "CarneSale": "57687",
+   "Jug_Sale": "RAMIRO MENDEZ",
+   "CarneEntra": "59824",
+   "Jug_Entra": "ALFONSO JOSE BECOÑA",
+   "camiseta": "24",
+   "minutos": "63"
+  },
+  {
+   "CarneSale": "54773",
+   "Jug_Sale": "JUAN IGNACIO PODESTA",
+   "CarneEntra": "59828",
+   "Jug_Entra": "IGNACIO RAMO",
+   "camiseta": "19",
+   "minutos": "73"
+  },
+  {
+   "CarneSale": "56266",
+   "Jug_Sale": "JUAN FRANCISCO CASTELLANOS",
+   "CarneEntra": "61087",
+   "Jug_Entra": "MANUEL RODRIGUEZ",
+   "camiseta": "7",
+   "minutos": "73"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "62779",
+   "Jug_Sale": "MIRKO DAMIAN MALAN",
+   "CarneEntra": "66420",
+   "Jug_Entra": "VALENTIN GASPAR QUARNETI",
+   "camiseta": "5",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "57367",
+   "Jug_Sale": "VALENTIN BARRETO",
+   "CarneEntra": "59445",
+   "Jug_Entra": "BRUNO ORTEGA",
+   "camiseta": "3",
+   "minutos": "67"
+  },
+  {
+   "CarneSale": "56668",
+   "Jug_Sale": "TADDEO BASSI",
+   "CarneEntra": "61975",
+   "Jug_Entra": "MARTINHO MACEDO",
+   "camiseta": "90",
+   "minutos": "81"
+  },
+  {
+   "CarneSale": "63384",
+   "Jug_Sale": "AGUSTIN YERLE",
+   "CarneEntra": "62779",
+   "Jug_Entra": "MIRKO DAMIAN MALAN",
+   "camiseta": "18",
+   "minutos": "86"
+  },
+  {
+   "CarneSale": "56489",
+   "Jug_Sale": "JOAQUIN MUNIZ",
+   "CarneEntra": "56668",
+   "Jug_Entra": "TADDEO BASSI",
+   "camiseta": "9",
+   "minutos": "92"
+  },
+  {
+   "CarneSale": "68916",
+   "Jug_Sale": "THIAGO MOMBRU",
+   "CarneEntra": "57367",
+   "Jug_Entra": "VALENTIN BARRETO",
+   "camiseta": "99",
+   "minutos": "92"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "55273",
+   "Nombre": "JUAN SARACCO",
+   "minutos": "93",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "68916",
+   "Nombre": "THIAGO MOMBRU",
+   "minutos": "54",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

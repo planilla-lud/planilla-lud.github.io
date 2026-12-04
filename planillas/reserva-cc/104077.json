@@ -1,0 +1,289 @@
+{
+ "id": "104077",
+ "categoria": "reserva-cc",
+ "serie": "THR8",
+ "fecha": 1,
+ "fechaHora": "2026-11-24 22:15:00",
+ "cancha": "COMPLEJO LAS CASUARINAS",
+ "local": "E.L.F.",
+ "visitante": "CLUB JESUS MARIA",
+ "gl": 2,
+ "gv": 1,
+ "detalle": {
+  "nro_partido": "5",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "RESERVA MASCULINO",
+  "rueda": "1",
+  "Divisional": "COPA DE CAMP. RESERVA 8vs",
+  "Cancha": "COMPLEJO LAS CASUARINAS",
+  "Fecha_Inicio": "2026-11-24 00:05:00",
+  "Fecha_fin": "2026-11-24 00:05:00",
+  "Locatario": "E.L.F.",
+  "goles_locatario": "2",
+  "puntos_locatario": "3",
+  "Visitante": "CLUB JESUS MARIA",
+  "goles_visitante": "1",
+  "puntos_visitante": "0",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "41722",
+   "Nombre": "NICOLAS FREYER",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "45411",
+   "Nombre": "MAXIMILIANO PARODI",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "42787",
+   "Nombre": "MARTIN GRAU PEREZ",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "56280",
+   "Nombre": "SEBASTIAN MACHIN",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "52276",
+   "Nombre": "SANTIAGO CARAVIA",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "42784",
+   "Nombre": "JOSE NICOLAS ROSA",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "40768",
+   "Nombre": "GERMAN PAZOS",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "45408",
+   "Nombre": "IGNACIO CANEPA",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "43672",
+   "Nombre": "ALEJO CORRADI",
+   "camiseta": "7",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "47572",
+   "Nombre": "FACUNDO MACRI",
+   "camiseta": "26",
+   "Capitan": ""
+  },
+  {
+   "carne": "40561",
+   "Nombre": "AGUSTIN ETCHEGARAY",
+   "camiseta": "9",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "35097",
+   "Nombre": "JUAN MANUEL CARRERO",
+   "camiseta": "23",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "46472",
+   "Nombre": "GUILLERMO VON SANDEN",
+   "camiseta": "44",
+   "Capitan": ""
+  },
+  {
+   "carne": "59059",
+   "Nombre": "TOMAS MENDEZ",
+   "camiseta": "36",
+   "Capitan": ""
+  },
+  {
+   "carne": "53289",
+   "Nombre": "BRUNO CRISAFULLI",
+   "camiseta": "60",
+   "Capitan": ""
+  },
+  {
+   "carne": "46948",
+   "Nombre": "SANTIAGO CAULA",
+   "camiseta": "90",
+   "Capitan": ""
+  },
+  {
+   "carne": "51224",
+   "Nombre": "DIEGO MARTINEZ",
+   "camiseta": "37",
+   "Capitan": ""
+  },
+  {
+   "carne": "48398",
+   "Nombre": "GASTON RAMA",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "34547",
+   "Nombre": "NICOLA PRATTO",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "50659",
+   "Nombre": "IGNACIO TRONCOSO",
+   "camiseta": "47",
+   "Capitan": ""
+  },
+  {
+   "carne": "44081",
+   "Nombre": "SANTIAGO LIZARAZU",
+   "camiseta": "27",
+   "Capitan": ""
+  },
+  {
+   "carne": "37662",
+   "Nombre": "FELIPE MARCOS CASAROTTI",
+   "camiseta": "12",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "42787",
+   "Jug_Sale": "MARTIN GRAU PEREZ",
+   "CarneEntra": "34958",
+   "Jug_Entra": "FEDERICO CAMPOS",
+   "camiseta": "19",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "40768",
+   "Jug_Sale": "GERMAN PAZOS",
+   "CarneEntra": "48949",
+   "Jug_Entra": "IGNACIO JOSE PALLAS",
+   "camiseta": "8",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "47572",
+   "Jug_Sale": "FACUNDO MACRI",
+   "CarneEntra": "41113",
+   "Jug_Entra": "FACUNDO CANEPA",
+   "camiseta": "25",
+   "minutos": "71"
+  },
+  {
+   "CarneSale": "52276",
+   "Jug_Sale": "SANTIAGO CARAVIA",
+   "CarneEntra": "42786",
+   "Jug_Entra": "MATEO CORRADI",
+   "camiseta": "10",
+   "minutos": "72"
+  },
+  {
+   "CarneSale": "42784",
+   "Jug_Sale": "JOSE NICOLAS ROSA",
+   "CarneEntra": "46978",
+   "Jug_Entra": "IGNACIO TASSANI",
+   "camiseta": "18",
+   "minutos": "80"
+  },
+  {
+   "CarneSale": "43672",
+   "Jug_Sale": "ALEJO CORRADI",
+   "CarneEntra": "25642",
+   "Jug_Entra": "RODRIGO SEPEE PEREIRA",
+   "camiseta": "21",
+   "minutos": "88"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "37662",
+   "Jug_Sale": "FELIPE MARCOS CASAROTTI",
+   "CarneEntra": "35266",
+   "Jug_Entra": "ALAIN ELISSALDE",
+   "camiseta": "10",
+   "minutos": "68"
+  },
+  {
+   "CarneSale": "34547",
+   "Jug_Sale": "NICOLA PRATTO",
+   "CarneEntra": "47033",
+   "Jug_Entra": "PAUL OURTHE CABALE",
+   "camiseta": "20",
+   "minutos": "68"
+  },
+  {
+   "CarneSale": "44081",
+   "Jug_Sale": "SANTIAGO LIZARAZU",
+   "CarneEntra": "62062",
+   "Jug_Entra": "AFONSO COSTA",
+   "camiseta": "13",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "48398",
+   "Jug_Sale": "GASTON RAMA",
+   "CarneEntra": "35550",
+   "Jug_Entra": "JOSE IGNACIO RINALDI",
+   "camiseta": "35",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "46472",
+   "Jug_Sale": "GUILLERMO VON SANDEN",
+   "CarneEntra": "55161",
+   "Jug_Entra": "MATEO GONZALEZ",
+   "camiseta": "11",
+   "minutos": "82"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "40768",
+   "Nombre": "GERMAN PAZOS",
+   "minutos": "17",
+   "EnContra": "0"
+  },
+  {
+   "carne": "42784",
+   "Nombre": "JOSE NICOLAS ROSA",
+   "minutos": "12",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "50659",
+   "Nombre": "IGNACIO TRONCOSO",
+   "minutos": "69",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": [
+  {
+   "Nombre": "IGNACIO TRONCOSO",
+   "observaciones": ""
+  }
+ ]
+}

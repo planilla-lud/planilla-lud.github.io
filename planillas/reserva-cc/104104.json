@@ -1,0 +1,307 @@
+{
+ "id": "104104",
+ "categoria": "reserva-cc",
+ "serie": "THR8",
+ "fecha": 1,
+ "fechaHora": "2026-11-24 20:00:00",
+ "cancha": "COMPLEJO LAS CASUARINAS",
+ "local": "J.M.L.M",
+ "visitante": "DEP.de la C. ARETEIA BIMBULLY",
+ "gl": 4,
+ "gv": 2,
+ "detalle": {
+  "nro_partido": "2",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "RESERVA MASCULINO",
+  "rueda": "1",
+  "Divisional": "COPA DE CAMP. RESERVA 8vs",
+  "Cancha": "COMPLEJO LAS CASUARINAS",
+  "Fecha_Inicio": "2026-11-24 21:50:00",
+  "Fecha_fin": "2026-11-24 21:50:00",
+  "Locatario": "J.M.L.M",
+  "goles_locatario": "4",
+  "puntos_locatario": "3",
+  "Visitante": "DEP.de la C. ARETEIA BIMBULLY",
+  "goles_visitante": "2",
+  "puntos_visitante": "0",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "41531",
+   "Nombre": "JOAQUIN BELTRAN",
+   "camiseta": "1",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "54001",
+   "Nombre": "AGUSTIN DANIEL LLUBERAS",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "53105",
+   "Nombre": "FELIPE FRIGERIO",
+   "camiseta": "88",
+   "Capitan": ""
+  },
+  {
+   "carne": "45775",
+   "Nombre": "FRANCO GIOSA",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "47534",
+   "Nombre": "SANTIAGO FLEGINSKY",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "46923",
+   "Nombre": "MATEO PARPAL",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "49501",
+   "Nombre": "TOMAS PARPAL",
+   "camiseta": "25",
+   "Capitan": ""
+  },
+  {
+   "carne": "50933",
+   "Nombre": "SANTIAGO NICOLAS TIZON",
+   "camiseta": "80",
+   "Capitan": ""
+  },
+  {
+   "carne": "51589",
+   "Nombre": "LUCAS TROVO",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "52806",
+   "Nombre": "SANTIAGO LUIS",
+   "camiseta": "0",
+   "Capitan": ""
+  },
+  {
+   "carne": "50448",
+   "Nombre": "JUAN FERNANDO COMPANY",
+   "camiseta": "10",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "66499",
+   "Nombre": "LEANDRO HORACIO SELVES",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "58176",
+   "Nombre": "LUCAS ALVAREZ",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "61308",
+   "Nombre": "DIEGO MARTIN EZQUERRA",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "69167",
+   "Nombre": "NICOLAS MATIAS SALVO",
+   "camiseta": "90",
+   "Capitan": ""
+  },
+  {
+   "carne": "58055",
+   "Nombre": "GONZALO FABRICIO BASSO",
+   "camiseta": "34",
+   "Capitan": ""
+  },
+  {
+   "carne": "49114",
+   "Nombre": "ALVARO DANIEL CHILDE",
+   "camiseta": "33",
+   "Capitan": ""
+  },
+  {
+   "carne": "58013",
+   "Nombre": "IÑAKI GUDE",
+   "camiseta": "69",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "58366",
+   "Nombre": "MARCO MARCELO BORDON",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "58298",
+   "Nombre": "DAVID ILUTOVICH",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "59893",
+   "Nombre": "GERONIMO MANUEL ACOSTA",
+   "camiseta": "66",
+   "Capitan": ""
+  },
+  {
+   "carne": "63477",
+   "Nombre": "JUAN VICENTE AZEVEDO",
+   "camiseta": "50",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "46923",
+   "Jug_Sale": "MATEO PARPAL",
+   "CarneEntra": "53190",
+   "Jug_Entra": "SANTINO CARASSALE",
+   "camiseta": "34",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "53105",
+   "Jug_Sale": "FELIPE FRIGERIO",
+   "CarneEntra": "51505",
+   "Jug_Entra": "MATEO GIOSA",
+   "camiseta": "2",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "50933",
+   "Jug_Sale": "SANTIAGO NICOLAS TIZON",
+   "CarneEntra": "54192",
+   "Jug_Entra": "FEDERICO PEREZ",
+   "camiseta": "8",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "50448",
+   "Jug_Sale": "JUAN FERNANDO COMPANY",
+   "CarneEntra": "47184",
+   "Jug_Entra": "NICOLAS FLEGINSKY",
+   "camiseta": "37",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "52806",
+   "Jug_Sale": "SANTIAGO LUIS",
+   "CarneEntra": "51961",
+   "Jug_Entra": "FRANCISCO MARTINICORENA",
+   "camiseta": "10",
+   "minutos": "57"
+  },
+  {
+   "CarneSale": "51589",
+   "Jug_Sale": "LUCAS TROVO",
+   "CarneEntra": "49924",
+   "Jug_Entra": "FELIPE BAYARDO",
+   "camiseta": "4",
+   "minutos": "67"
+  },
+  {
+   "CarneSale": "54001",
+   "Jug_Sale": "AGUSTIN DANIEL LLUBERAS",
+   "CarneEntra": "53376",
+   "Jug_Entra": "GUILLERMO WILSON",
+   "camiseta": "7",
+   "minutos": "82"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "58176",
+   "Jug_Sale": "LUCAS ALVAREZ",
+   "CarneEntra": "66551",
+   "Jug_Entra": "EMANUEL CORREA",
+   "camiseta": "37",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "58298",
+   "Jug_Sale": "DAVID ILUTOVICH",
+   "CarneEntra": "64271",
+   "Jug_Entra": "THIAGO OTERO",
+   "camiseta": "5",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "49114",
+   "Jug_Sale": "ALVARO DANIEL CHILDE",
+   "CarneEntra": "57080",
+   "Jug_Entra": "NICOLAS GEREZ",
+   "camiseta": "7",
+   "minutos": "63"
+  },
+  {
+   "CarneSale": "58055",
+   "Jug_Sale": "GONZALO FABRICIO BASSO",
+   "CarneEntra": "58237",
+   "Jug_Entra": "VALENTINO LORENZI",
+   "camiseta": "2",
+   "minutos": "73"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "49501",
+   "Nombre": "TOMAS PARPAL",
+   "minutos": "55",
+   "EnContra": "0"
+  },
+  {
+   "carne": "50448",
+   "Nombre": "JUAN FERNANDO COMPANY",
+   "minutos": "35",
+   "EnContra": "0"
+  },
+  {
+   "carne": "51589",
+   "Nombre": "LUCAS TROVO",
+   "minutos": "30",
+   "EnContra": "0"
+  },
+  {
+   "carne": "51961",
+   "Nombre": "FRANCISCO MARTINICORENA",
+   "minutos": "90",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "58366",
+   "Nombre": "MARCO MARCELO BORDON",
+   "minutos": "68",
+   "EnContra": "1"
+  },
+  {
+   "carne": "59893",
+   "Nombre": "GERONIMO MANUEL ACOSTA",
+   "minutos": "56",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": [
+  {
+   "Nombre": "IÑAKI GUDE",
+   "observaciones": ""
+  }
+ ]
+}

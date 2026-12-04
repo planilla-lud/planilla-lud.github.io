@@ -1,0 +1,305 @@
+{
+ "id": "104094",
+ "categoria": "mayores-cc",
+ "serie": "THM8",
+ "fecha": 1,
+ "fechaHora": "2026-11-25 20:00:00",
+ "cancha": "COMPLEJO LAS CASUARINAS",
+ "local": "DEPORTIVO LS UNIVERSITARIO",
+ "visitante": "BELLA UNION UNIVERSITARIO",
+ "gl": 5,
+ "gv": 2,
+ "detalle": {
+  "nro_partido": "4",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "MAYORES MASCULINO",
+  "rueda": "1",
+  "Divisional": "COPA DE CAMP. MAYORES 8vs",
+  "Cancha": "COMPLEJO LAS CASUARINAS",
+  "Fecha_Inicio": "2026-11-25 22:00:00",
+  "Fecha_fin": "2026-11-25 22:00:00",
+  "Locatario": "DEPORTIVO LS UNIVERSITARIO",
+  "goles_locatario": "5",
+  "puntos_locatario": "3",
+  "Visitante": "BELLA UNION UNIVERSITARIO",
+  "goles_visitante": "2",
+  "puntos_visitante": "0",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "44677",
+   "Nombre": "CARLOS FACUNDO MORENO",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "17587",
+   "Nombre": "GONZALO HOMERO ALBIN",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "54838",
+   "Nombre": "AGUSTIN GANACHIPPI",
+   "camiseta": "2",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "64768",
+   "Nombre": "DIEGO ANDRES PERDOMO",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "65354",
+   "Nombre": "JULIAN COHENAR",
+   "camiseta": "26",
+   "Capitan": ""
+  },
+  {
+   "carne": "65879",
+   "Nombre": "NAHUEL OLIVETTO",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "54839",
+   "Nombre": "NICOLAS ANTELO",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "59766",
+   "Nombre": "JOSE ANDRES MARQUEZ",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "31995",
+   "Nombre": "JORGE IGNACIO DIAZ",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "54513",
+   "Nombre": "MATIAS MICHEL TORRES",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "54846",
+   "Nombre": "JUAN IGNACIO VAZ",
+   "camiseta": "9",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "60893",
+   "Nombre": "LEONARDO GABRIEL PEREIRA",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "56169",
+   "Nombre": "MAXIMILIANO LOPEZ",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "66284",
+   "Nombre": "JUAN IGNACIO BARCELLOS",
+   "camiseta": "32",
+   "Capitan": ""
+  },
+  {
+   "carne": "68480",
+   "Nombre": "MAIKOL MACIEL",
+   "camiseta": "26",
+   "Capitan": ""
+  },
+  {
+   "carne": "64725",
+   "Nombre": "JUAN ROBERTO CAPIZAN",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "49701",
+   "Nombre": "CRISTIAN CARBALLO",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "69160",
+   "Nombre": "ENZO SOUZA",
+   "camiseta": "33",
+   "Capitan": ""
+  },
+  {
+   "carne": "45449",
+   "Nombre": "MANUEL QUINTANA",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "51809",
+   "Nombre": "ALEXANDRE GABRIEL DIAZ",
+   "camiseta": "28",
+   "Capitan": ""
+  },
+  {
+   "carne": "41775",
+   "Nombre": "MARIANO GABRIEL MARQUEZ",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "61184",
+   "Nombre": "ELVIS BELTRAN SILVA",
+   "camiseta": "8",
+   "Capitan": "(C)"
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "59766",
+   "Jug_Sale": "JOSE ANDRES MARQUEZ",
+   "CarneEntra": "50237",
+   "Jug_Entra": "ADRIAN LUIS PEREIRA",
+   "camiseta": "7",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "64768",
+   "Jug_Sale": "DIEGO ANDRES PERDOMO",
+   "CarneEntra": "59389",
+   "Jug_Entra": "RODRIGO GERMAN FERNANDEZ",
+   "camiseta": "14",
+   "minutos": "76"
+  },
+  {
+   "CarneSale": "31995",
+   "Jug_Sale": "JORGE IGNACIO DIAZ",
+   "CarneEntra": "57829",
+   "Jug_Entra": "FRANCO ALESSANDRO BARROSO",
+   "camiseta": "32",
+   "minutos": "76"
+  },
+  {
+   "CarneSale": "65879",
+   "Jug_Sale": "NAHUEL OLIVETTO",
+   "CarneEntra": "58226",
+   "Jug_Entra": "GABRIEL NICOLAS LOSADA",
+   "camiseta": "41",
+   "minutos": "80"
+  },
+  {
+   "CarneSale": "54513",
+   "Jug_Sale": "MATIAS MICHEL TORRES",
+   "CarneEntra": "59385",
+   "Jug_Entra": "PEDRO CAPDEVIELLE",
+   "camiseta": "20",
+   "minutos": "80"
+  },
+  {
+   "CarneSale": "17587",
+   "Jug_Sale": "GONZALO HOMERO ALBIN",
+   "CarneEntra": "69130",
+   "Jug_Entra": "JUAN IGNACIO RODRIGUEZ",
+   "camiseta": "36",
+   "minutos": "89"
+  },
+  {
+   "CarneSale": "54846",
+   "Jug_Sale": "JUAN IGNACIO VAZ",
+   "CarneEntra": "63846",
+   "Jug_Entra": "JUAN GONZALO JIMENEZ",
+   "camiseta": "27",
+   "minutos": "45"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "69160",
+   "Jug_Sale": "ENZO SOUZA",
+   "CarneEntra": "61006",
+   "Jug_Entra": "MAICKOL GABRIEL MACHADO",
+   "camiseta": "27",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "45449",
+   "Jug_Sale": "MANUEL QUINTANA",
+   "CarneEntra": "60851",
+   "Jug_Entra": "IGNACIO DUARTE",
+   "camiseta": "4",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "41775",
+   "Jug_Sale": "MARIANO GABRIEL MARQUEZ",
+   "CarneEntra": "61892",
+   "Jug_Entra": "LEANDRO RODRIGUEZ",
+   "camiseta": "24",
+   "minutos": "86"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "50237",
+   "Nombre": "ADRIAN LUIS PEREIRA",
+   "minutos": "68",
+   "EnContra": "0"
+  },
+  {
+   "carne": "54846",
+   "Nombre": "JUAN IGNACIO VAZ",
+   "minutos": "10",
+   "EnContra": "0"
+  },
+  {
+   "carne": "54846",
+   "Nombre": "JUAN IGNACIO VAZ",
+   "minutos": "30",
+   "EnContra": "0"
+  },
+  {
+   "carne": "58226",
+   "Nombre": "GABRIEL NICOLAS LOSADA",
+   "minutos": "92",
+   "EnContra": "0"
+  },
+  {
+   "carne": "59766",
+   "Nombre": "JOSE ANDRES MARQUEZ",
+   "minutos": "56",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "56169",
+   "Nombre": "MAXIMILIANO LOPEZ",
+   "minutos": "88",
+   "EnContra": "1"
+  },
+  {
+   "carne": "68480",
+   "Nombre": "MAIKOL MACIEL",
+   "minutos": "34",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": [
+  {
+   "Nombre": "CRISTIAN CARBALLO",
+   "observaciones": ""
+  }
+ ]
+}

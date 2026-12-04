@@ -1,0 +1,282 @@
+{
+ "id": "104090",
+ "categoria": "mayores-cc",
+ "serie": "THM8",
+ "fecha": 1,
+ "fechaHora": "2026-11-25 20:00:00",
+ "cancha": "COMPLEJO LAS CASUARINAS",
+ "local": "ELBIO FERNANDEZ",
+ "visitante": "NACIONAL UNIVERSITARIO",
+ "gl": 2,
+ "gv": 2,
+ "detalle": {
+  "nro_partido": "1",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "MAYORES MASCULINO",
+  "rueda": "1",
+  "Divisional": "COPA DE CAMP. MAYORES 8vs",
+  "Cancha": "COMPLEJO LAS CASUARINAS",
+  "Fecha_Inicio": "2026-11-25 22:00:00",
+  "Fecha_fin": "2026-11-25 22:00:00",
+  "Locatario": "ELBIO FERNANDEZ",
+  "goles_locatario": "2",
+  "puntos_locatario": "1",
+  "Visitante": "NACIONAL UNIVERSITARIO",
+  "goles_visitante": "2",
+  "puntos_visitante": "1",
+  "walk_over": "0",
+  "observaciones": "Partido se define desde el punto de penal, ganando el equipo de Nacional 5-3."
+ },
+ "titularesL": [
+  {
+   "carne": "50489",
+   "Nombre": "AGUSTIN FERREIRA",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "35597",
+   "Nombre": "FABIAN CHIRIBAO",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "52196",
+   "Nombre": "JOAQUIN ARTIA",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "63551",
+   "Nombre": "ENZO FEDERICO BADIA",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "65714",
+   "Nombre": "KEVIN FAVIO GOMEZ",
+   "camiseta": "29",
+   "Capitan": ""
+  },
+  {
+   "carne": "59302",
+   "Nombre": "TOMAS LEANDRO CESAR",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "63022",
+   "Nombre": "SANTINO GALEANDRO",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "62271",
+   "Nombre": "MATHIAS NICOLAS SOSA",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "52048",
+   "Nombre": "SANTIAGO ARANCO",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "48575",
+   "Nombre": "DANIEL OSCAR CABRERA",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "50437",
+   "Nombre": "MARTIN ALEJANDRO COSTA",
+   "camiseta": "9",
+   "Capitan": "(C)"
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "48534",
+   "Nombre": "LEANDRO LOBELCHO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "28307",
+   "Nombre": "ALEJANDRO DA CUNHA",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "42913",
+   "Nombre": "MARTIN MASLLORENS",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "40727",
+   "Nombre": "RODRIGO YAMANDU TISCORNIA",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "46942",
+   "Nombre": "IGNACIO REGUEIRO",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "52667",
+   "Nombre": "ENZO GALEANO",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "54680",
+   "Nombre": "GUILLERMO GUERRICO",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "62452",
+   "Nombre": "FRANCISCO ARRUA",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "35011",
+   "Nombre": "FEDERICO MANUEL ALFARO",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "56666",
+   "Nombre": "FACUNDO JAVIER GODOY",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "44968",
+   "Nombre": "JOAQUIN GARCIA",
+   "camiseta": "9",
+   "Capitan": "(C)"
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "63022",
+   "Jug_Sale": "SANTINO GALEANDRO",
+   "CarneEntra": "58271",
+   "Jug_Entra": "SANTIAGO CAMPANELLA",
+   "camiseta": "14",
+   "minutos": "71"
+  },
+  {
+   "CarneSale": "65714",
+   "Jug_Sale": "KEVIN FAVIO GOMEZ",
+   "CarneEntra": "47466",
+   "Jug_Entra": "IGNACIO SUAREZ",
+   "camiseta": "4",
+   "minutos": "80"
+  },
+  {
+   "CarneSale": "35597",
+   "Jug_Sale": "FABIAN CHIRIBAO",
+   "CarneEntra": "40793",
+   "Jug_Entra": "FERNANDO ABDO",
+   "camiseta": "6",
+   "minutos": "85"
+  },
+  {
+   "CarneSale": "59302",
+   "Jug_Sale": "TOMAS LEANDRO CESAR",
+   "CarneEntra": "64530",
+   "Jug_Entra": "EMILIANO DOS SANTOS",
+   "camiseta": "14",
+   "minutos": "88"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "62452",
+   "Jug_Sale": "FRANCISCO ARRUA",
+   "CarneEntra": "56667",
+   "Jug_Entra": "JUAN DIEGO GODOY",
+   "camiseta": "23",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "52667",
+   "Jug_Sale": "ENZO GALEANO",
+   "CarneEntra": "50717",
+   "Jug_Entra": "SANTIAGO VEIGA",
+   "camiseta": "4",
+   "minutos": "67"
+  },
+  {
+   "CarneSale": "35011",
+   "Jug_Sale": "FEDERICO MANUEL ALFARO",
+   "CarneEntra": "35132",
+   "Jug_Entra": "GIANFRANCO ROVETTA",
+   "camiseta": "80",
+   "minutos": "67"
+  },
+  {
+   "CarneSale": "46942",
+   "Jug_Sale": "IGNACIO REGUEIRO",
+   "CarneEntra": "58350",
+   "Jug_Entra": "RAMIRO LEONCINI",
+   "camiseta": "3",
+   "minutos": "69"
+  },
+  {
+   "CarneSale": "54680",
+   "Jug_Sale": "GUILLERMO GUERRICO",
+   "CarneEntra": "58507",
+   "Jug_Entra": "VALENTINO MUYANO",
+   "camiseta": "20",
+   "minutos": "88"
+  },
+  {
+   "CarneSale": "28307",
+   "Jug_Sale": "ALEJANDRO DA CUNHA",
+   "CarneEntra": "55500",
+   "Jug_Entra": "TOMAS KEUROGLIAN",
+   "camiseta": "2",
+   "minutos": "93"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "50437",
+   "Nombre": "MARTIN ALEJANDRO COSTA",
+   "minutos": "67",
+   "EnContra": "0"
+  },
+  {
+   "carne": "63551",
+   "Nombre": "ENZO FEDERICO BADIA",
+   "minutos": "48",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "44968",
+   "Nombre": "JOAQUIN GARCIA",
+   "minutos": "43",
+   "EnContra": "1"
+  },
+  {
+   "carne": "56666",
+   "Nombre": "FACUNDO JAVIER GODOY",
+   "minutos": "60",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

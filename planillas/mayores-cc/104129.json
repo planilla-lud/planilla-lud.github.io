@@ -1,0 +1,271 @@
+{
+ "id": "104129",
+ "categoria": "mayores-cc",
+ "serie": "THM4",
+ "fecha": 1,
+ "fechaHora": "2026-11-29 09:00:00",
+ "cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+ "local": "CEIBOS CLUB",
+ "visitante": "DEPORTIVO LS UNIVERSITARIO",
+ "gl": 3,
+ "gv": 1,
+ "detalle": {
+  "nro_partido": "10",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "MAYORES MASCULINO",
+  "rueda": "2",
+  "Divisional": "COPA DE CAMP. MAYORES 4to",
+  "Cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+  "Fecha_Inicio": "2026-11-29 11:00:00",
+  "Fecha_fin": "2026-11-29 11:00:00",
+  "Locatario": "CEIBOS CLUB",
+  "goles_locatario": "3",
+  "puntos_locatario": "3",
+  "Visitante": "DEPORTIVO LS UNIVERSITARIO",
+  "goles_visitante": "1",
+  "puntos_visitante": "0",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "48416",
+   "Nombre": "NICOLAS HOBBINS",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "60669",
+   "Nombre": "ISMAEL MAESO",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "56580",
+   "Nombre": "RODRIGO FERNANDEZ",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "56663",
+   "Nombre": "IGNACIO SERE",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "56664",
+   "Nombre": "SANTIAGO MIGUEL ROCCA",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "67223",
+   "Nombre": "MARIANO DIAZ",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "64870",
+   "Nombre": "JUAN PONS",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "57406",
+   "Nombre": "JUAN MARTIN SZELAGOWSKI",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "58164",
+   "Nombre": "SANTIAGO PONS",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "50651",
+   "Nombre": "JUAN PEDRO IRURETA-GOYENA",
+   "camiseta": "10",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "55123",
+   "Nombre": "RAFAEL MARIANO BERAMENDI",
+   "camiseta": "17",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "44677",
+   "Nombre": "CARLOS FACUNDO MORENO",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "59766",
+   "Nombre": "JOSE ANDRES MARQUEZ",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "31995",
+   "Nombre": "JORGE IGNACIO DIAZ",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "65879",
+   "Nombre": "NAHUEL OLIVETTO",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "64768",
+   "Nombre": "DIEGO ANDRES PERDOMO",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "54838",
+   "Nombre": "AGUSTIN GANACHIPPI",
+   "camiseta": "2",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "54839",
+   "Nombre": "NICOLAS ANTELO",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "65354",
+   "Nombre": "JULIAN COHENAR",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "54207",
+   "Nombre": "RODRIGO CODEVILA",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "69130",
+   "Nombre": "JUAN IGNACIO RODRIGUEZ",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "54513",
+   "Nombre": "MATIAS MICHEL TORRES",
+   "camiseta": "22",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "57406",
+   "Jug_Sale": "JUAN MARTIN SZELAGOWSKI",
+   "CarneEntra": "64872",
+   "Jug_Entra": "FRANCISCO ROSSIGUOLO",
+   "camiseta": "19",
+   "minutos": "61"
+  },
+  {
+   "CarneSale": "64870",
+   "Jug_Sale": "JUAN PONS",
+   "CarneEntra": "62071",
+   "Jug_Entra": "JOAQUIN MARIA BARTOL",
+   "camiseta": "21",
+   "minutos": "61"
+  },
+  {
+   "CarneSale": "58164",
+   "Jug_Sale": "SANTIAGO PONS",
+   "CarneEntra": "60875",
+   "Jug_Entra": "ALFONSO FERBER",
+   "camiseta": "11",
+   "minutos": "81"
+  },
+  {
+   "CarneSale": "55123",
+   "Jug_Sale": "RAFAEL MARIANO BERAMENDI",
+   "CarneEntra": "61844",
+   "Jug_Entra": "GERONIMO RODRIGO",
+   "camiseta": "9",
+   "minutos": "81"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "54207",
+   "Jug_Sale": "RODRIGO CODEVILA",
+   "CarneEntra": "54846",
+   "Jug_Entra": "JUAN IGNACIO VAZ",
+   "camiseta": "14",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "64768",
+   "Jug_Sale": "DIEGO ANDRES PERDOMO",
+   "CarneEntra": "50237",
+   "Jug_Entra": "ADRIAN LUIS PEREIRA",
+   "camiseta": "19",
+   "minutos": "71"
+  },
+  {
+   "CarneSale": "65354",
+   "Jug_Sale": "JULIAN COHENAR",
+   "CarneEntra": "58226",
+   "Jug_Entra": "GABRIEL NICOLAS LOSADA",
+   "camiseta": "61",
+   "minutos": "71"
+  },
+  {
+   "CarneSale": "54838",
+   "Jug_Sale": "AGUSTIN GANACHIPPI",
+   "CarneEntra": "52322",
+   "Jug_Entra": "GASTON MOZEJKO",
+   "camiseta": "12",
+   "minutos": "81"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "50651",
+   "Nombre": "JUAN PEDRO IRURETA-GOYENA",
+   "minutos": "60",
+   "EnContra": "0"
+  },
+  {
+   "carne": "60875",
+   "Nombre": "ALFONSO FERBER",
+   "minutos": "86",
+   "EnContra": "0"
+  },
+  {
+   "carne": "64872",
+   "Nombre": "FRANCISCO ROSSIGUOLO",
+   "minutos": "73",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "54839",
+   "Nombre": "NICOLAS ANTELO",
+   "minutos": "75",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": [
+  {
+   "Nombre": "JOSE ANDRES MARQUEZ",
+   "observaciones": ""
+  }
+ ]
+}

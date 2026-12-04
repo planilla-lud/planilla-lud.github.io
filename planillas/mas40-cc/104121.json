@@ -1,0 +1,271 @@
+{
+ "id": "104121",
+ "categoria": "mas40-cc",
+ "serie": "CC404",
+ "fecha": 1,
+ "fechaHora": "2026-11-27 20:30:00",
+ "cancha": "COMPLEJO LAS CASUARINAS",
+ "local": "TENIS EL PINAR",
+ "visitante": "J.M.L.M",
+ "gl": 0,
+ "gv": 1,
+ "detalle": {
+  "nro_partido": "4",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "MÁS 40 MASCULINO",
+  "rueda": "1",
+  "Divisional": "COPA DE CAMP. MAS40 4tos",
+  "Cancha": "COMPLEJO LAS CASUARINAS",
+  "Fecha_Inicio": "2026-11-27 22:25:00",
+  "Fecha_fin": "2026-11-27 22:25:00",
+  "Locatario": "TENIS EL PINAR",
+  "goles_locatario": "0",
+  "puntos_locatario": "0",
+  "Visitante": "J.M.L.M",
+  "goles_visitante": "1",
+  "puntos_visitante": "3",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "16934",
+   "Nombre": "DAVID ARIEL BURGUEÑO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "21574",
+   "Nombre": "SEBASTIAN NUÑEZ",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "18357",
+   "Nombre": "MANUEL CAUBARRERE",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "17928",
+   "Nombre": "AGUSTIN MAGNONE",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "16738",
+   "Nombre": "RAMIRO AROCENA",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "22174",
+   "Nombre": "FEDERICO MONTANS MONTANS",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "19569",
+   "Nombre": "CARLOS ANDRES URIARTE",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "14519",
+   "Nombre": "JOSE IGNACIO ROQUETA",
+   "camiseta": "32",
+   "Capitan": ""
+  },
+  {
+   "carne": "19295",
+   "Nombre": "JUAN ANDRES REY",
+   "camiseta": "33",
+   "Capitan": ""
+  },
+  {
+   "carne": "18393",
+   "Nombre": "GERARDO GABRIEL MONZON",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "20891",
+   "Nombre": "AGUSTIN MANUEL CASAROTTI",
+   "camiseta": "9",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "21539",
+   "Nombre": "JUAN PABLO MARTIN",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "42983",
+   "Nombre": "DANIEL DELMONTE",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "20670",
+   "Nombre": "MARTIN MUSACCO",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "21088",
+   "Nombre": "NICOLAS MARTIN",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "29496",
+   "Nombre": "DIEGO FERRARI",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "18773",
+   "Nombre": "JUAN ANDRES BECERRA",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "21490",
+   "Nombre": "JUAN PABLO GIMENEZ",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "22144",
+   "Nombre": "DIEGO HORACIO ODIZZIO",
+   "camiseta": "0",
+   "Capitan": ""
+  },
+  {
+   "carne": "21747",
+   "Nombre": "JAVIER ALFREDO GONZALEZ",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "20406",
+   "Nombre": "ALVARO MARTIN ODINO",
+   "camiseta": "6",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "28338",
+   "Nombre": "SANTIAGO MEDEIROS",
+   "camiseta": "21",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "14519",
+   "Jug_Sale": "JOSE IGNACIO ROQUETA",
+   "CarneEntra": "16835",
+   "Jug_Entra": "IGNACIO DANIEL OBES",
+   "camiseta": "24",
+   "minutos": "42"
+  },
+  {
+   "CarneSale": "19295",
+   "Jug_Sale": "JUAN ANDRES REY",
+   "CarneEntra": "22873",
+   "Jug_Entra": "PEDRO MARCO TURTURIELLO",
+   "camiseta": "17",
+   "minutos": "55"
+  },
+  {
+   "CarneSale": "20891",
+   "Jug_Sale": "AGUSTIN MANUEL CASAROTTI",
+   "CarneEntra": "64791",
+   "Jug_Entra": "RODRIGO NUÑEZ",
+   "camiseta": "0",
+   "minutos": "64"
+  },
+  {
+   "CarneSale": "16934",
+   "Jug_Sale": "DAVID ARIEL BURGUEÑO",
+   "CarneEntra": "23875",
+   "Jug_Entra": "SANTIAGO MAGNONE",
+   "camiseta": "24",
+   "minutos": "75"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "21490",
+   "Jug_Sale": "JUAN PABLO GIMENEZ",
+   "CarneEntra": "20405",
+   "Jug_Entra": "STEFANO MARCELO CARISSI",
+   "camiseta": "21",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "21088",
+   "Jug_Sale": "NICOLAS MARTIN",
+   "CarneEntra": "17945",
+   "Jug_Entra": "SEBASTIAN PANARIO",
+   "camiseta": "8",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "21747",
+   "Jug_Sale": "JAVIER ALFREDO GONZALEZ",
+   "CarneEntra": "54454",
+   "Jug_Entra": "DANIEL ANDRES GUITAL",
+   "camiseta": "3",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "18773",
+   "Jug_Sale": "JUAN ANDRES BECERRA",
+   "CarneEntra": "15338",
+   "Jug_Entra": "DANIEL FABIAN ALONSO",
+   "camiseta": "16",
+   "minutos": "67"
+  },
+  {
+   "CarneSale": "22144",
+   "Jug_Sale": "DIEGO HORACIO ODIZZIO",
+   "CarneEntra": "20536",
+   "Jug_Entra": "SEBASTIAN NICOLAS ORICCHIO",
+   "camiseta": "10",
+   "minutos": "74"
+  },
+  {
+   "CarneSale": "20670",
+   "Jug_Sale": "MARTIN MUSACCO",
+   "CarneEntra": "51716",
+   "Jug_Entra": "SANTIAGO SYMONDS",
+   "camiseta": "39",
+   "minutos": "74"
+  },
+  {
+   "CarneSale": "29496",
+   "Jug_Sale": "DIEGO FERRARI",
+   "CarneEntra": "39684",
+   "Jug_Entra": "ANGEL ANTONIO RAMIREZ",
+   "camiseta": "14",
+   "minutos": "88"
+  }
+ ],
+ "golesL": [],
+ "golesV": [
+  {
+   "carne": "21490",
+   "Nombre": "JUAN PABLO GIMENEZ",
+   "minutos": "36",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

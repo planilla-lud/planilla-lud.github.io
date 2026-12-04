@@ -1,0 +1,268 @@
+{
+ "id": "104099",
+ "categoria": "mayores-cc",
+ "serie": "THM8",
+ "fecha": 1,
+ "fechaHora": "2026-11-25 22:00:00",
+ "cancha": "COMPLEJO LAS CASUARINAS",
+ "local": "NUESTRA SEÑORA DE LOURDES",
+ "visitante": "SAN ISIDRO LOMAS UNIVERSITARIO",
+ "gl": 0,
+ "gv": 1,
+ "detalle": {
+  "nro_partido": "5",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "MAYORES MASCULINO",
+  "rueda": "1",
+  "Divisional": "COPA DE CAMP. MAYORES 8vs",
+  "Cancha": "COMPLEJO LAS CASUARINAS",
+  "Fecha_Inicio": "2026-11-25 00:00:00",
+  "Fecha_fin": "2026-11-25 00:00:00",
+  "Locatario": "NUESTRA SEÑORA DE LOURDES",
+  "goles_locatario": "0",
+  "puntos_locatario": "0",
+  "Visitante": "SAN ISIDRO LOMAS UNIVERSITARIO",
+  "goles_visitante": "1",
+  "puntos_visitante": "3",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "41455",
+   "Nombre": "ANGEL JOSE VIDAL",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "57085",
+   "Nombre": "MARCO ABDO",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "66838",
+   "Nombre": "FACUNDO NICOLAS LOUSTAU",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "38929",
+   "Nombre": "CARLOS FEDERICO SUAREZ",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "28432",
+   "Nombre": "BRUNO DANILO MOSERLE",
+   "camiseta": "32",
+   "Capitan": ""
+  },
+  {
+   "carne": "49555",
+   "Nombre": "IGNACIO CHOPITEA",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "54390",
+   "Nombre": "JOSE IGNACIO SANTIAGO",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "37713",
+   "Nombre": "VALENTIN SANCHEZ",
+   "camiseta": "15",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "32230",
+   "Nombre": "FEDERICO DEL NEGRO",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "64190",
+   "Nombre": "PABLO MATIAS OLIVERA",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "65342",
+   "Nombre": "IGNACIO FEDERICO NUÑEZ",
+   "camiseta": "13",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "67584",
+   "Nombre": "MATIAS SANTIAGO VILLAR",
+   "camiseta": "25",
+   "Capitan": ""
+  },
+  {
+   "carne": "43591",
+   "Nombre": "BRUNO LENZUE",
+   "camiseta": "2",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "52683",
+   "Nombre": "FRANCO CHEMELLO",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "52781",
+   "Nombre": "MAXIMILIANO ZUNINO",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "57708",
+   "Nombre": "VALENTIN CUÑA",
+   "camiseta": "32",
+   "Capitan": ""
+  },
+  {
+   "carne": "56507",
+   "Nombre": "LUCAS OLIVERA",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "60073",
+   "Nombre": "MAXIMILIANO CAMBON",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "32028",
+   "Nombre": "FACUNDO RODRIGUEZ",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "47677",
+   "Nombre": "JUAN PABLO SILVIO NICOLETTI",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "53965",
+   "Nombre": "BRUNO MICHELENA",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "52991",
+   "Nombre": "FRANCO MICHELENA",
+   "camiseta": "7",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "65342",
+   "Jug_Sale": "IGNACIO FEDERICO NUÑEZ",
+   "CarneEntra": "57087",
+   "Jug_Entra": "FELIPE CALLERI",
+   "camiseta": "95",
+   "minutos": "61"
+  },
+  {
+   "CarneSale": "64190",
+   "Jug_Sale": "PABLO MATIAS OLIVERA",
+   "CarneEntra": "35760",
+   "Jug_Entra": "ALVARO BIANCHI",
+   "camiseta": "2",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "37713",
+   "Jug_Sale": "VALENTIN SANCHEZ",
+   "CarneEntra": "37753",
+   "Jug_Entra": "DANIEL FEDERICO ARNOULD",
+   "camiseta": "6",
+   "minutos": "81"
+  },
+  {
+   "CarneSale": "54390",
+   "Jug_Sale": "JOSE IGNACIO SANTIAGO",
+   "CarneEntra": "46015",
+   "Jug_Entra": "GUILLERMO ESPINEL",
+   "camiseta": "10",
+   "minutos": "93"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "60073",
+   "Jug_Sale": "MAXIMILIANO CAMBON",
+   "CarneEntra": "54357",
+   "Jug_Entra": "JUAN PEDRO GUERRA",
+   "camiseta": "29",
+   "minutos": "59"
+  },
+  {
+   "CarneSale": "32028",
+   "Jug_Sale": "FACUNDO RODRIGUEZ",
+   "CarneEntra": "63027",
+   "Jug_Entra": "NICOLAS IÑAKY GUERRA",
+   "camiseta": "20",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "57708",
+   "Jug_Sale": "VALENTIN CUÑA",
+   "CarneEntra": "56143",
+   "Jug_Entra": "CARLOS ROBERTO SARDEÑA",
+   "camiseta": "11",
+   "minutos": "73"
+  },
+  {
+   "CarneSale": "56507",
+   "Jug_Sale": "LUCAS OLIVERA",
+   "CarneEntra": "43407",
+   "Jug_Entra": "LAUTARO GALINIANES",
+   "camiseta": "26",
+   "minutos": "46"
+  },
+  {
+   "CarneSale": "52781",
+   "Jug_Sale": "MAXIMILIANO ZUNINO",
+   "CarneEntra": "29926",
+   "Jug_Entra": "JOAQUIN TEJERIA",
+   "camiseta": "9",
+   "minutos": "81"
+  },
+  {
+   "CarneSale": "47677",
+   "Jug_Sale": "JUAN PABLO SILVIO NICOLETTI",
+   "CarneEntra": "52987",
+   "Jug_Entra": "RENZO GUZMAN RAMAGLI",
+   "camiseta": "3",
+   "minutos": "87"
+  }
+ ],
+ "golesL": [],
+ "golesV": [
+  {
+   "carne": "52991",
+   "Nombre": "FRANCO MICHELENA",
+   "minutos": "95",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [
+  {
+   "Nombre": "BRUNO DANILO MOSERLE",
+   "observaciones": ""
+  }
+ ],
+ "expulsadosV": []
+}

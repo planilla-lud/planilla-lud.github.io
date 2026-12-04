@@ -1,0 +1,274 @@
+{
+ "id": "104154",
+ "categoria": "sub20-cc",
+ "serie": "20THS",
+ "fecha": 1,
+ "fechaHora": "2026-11-28 11:30:00",
+ "cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+ "local": "ISASA UNIVERSITARIO",
+ "visitante": "CARRASCO POLO CLUB",
+ "gl": 0,
+ "gv": 2,
+ "detalle": {
+  "nro_partido": "5",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "SUB 20 MASCULINO",
+  "rueda": "2",
+  "Divisional": "COPA DE CAMP.20 SEMIS.",
+  "Cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+  "Fecha_Inicio": "2026-11-28 13:30:00",
+  "Fecha_fin": "2026-11-28 13:30:00",
+  "Locatario": "ISASA UNIVERSITARIO",
+  "goles_locatario": "0",
+  "puntos_locatario": "0",
+  "Visitante": "CARRASCO POLO CLUB",
+  "goles_visitante": "2",
+  "puntos_visitante": "3",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "53537",
+   "Nombre": "MATEO VAZQUEZ",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "57805",
+   "Nombre": "MATEO UBERTI",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "68033",
+   "Nombre": "FRANCO MARTINEZ",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "56489",
+   "Nombre": "JOAQUIN MUNIZ",
+   "camiseta": "24",
+   "Capitan": ""
+  },
+  {
+   "carne": "66420",
+   "Nombre": "VALENTIN GASPAR QUARNETI",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "58729",
+   "Nombre": "MATIAS CAMACHO",
+   "camiseta": "4",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "63384",
+   "Nombre": "AGUSTIN YERLE",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "68916",
+   "Nombre": "THIAGO MOMBRU",
+   "camiseta": "32",
+   "Capitan": ""
+  },
+  {
+   "carne": "56838",
+   "Nombre": "LUCA ALESSANDRO COCINA",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "57367",
+   "Nombre": "VALENTIN BARRETO",
+   "camiseta": "99",
+   "Capitan": ""
+  },
+  {
+   "carne": "56668",
+   "Nombre": "TADDEO BASSI",
+   "camiseta": "9",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "68944",
+   "Nombre": "MANUEL EMILIANO RODRIGUEZ",
+   "camiseta": "0",
+   "Capitan": ""
+  },
+  {
+   "carne": "56786",
+   "Nombre": "JUAN DIEGO CASTELLS",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "56790",
+   "Nombre": "JUAN BAUTISTA GUEDES",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "59058",
+   "Nombre": "VALENTIN MANGINI",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "59056",
+   "Nombre": "TOMAS MANGINI",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "62036",
+   "Nombre": "FRANCO COLMAN",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "55483",
+   "Nombre": "IGNACIO PAGES",
+   "camiseta": "5",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "60825",
+   "Nombre": "THIAGO NAHUEL CORDERO",
+   "camiseta": "88",
+   "Capitan": ""
+  },
+  {
+   "carne": "67160",
+   "Nombre": "AGUSTIN GARI",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "65460",
+   "Nombre": "JUAN SANTIAGO RADO",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "59748",
+   "Nombre": "SANTIAGO MENDEZ",
+   "camiseta": "77",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "57367",
+   "Jug_Sale": "VALENTIN BARRETO",
+   "CarneEntra": "59445",
+   "Jug_Entra": "BRUNO ORTEGA",
+   "camiseta": "3",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "56489",
+   "Jug_Sale": "JOAQUIN MUNIZ",
+   "CarneEntra": "61975",
+   "Jug_Entra": "MARTINHO MACEDO",
+   "camiseta": "51",
+   "minutos": "75"
+  },
+  {
+   "CarneSale": "68916",
+   "Jug_Sale": "THIAGO MOMBRU",
+   "CarneEntra": "57367",
+   "Jug_Entra": "VALENTIN BARRETO",
+   "camiseta": "99",
+   "minutos": "75"
+  },
+  {
+   "CarneSale": "66420",
+   "Jug_Sale": "VALENTIN GASPAR QUARNETI",
+   "CarneEntra": "62779",
+   "Jug_Entra": "MIRKO DAMIAN MALAN",
+   "camiseta": "8",
+   "minutos": "80"
+  },
+  {
+   "CarneSale": "63384",
+   "Jug_Sale": "AGUSTIN YERLE",
+   "CarneEntra": "68916",
+   "Jug_Entra": "THIAGO MOMBRU",
+   "camiseta": "32",
+   "minutos": "82"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "67160",
+   "Jug_Sale": "AGUSTIN GARI",
+   "CarneEntra": "59446",
+   "Jug_Entra": "SANTIAGO SARTI",
+   "camiseta": "11",
+   "minutos": "52"
+  },
+  {
+   "CarneSale": "65460",
+   "Jug_Sale": "JUAN SANTIAGO RADO",
+   "CarneEntra": "60516",
+   "Jug_Entra": "ENZO BARIZO",
+   "camiseta": "80",
+   "minutos": "48"
+  },
+  {
+   "CarneSale": "56790",
+   "Jug_Sale": "JUAN BAUTISTA GUEDES",
+   "CarneEntra": "62494",
+   "Jug_Entra": "FRANCISCO JESUS GUERRERO",
+   "camiseta": "17",
+   "minutos": "52"
+  },
+  {
+   "CarneSale": "59056",
+   "Jug_Sale": "TOMAS MANGINI",
+   "CarneEntra": "56795",
+   "Jug_Entra": "JUAN BENJAMIN STIRLING",
+   "camiseta": "4",
+   "minutos": "87"
+  },
+  {
+   "CarneSale": "59748",
+   "Jug_Sale": "SANTIAGO MENDEZ",
+   "CarneEntra": "63595",
+   "Jug_Entra": "TIAGO LAZO",
+   "camiseta": "14",
+   "minutos": "96"
+  }
+ ],
+ "golesL": [],
+ "golesV": [
+  {
+   "carne": "56786",
+   "Nombre": "JUAN DIEGO CASTELLS",
+   "minutos": "4",
+   "EnContra": "1"
+  },
+  {
+   "carne": "59748",
+   "Nombre": "SANTIAGO MENDEZ",
+   "minutos": "70",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [
+  {
+   "Nombre": "JOAQUIN MUNIZ",
+   "observaciones": ""
+  }
+ ],
+ "expulsadosV": []
+}

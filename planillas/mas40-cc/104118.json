@@ -1,0 +1,302 @@
+{
+ "id": "104118",
+ "categoria": "mas40-cc",
+ "serie": "CC404",
+ "fecha": 1,
+ "fechaHora": "2026-11-27 20:30:00",
+ "cancha": "COMPLEJO LAS CASUARINAS",
+ "local": "CLUB RICHARD ANDERSON UNIV.",
+ "visitante": "LA BLANQUEADA",
+ "gl": 3,
+ "gv": 3,
+ "detalle": {
+  "nro_partido": "1",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "MÁS 40 MASCULINO",
+  "rueda": "1",
+  "Divisional": "COPA DE CAMP. MAS40 4tos",
+  "Cancha": "COMPLEJO LAS CASUARINAS",
+  "Fecha_Inicio": "2026-11-27 22:30:00",
+  "Fecha_fin": "2026-11-27 22:30:00",
+  "Locatario": "CLUB RICHARD ANDERSON UNIV.",
+  "goles_locatario": "3",
+  "puntos_locatario": "1",
+  "Visitante": "LA BLANQUEADA",
+  "goles_visitante": "3",
+  "puntos_visitante": "1",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "20259",
+   "Nombre": "FELIPE CASTILLO",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "67456",
+   "Nombre": "PABLO CABELLERO",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "24057",
+   "Nombre": "JUAN ANDRES PAPAZIAN",
+   "camiseta": "24",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "28826",
+   "Nombre": "MILTON EDGARDO DE OLIVEIRA",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "19074",
+   "Nombre": "NESTOR ADRIAN ALONSO",
+   "camiseta": "27",
+   "Capitan": ""
+  },
+  {
+   "carne": "17178",
+   "Nombre": "EDUARDO ANDRES BALLINI",
+   "camiseta": "69",
+   "Capitan": ""
+  },
+  {
+   "carne": "16260",
+   "Nombre": "GERMAN JORGE RUIZ",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "42479",
+   "Nombre": "MARTIN PABLO ALAGIA",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "17456",
+   "Nombre": "LAZARO GABRIEL CUNHA",
+   "camiseta": "28",
+   "Capitan": ""
+  },
+  {
+   "carne": "16373",
+   "Nombre": "NICOLAS PIZZO",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "22023",
+   "Nombre": "MATIAS JOSE RIPOLL",
+   "camiseta": "33",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "19994",
+   "Nombre": "GERMAN FRAQUIA",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "16333",
+   "Nombre": "MARTIN EDUARDO RODRIGUEZ",
+   "camiseta": "23",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "39923",
+   "Nombre": "JUAN IGNACIO RODRÌGUEZ",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "19196",
+   "Nombre": "SANTIAGO VILARDEBO",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "37362",
+   "Nombre": "HORACIO REYNOSO",
+   "camiseta": "26",
+   "Capitan": ""
+  },
+  {
+   "carne": "22821",
+   "Nombre": "ERNESTO MARTIN CALLERIZA",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "30356",
+   "Nombre": "JOAQUIN DE LA SOVERA",
+   "camiseta": "28",
+   "Capitan": ""
+  },
+  {
+   "carne": "16181",
+   "Nombre": "PABLO ANGERIZ",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "20380",
+   "Nombre": "RAFAEL EDUARDO RENAU",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "17894",
+   "Nombre": "NICOLAS ANTONIO RUIZ",
+   "camiseta": "33",
+   "Capitan": ""
+  },
+  {
+   "carne": "22143",
+   "Nombre": "ALDOLFO BENITO MACHIN",
+   "camiseta": "32",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "24057",
+   "Jug_Sale": "JUAN ANDRES PAPAZIAN",
+   "CarneEntra": "19666",
+   "Jug_Entra": "ALVARO JORGE SABINI",
+   "camiseta": "6",
+   "minutos": "34"
+  },
+  {
+   "CarneSale": "16373",
+   "Jug_Sale": "NICOLAS PIZZO",
+   "CarneEntra": "61330",
+   "Jug_Entra": "WASHINGTON SEBASTIAN ABREU",
+   "camiseta": "23",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "22023",
+   "Jug_Sale": "MATIAS JOSE RIPOLL",
+   "CarneEntra": "26139",
+   "Jug_Entra": "LUIS MAURICIO VENTURINI",
+   "camiseta": "15",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "17456",
+   "Jug_Sale": "LAZARO GABRIEL CUNHA",
+   "CarneEntra": "25997",
+   "Jug_Entra": "SEBASTIAN SARKISIAN",
+   "camiseta": "18",
+   "minutos": "67"
+  },
+  {
+   "CarneSale": "19666",
+   "Jug_Sale": "ALVARO JORGE SABINI",
+   "CarneEntra": "18189",
+   "Jug_Entra": "GUSTAVO DIEGO LASARTE",
+   "camiseta": "27",
+   "minutos": "85"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "16333",
+   "Jug_Sale": "MARTIN EDUARDO RODRIGUEZ",
+   "CarneEntra": "23208",
+   "Jug_Entra": "PABLO BRANDO",
+   "camiseta": "21",
+   "minutos": "57"
+  },
+  {
+   "CarneSale": "20380",
+   "Jug_Sale": "RAFAEL EDUARDO RENAU",
+   "CarneEntra": "19196",
+   "Jug_Entra": "SANTIAGO VILARDEBO",
+   "camiseta": "15",
+   "minutos": "76"
+  },
+  {
+   "CarneSale": "22821",
+   "Jug_Sale": "ERNESTO MARTIN CALLERIZA",
+   "CarneEntra": "45546",
+   "Jug_Entra": "ALEJANDRO BETOLAZA",
+   "camiseta": "14",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "22143",
+   "Jug_Sale": "ALDOLFO BENITO MACHIN",
+   "CarneEntra": "34431",
+   "Jug_Entra": "CLAUDIO ANDRES ZANCHETTA",
+   "camiseta": "11",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "19196",
+   "Jug_Sale": "SANTIAGO VILARDEBO",
+   "CarneEntra": "17908",
+   "Jug_Entra": "JESUS SOSA",
+   "camiseta": "13",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "37362",
+   "Jug_Sale": "HORACIO REYNOSO",
+   "CarneEntra": "21216",
+   "Jug_Entra": "GABRIEL TORRES TORRES",
+   "camiseta": "23",
+   "minutos": "45"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "17178",
+   "Nombre": "EDUARDO ANDRES BALLINI",
+   "minutos": "14",
+   "EnContra": "0"
+  },
+  {
+   "carne": "18189",
+   "Nombre": "GUSTAVO DIEGO LASARTE",
+   "minutos": "89",
+   "EnContra": "0"
+  },
+  {
+   "carne": "19074",
+   "Nombre": "NESTOR ADRIAN ALONSO",
+   "minutos": "11",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "16333",
+   "Nombre": "MARTIN EDUARDO RODRIGUEZ",
+   "minutos": "72",
+   "EnContra": "1"
+  },
+  {
+   "carne": "22143",
+   "Nombre": "ALDOLFO BENITO MACHIN",
+   "minutos": "34",
+   "EnContra": "1"
+  },
+  {
+   "carne": "34431",
+   "Nombre": "CLAUDIO ANDRES ZANCHETTA",
+   "minutos": "78",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

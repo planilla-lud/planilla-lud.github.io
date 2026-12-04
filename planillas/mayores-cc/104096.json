@@ -1,0 +1,261 @@
+{
+ "id": "104096",
+ "categoria": "mayores-cc",
+ "serie": "THM8",
+ "fecha": 1,
+ "fechaHora": "2026-11-25 22:00:00",
+ "cancha": "COMPLEJO LAS CASUARINAS",
+ "local": "DEPORTIVO MITRE",
+ "visitante": "TENIS EL PINAR",
+ "gl": 0,
+ "gv": 2,
+ "detalle": {
+  "nro_partido": "7",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "MAYORES MASCULINO",
+  "rueda": "1",
+  "Divisional": "COPA DE CAMP. MAYORES 8vs",
+  "Cancha": "COMPLEJO LAS CASUARINAS",
+  "Fecha_Inicio": "2026-11-25 00:00:00",
+  "Fecha_fin": "2026-11-25 00:00:00",
+  "Locatario": "DEPORTIVO MITRE",
+  "goles_locatario": "0",
+  "puntos_locatario": "0",
+  "Visitante": "TENIS EL PINAR",
+  "goles_visitante": "2",
+  "puntos_visitante": "3",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "47389",
+   "Nombre": "SEBASTIAN SILVA",
+   "camiseta": "28",
+   "Capitan": ""
+  },
+  {
+   "carne": "55740",
+   "Nombre": "FACUNDO NAHUEL GONZALEZ",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "57270",
+   "Nombre": "MATEO BERTOLIO",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "37963",
+   "Nombre": "GUZMAN STEGLICH",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "43739",
+   "Nombre": "JUAN ANDRES GUARINO",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "65976",
+   "Nombre": "JOAN LUCAS ROSA",
+   "camiseta": "24",
+   "Capitan": ""
+  },
+  {
+   "carne": "44077",
+   "Nombre": "AGUSTIN ANDRES OTERO",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "62622",
+   "Nombre": "STEFANO ESPINOSA",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "66857",
+   "Nombre": "JUAN ANDRES CRUJEIRA",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "25248",
+   "Nombre": "MATIAS BARREIRO",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "53946",
+   "Nombre": "JUAN IGNACIO GODINO",
+   "camiseta": "6",
+   "Capitan": "(C)"
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "46449",
+   "Nombre": "AGUSTIN LOMBARDO",
+   "camiseta": "99",
+   "Capitan": ""
+  },
+  {
+   "carne": "36994",
+   "Nombre": "AGUSTIN BAROFFIO",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "40761",
+   "Nombre": "MAXIMILIANO SIENRA",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "46828",
+   "Nombre": "CIPRIANO BAROFFIO",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "48796",
+   "Nombre": "MARTIN JAVIER DIAZ",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "38349",
+   "Nombre": "JUAN PABLO ECHEVERRIARZA",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "34528",
+   "Nombre": "JOAQUIN ANDRES AMOEDO",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "23904",
+   "Nombre": "GASTON ANDRES SUAREZ",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "54830",
+   "Nombre": "GUILLERMO NIETO",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "26339",
+   "Nombre": "JUAN MARTIN OYENARD",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "45225",
+   "Nombre": "LAUTARO PEREZ",
+   "camiseta": "17",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "47389",
+   "Jug_Sale": "SEBASTIAN SILVA",
+   "CarneEntra": "68634",
+   "Jug_Entra": "PABLO ENRIQUE ALVAREZ",
+   "camiseta": "23",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "55740",
+   "Jug_Sale": "FACUNDO NAHUEL GONZALEZ",
+   "CarneEntra": "45966",
+   "Jug_Entra": "SANTIAGO BENTACOR",
+   "camiseta": "16",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "66857",
+   "Jug_Sale": "JUAN ANDRES CRUJEIRA",
+   "CarneEntra": "57732",
+   "Jug_Entra": "SANTIAGO NICOLAS ESTEVEZ",
+   "camiseta": "3",
+   "minutos": "62"
+  },
+  {
+   "CarneSale": "43739",
+   "Jug_Sale": "JUAN ANDRES GUARINO",
+   "CarneEntra": "69158",
+   "Jug_Entra": "OSCAR ALEJANDRO CARDOSO",
+   "camiseta": "27",
+   "minutos": "62"
+  },
+  {
+   "CarneSale": "37963",
+   "Jug_Sale": "GUZMAN STEGLICH",
+   "CarneEntra": "43957",
+   "Jug_Entra": "DIEGO MARTIN MAGALLANES",
+   "camiseta": "22",
+   "minutos": "83"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "45225",
+   "Jug_Sale": "LAUTARO PEREZ",
+   "CarneEntra": "34818",
+   "Jug_Entra": "JUAN MANUEL FRANZOSI",
+   "camiseta": "10",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "48796",
+   "Jug_Sale": "MARTIN JAVIER DIAZ",
+   "CarneEntra": "39703",
+   "Jug_Entra": "GUILLERMO DANIEL TENCA",
+   "camiseta": "25",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "54830",
+   "Jug_Sale": "GUILLERMO NIETO",
+   "CarneEntra": "46829",
+   "Jug_Entra": "FACUNDO LABARTHE",
+   "camiseta": "55",
+   "minutos": "82"
+  },
+  {
+   "CarneSale": "26339",
+   "Jug_Sale": "JUAN MARTIN OYENARD",
+   "CarneEntra": "48870",
+   "Jug_Entra": "RENZO FORTI",
+   "camiseta": "30",
+   "minutos": "82"
+  }
+ ],
+ "golesL": [],
+ "golesV": [
+  {
+   "carne": "26339",
+   "Nombre": "JUAN MARTIN OYENARD",
+   "minutos": "11",
+   "EnContra": "1"
+  },
+  {
+   "carne": "45225",
+   "Nombre": "LAUTARO PEREZ",
+   "minutos": "31",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

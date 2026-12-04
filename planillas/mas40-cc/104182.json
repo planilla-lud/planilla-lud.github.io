@@ -1,0 +1,304 @@
+{
+ "id": "104182",
+ "categoria": "mas40-cc",
+ "serie": "CC40S",
+ "fecha": 1,
+ "fechaHora": "2026-12-01 21:00:00",
+ "cancha": "COMPLEJO LAS CASUARINAS",
+ "local": "CLUB RICHARD ANDERSON UNIV.",
+ "visitante": "PERRY SEXTA UNIVERSITARIO",
+ "gl": 0,
+ "gv": 0,
+ "detalle": {
+  "nro_partido": "5",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "MÁS 40 MASCULINO",
+  "rueda": "2",
+  "Divisional": "COPA DE CAMP. 40 SEMIFINA",
+  "Cancha": "COMPLEJO LAS CASUARINAS",
+  "Fecha_Inicio": "2026-12-01 22:50:00",
+  "Fecha_fin": "2026-12-01 22:50:00",
+  "Locatario": "CLUB RICHARD ANDERSON UNIV.",
+  "goles_locatario": "0",
+  "puntos_locatario": "1",
+  "Visitante": "PERRY SEXTA UNIVERSITARIO",
+  "goles_visitante": "0",
+  "puntos_visitante": "1",
+  "walk_over": "0",
+  "observaciones": "Partido se define desde el punto penal, ganando el equipo de Perry Sexta 4-2. "
+ },
+ "titularesL": [
+  {
+   "carne": "20259",
+   "Nombre": "FELIPE CASTILLO",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "34221",
+   "Nombre": "HERNAN SUSUNDAY",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "28826",
+   "Nombre": "MILTON EDGARDO DE OLIVEIRA",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "16260",
+   "Nombre": "GERMAN JORGE RUIZ",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "19074",
+   "Nombre": "NESTOR ADRIAN ALONSO",
+   "camiseta": "11",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "42479",
+   "Nombre": "MARTIN PABLO ALAGIA",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "67456",
+   "Nombre": "PABLO CABELLERO",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "61330",
+   "Nombre": "WASHINGTON SEBASTIAN ABREU",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "22023",
+   "Nombre": "MATIAS JOSE RIPOLL",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "17456",
+   "Nombre": "LAZARO GABRIEL CUNHA",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "25567",
+   "Nombre": "FERNANDO JAVIER COLLAZO",
+   "camiseta": "19",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "19566",
+   "Nombre": "IGNACIO RIVAROLA",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "64755",
+   "Nombre": "MARTIN UBAL",
+   "camiseta": "29",
+   "Capitan": ""
+  },
+  {
+   "carne": "49509",
+   "Nombre": "ADRIAN LAURINO",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "19695",
+   "Nombre": "JUAN ANDRES HONTAN",
+   "camiseta": "77",
+   "Capitan": ""
+  },
+  {
+   "carne": "23243",
+   "Nombre": "IGNACIO ROLDAN",
+   "camiseta": "7",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "18229",
+   "Nombre": "GERMAN ANDRES CRAPUCHETTI",
+   "camiseta": "80",
+   "Capitan": ""
+  },
+  {
+   "carne": "66837",
+   "Nombre": "ESTEBAN RAUL ZAPATA",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "62801",
+   "Nombre": "FERNANDO GABRIEL MONTIE",
+   "camiseta": "40",
+   "Capitan": ""
+  },
+  {
+   "carne": "24705",
+   "Nombre": "RODRIGO RIVERA",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "40409",
+   "Nombre": "CARLOS FEDERICO FERREIRA",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "18476",
+   "Nombre": "RAFAEL DE LA",
+   "camiseta": "15",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "34221",
+   "Jug_Sale": "HERNAN SUSUNDAY",
+   "CarneEntra": "34227",
+   "Jug_Entra": "GASTON JORGE BRUNO",
+   "camiseta": "7",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "25567",
+   "Jug_Sale": "FERNANDO JAVIER COLLAZO",
+   "CarneEntra": "19666",
+   "Jug_Entra": "ALVARO JORGE SABINI",
+   "camiseta": "18",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "17456",
+   "Jug_Sale": "LAZARO GABRIEL CUNHA",
+   "CarneEntra": "16373",
+   "Jug_Entra": "NICOLAS PIZZO",
+   "camiseta": "2",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "22023",
+   "Jug_Sale": "MATIAS JOSE RIPOLL",
+   "CarneEntra": "17178",
+   "Jug_Entra": "EDUARDO ANDRES BALLINI",
+   "camiseta": "21",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "20259",
+   "Jug_Sale": "FELIPE CASTILLO",
+   "CarneEntra": "18045",
+   "Jug_Entra": "PABLO SEBASTIAN GONZALEZ",
+   "camiseta": "1",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "67456",
+   "Jug_Sale": "PABLO CABELLERO",
+   "CarneEntra": "25997",
+   "Jug_Entra": "SEBASTIAN SARKISIAN",
+   "camiseta": "10",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "61330",
+   "Jug_Sale": "WASHINGTON SEBASTIAN ABREU",
+   "CarneEntra": "20411",
+   "Jug_Entra": "SANTIAGO ENRIQUE ARIGON",
+   "camiseta": "3",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "16260",
+   "Jug_Sale": "GERMAN JORGE RUIZ",
+   "CarneEntra": "18189",
+   "Jug_Entra": "GUSTAVO DIEGO LASARTE",
+   "camiseta": "16",
+   "minutos": "83"
+  },
+  {
+   "CarneSale": "42479",
+   "Jug_Sale": "MARTIN PABLO ALAGIA",
+   "CarneEntra": "22023",
+   "Jug_Entra": "MATIAS JOSE RIPOLL",
+   "camiseta": "15",
+   "minutos": "83"
+  },
+  {
+   "CarneSale": "19666",
+   "Jug_Sale": "ALVARO JORGE SABINI",
+   "CarneEntra": "61330",
+   "Jug_Entra": "WASHINGTON SEBASTIAN ABREU",
+   "camiseta": "13",
+   "minutos": "45"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "23243",
+   "Jug_Sale": "IGNACIO ROLDAN",
+   "CarneEntra": "28264",
+   "Jug_Entra": "IGNACIO VELAZCO",
+   "camiseta": "14",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "19695",
+   "Jug_Sale": "JUAN ANDRES HONTAN",
+   "CarneEntra": "54338",
+   "Jug_Entra": "MARCELO DANIEL PITTAMEGLIO",
+   "camiseta": "51",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "18476",
+   "Jug_Sale": "RAFAEL DE LA",
+   "CarneEntra": "65725",
+   "Jug_Entra": "MARCELO RAFAEL VIANA",
+   "camiseta": "20",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "18229",
+   "Jug_Sale": "GERMAN ANDRES CRAPUCHETTI",
+   "CarneEntra": "68682",
+   "Jug_Entra": "AARON JOEL MONTERO",
+   "camiseta": "18",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "24705",
+   "Jug_Sale": "RODRIGO RIVERA",
+   "CarneEntra": "33171",
+   "Jug_Entra": "JAVIER ANDRES SCHINCA",
+   "camiseta": "99",
+   "minutos": "52"
+  },
+  {
+   "CarneSale": "64755",
+   "Jug_Sale": "MARTIN UBAL",
+   "CarneEntra": "19568",
+   "Jug_Entra": "SANTIAGO CAZALES",
+   "camiseta": "59",
+   "minutos": "67"
+  }
+ ],
+ "golesL": [],
+ "golesV": [],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

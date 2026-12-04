@@ -1,0 +1,312 @@
+{
+ "id": "104124",
+ "categoria": "reserva-cc",
+ "serie": "THR4",
+ "fecha": 1,
+ "fechaHora": "2026-11-28 09:00:00",
+ "cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+ "local": "E.L.F.",
+ "visitante": "OLD WOODLANDS CLUB",
+ "gl": 3,
+ "gv": 0,
+ "detalle": {
+  "nro_partido": "11",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "RESERVA MASCULINO",
+  "rueda": "2",
+  "Divisional": "COPA DE CAMP. RESERVA 4to",
+  "Cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+  "Fecha_Inicio": "2026-11-28 11:00:00",
+  "Fecha_fin": "2026-11-28 11:00:00",
+  "Locatario": "E.L.F.",
+  "goles_locatario": "3",
+  "puntos_locatario": "3",
+  "Visitante": "OLD WOODLANDS CLUB",
+  "goles_visitante": "0",
+  "puntos_visitante": "0",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "41722",
+   "Nombre": "NICOLAS FREYER",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "41367",
+   "Nombre": "FRANCISCO BARTESAGHI",
+   "camiseta": "29",
+   "Capitan": ""
+  },
+  {
+   "carne": "45411",
+   "Nombre": "MAXIMILIANO PARODI",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "52276",
+   "Nombre": "SANTIAGO CARAVIA",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "56280",
+   "Nombre": "SEBASTIAN MACHIN",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "45408",
+   "Nombre": "IGNACIO CANEPA",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "43672",
+   "Nombre": "ALEJO CORRADI",
+   "camiseta": "11",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "40768",
+   "Nombre": "GERMAN PAZOS",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "42784",
+   "Nombre": "JOSE NICOLAS ROSA",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "42786",
+   "Nombre": "MATEO CORRADI",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "40561",
+   "Nombre": "AGUSTIN ETCHEGARAY",
+   "camiseta": "9",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "47611",
+   "Nombre": "FERNAN BZUROVSKI",
+   "camiseta": "73",
+   "Capitan": ""
+  },
+  {
+   "carne": "43092",
+   "Nombre": "JUAN DIEGO MONTANS",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "41001",
+   "Nombre": "DIEGO DABEZIES",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "50922",
+   "Nombre": "LUCAS ALEGRE",
+   "camiseta": "33",
+   "Capitan": ""
+  },
+  {
+   "carne": "43493",
+   "Nombre": "FEDERICO HAZAN",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "33370",
+   "Nombre": "SANTIAGO BZUROVSKI",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "53647",
+   "Nombre": "MATIAS PINTOS",
+   "camiseta": "77",
+   "Capitan": ""
+  },
+  {
+   "carne": "65309",
+   "Nombre": "TIAGO SANTAMARIA",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "53615",
+   "Nombre": "THIAGO BENITES",
+   "camiseta": "90",
+   "Capitan": ""
+  },
+  {
+   "carne": "50731",
+   "Nombre": "FACUNDO MUNUA",
+   "camiseta": "80",
+   "Capitan": ""
+  },
+  {
+   "carne": "51145",
+   "Nombre": "ALEJANDRO VICTORICA",
+   "camiseta": "88",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "41367",
+   "Jug_Sale": "FRANCISCO BARTESAGHI",
+   "CarneEntra": "48958",
+   "Jug_Entra": "MARCOS TUZMAN",
+   "camiseta": "28",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "42786",
+   "Jug_Sale": "MATEO CORRADI",
+   "CarneEntra": "41113",
+   "Jug_Entra": "FACUNDO CANEPA",
+   "camiseta": "2",
+   "minutos": "56"
+  },
+  {
+   "CarneSale": "42784",
+   "Jug_Sale": "JOSE NICOLAS ROSA",
+   "CarneEntra": "48949",
+   "Jug_Entra": "IGNACIO JOSE PALLAS",
+   "camiseta": "8",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "45408",
+   "Jug_Sale": "IGNACIO CANEPA",
+   "CarneEntra": "56768",
+   "Jug_Entra": "MATIAS DUPUY",
+   "camiseta": "26",
+   "minutos": "71"
+  },
+  {
+   "CarneSale": "43672",
+   "Jug_Sale": "ALEJO CORRADI",
+   "CarneEntra": "49456",
+   "Jug_Entra": "IGNACIO ANTONIO CARNEIRO",
+   "camiseta": "13",
+   "minutos": "71"
+  },
+  {
+   "CarneSale": "52276",
+   "Jug_Sale": "SANTIAGO CARAVIA",
+   "CarneEntra": "46978",
+   "Jug_Entra": "IGNACIO TASSANI",
+   "camiseta": "4",
+   "minutos": "80"
+  },
+  {
+   "CarneSale": "40768",
+   "Jug_Sale": "GERMAN PAZOS",
+   "CarneEntra": "47572",
+   "Jug_Entra": "FACUNDO MACRI",
+   "camiseta": "25",
+   "minutos": "45"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "53615",
+   "Jug_Sale": "THIAGO BENITES",
+   "CarneEntra": "48077",
+   "Jug_Entra": "AGUSTIN MARTINEZ",
+   "camiseta": "10",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "50731",
+   "Jug_Sale": "FACUNDO MUNUA",
+   "CarneEntra": "56777",
+   "Jug_Entra": "BRUNO MARIA IRULEGUY",
+   "camiseta": "71",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "51145",
+   "Jug_Sale": "ALEJANDRO VICTORICA",
+   "CarneEntra": "39788",
+   "Jug_Entra": "TIM ELBERSE",
+   "camiseta": "23",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "65309",
+   "Jug_Sale": "TIAGO SANTAMARIA",
+   "CarneEntra": "52842",
+   "Jug_Entra": "TIZIANO GUIGOU",
+   "camiseta": "22",
+   "minutos": "59"
+  },
+  {
+   "CarneSale": "43092",
+   "Jug_Sale": "JUAN DIEGO MONTANS",
+   "CarneEntra": "39927",
+   "Jug_Entra": "MARTIN HERNANDEZ",
+   "camiseta": "26",
+   "minutos": "80"
+  },
+  {
+   "CarneSale": "33370",
+   "Jug_Sale": "SANTIAGO BZUROVSKI",
+   "CarneEntra": "48036",
+   "Jug_Entra": "SANTIAGO IRULEGUY",
+   "camiseta": "11",
+   "minutos": "80"
+  },
+  {
+   "CarneSale": "50922",
+   "Jug_Sale": "LUCAS ALEGRE",
+   "CarneEntra": "35167",
+   "Jug_Entra": "JUAN MARTIN AROCENA",
+   "camiseta": "12",
+   "minutos": "80"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "40561",
+   "Nombre": "AGUSTIN ETCHEGARAY",
+   "minutos": "47",
+   "EnContra": "0"
+  },
+  {
+   "carne": "41113",
+   "Nombre": "FACUNDO CANEPA",
+   "minutos": "61",
+   "EnContra": "0"
+  },
+  {
+   "carne": "46978",
+   "Nombre": "IGNACIO TASSANI",
+   "minutos": "83",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [],
+ "expulsadosL": [],
+ "expulsadosV": [
+  {
+   "Nombre": "DIEGO DABEZIES",
+   "observaciones": ""
+  }
+ ]
+}

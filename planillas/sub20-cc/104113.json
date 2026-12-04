@@ -1,0 +1,292 @@
+{
+ "id": "104113",
+ "categoria": "sub20-cc",
+ "serie": "20TH4",
+ "fecha": 1,
+ "fechaHora": "2026-11-26 20:00:00",
+ "cancha": "COMPLEJO LAS CASUARINAS",
+ "local": "OLD WOODLANDS CLUB",
+ "visitante": "ALEMAN UNIVERSITARIO",
+ "gl": 1,
+ "gv": 0,
+ "detalle": {
+  "nro_partido": "4",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "SUB 20 MASCULINO",
+  "rueda": "1",
+  "Divisional": "COPA DE CAMP. SUB20 4tos.",
+  "Cancha": "COMPLEJO LAS CASUARINAS",
+  "Fecha_Inicio": "2026-11-26 22:00:00",
+  "Fecha_fin": "2026-11-26 22:00:00",
+  "Locatario": "OLD WOODLANDS CLUB",
+  "goles_locatario": "1",
+  "puntos_locatario": "3",
+  "Visitante": "ALEMAN UNIVERSITARIO",
+  "goles_visitante": "0",
+  "puntos_visitante": "0",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "65071",
+   "Nombre": "MANUEL FELIPE DOMINGUEZ",
+   "camiseta": "31",
+   "Capitan": ""
+  },
+  {
+   "carne": "55243",
+   "Nombre": "FELIPE LYONNET",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "65736",
+   "Nombre": "CONSTANTINO JUAN SOTO",
+   "camiseta": "40",
+   "Capitan": ""
+  },
+  {
+   "carne": "63286",
+   "Nombre": "ENZO PIGNANELLI",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "55093",
+   "Nombre": "TIMOTEO MORELLI",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "52997",
+   "Nombre": "FELIX MARTIN ALVAREZ",
+   "camiseta": "27",
+   "Capitan": ""
+  },
+  {
+   "carne": "52677",
+   "Nombre": "JUAN MARTIN CANAN",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "55084",
+   "Nombre": "FRANCO PIGNANELLI",
+   "camiseta": "22",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "62361",
+   "Nombre": "FACUNDO GONZALEZ",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "57168",
+   "Nombre": "PEDRO ROMERO",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "59187",
+   "Nombre": "FACUNDO FERNANDEZ",
+   "camiseta": "47",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "58980",
+   "Nombre": "MATEO PONCE DE LEON",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "62631",
+   "Nombre": "JOAQUIN ARMANDO PIRIZ",
+   "camiseta": "52",
+   "Capitan": ""
+  },
+  {
+   "carne": "62637",
+   "Nombre": "AGUSTIN GAVEL",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "55355",
+   "Nombre": "FACUNDO BELTRAN",
+   "camiseta": "57",
+   "Capitan": ""
+  },
+  {
+   "carne": "62952",
+   "Nombre": "JUAN PEDRO ANGENSCHEIDT",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "56606",
+   "Nombre": "MATIAS GONZALEZ",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "55191",
+   "Nombre": "FEDERICO SAINTAGNE",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "55187",
+   "Nombre": "IGNACIO ANDRES ALVAREZ",
+   "camiseta": "89",
+   "Capitan": ""
+  },
+  {
+   "carne": "56156",
+   "Nombre": "FRANCO SANTIAGO BOTTINI",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "56201",
+   "Nombre": "MATEO BONFIGLIO",
+   "camiseta": "77",
+   "Capitan": ""
+  },
+  {
+   "carne": "56841",
+   "Nombre": "FELIPE NICOLAS LOPEZ",
+   "camiseta": "97",
+   "Capitan": "(C)"
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "52997",
+   "Jug_Sale": "FELIX MARTIN ALVAREZ",
+   "CarneEntra": "55065",
+   "Jug_Entra": "FELIPE SONEIRA",
+   "camiseta": "88",
+   "minutos": "52"
+  },
+  {
+   "CarneSale": "52677",
+   "Jug_Sale": "JUAN MARTIN CANAN",
+   "CarneEntra": "55097",
+   "Jug_Entra": "ALFONSO FERNANDEZ",
+   "camiseta": "20",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "57168",
+   "Jug_Sale": "PEDRO ROMERO",
+   "CarneEntra": "62204",
+   "Jug_Entra": "JUAN MARTIN GALINDEZ",
+   "camiseta": "7",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "59187",
+   "Jug_Sale": "FACUNDO FERNANDEZ",
+   "CarneEntra": "62191",
+   "Jug_Entra": "NICOLAS PIRIZ",
+   "camiseta": "93",
+   "minutos": "80"
+  },
+  {
+   "CarneSale": "55093",
+   "Jug_Sale": "TIMOTEO MORELLI",
+   "CarneEntra": "55081",
+   "Jug_Entra": "GUILLERMO DI BELLO",
+   "camiseta": "80",
+   "minutos": "80"
+  },
+  {
+   "CarneSale": "62361",
+   "Jug_Sale": "FACUNDO GONZALEZ",
+   "CarneEntra": "57173",
+   "Jug_Entra": "ALFONSO FLEURQUIN",
+   "camiseta": "98",
+   "minutos": "90"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "56841",
+   "Jug_Sale": "FELIPE NICOLAS LOPEZ",
+   "CarneEntra": "54996",
+   "Jug_Entra": "AGUSTIN VOLKER RESTANO",
+   "camiseta": "96",
+   "minutos": "56"
+  },
+  {
+   "CarneSale": "62952",
+   "Jug_Sale": "JUAN PEDRO ANGENSCHEIDT",
+   "CarneEntra": "59473",
+   "Jug_Entra": "SANTIAGO OUTERELO",
+   "camiseta": "88",
+   "minutos": "66"
+  },
+  {
+   "CarneSale": "56201",
+   "Jug_Sale": "MATEO BONFIGLIO",
+   "CarneEntra": "58855",
+   "Jug_Entra": "JOAQUIN MARTINEZ",
+   "camiseta": "33",
+   "minutos": "66"
+  },
+  {
+   "CarneSale": "56156",
+   "Jug_Sale": "FRANCO SANTIAGO BOTTINI",
+   "CarneEntra": "56108",
+   "Jug_Entra": "IGNACIO CACHON",
+   "camiseta": "87",
+   "minutos": "71"
+  },
+  {
+   "CarneSale": "55191",
+   "Jug_Sale": "FEDERICO SAINTAGNE",
+   "CarneEntra": "62940",
+   "Jug_Entra": "JOAQUIN ORGOROSO",
+   "camiseta": "73",
+   "minutos": "80"
+  },
+  {
+   "CarneSale": "55355",
+   "Jug_Sale": "FACUNDO BELTRAN",
+   "CarneEntra": "56841",
+   "Jug_Entra": "FELIPE NICOLAS LOPEZ",
+   "camiseta": "97",
+   "minutos": "85"
+  },
+  {
+   "CarneSale": "56606",
+   "Jug_Sale": "MATIAS GONZALEZ",
+   "CarneEntra": "63461",
+   "Jug_Entra": "GUILLERMO SPILLER",
+   "camiseta": "56",
+   "minutos": "85"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "55097",
+   "Nombre": "ALFONSO FERNANDEZ",
+   "minutos": "63",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [],
+ "expulsadosL": [],
+ "expulsadosV": [
+  {
+   "Nombre": "JOAQUIN ARMANDO PIRIZ",
+   "observaciones": ""
+  }
+ ]
+}

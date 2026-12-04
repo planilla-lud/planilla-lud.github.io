@@ -1,0 +1,269 @@
+{
+ "id": "104120",
+ "categoria": "mas40-cc",
+ "serie": "CC404",
+ "fecha": 1,
+ "fechaHora": "2026-11-27 20:00:00",
+ "cancha": "COMPLEJO LAS CASUARINAS",
+ "local": "OLD CHRISTIANS CLUB",
+ "visitante": "ESPARTA UNIVERSITARIO",
+ "gl": 2,
+ "gv": 0,
+ "detalle": {
+  "nro_partido": "3",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "MÁS 40 MASCULINO",
+  "rueda": "1",
+  "Divisional": "COPA DE CAMP. MAS40 4tos",
+  "Cancha": "COMPLEJO LAS CASUARINAS",
+  "Fecha_Inicio": "2026-11-27 22:00:00",
+  "Fecha_fin": "2026-11-27 22:00:00",
+  "Locatario": "OLD CHRISTIANS CLUB",
+  "goles_locatario": "2",
+  "puntos_locatario": "3",
+  "Visitante": "ESPARTA UNIVERSITARIO",
+  "goles_visitante": "0",
+  "puntos_visitante": "0",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "16062",
+   "Nombre": "JUAN MARTIN GONNET",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "21797",
+   "Nombre": "JUAN IGNACIO LUSSICH",
+   "camiseta": "31",
+   "Capitan": ""
+  },
+  {
+   "carne": "43379",
+   "Nombre": "FEDERICO RODOLFO MENDEZ",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "15491",
+   "Nombre": "ALBERTO CARRACEDO",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "20807",
+   "Nombre": "AGUSTIN MANUEL RACHETTI",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "57117",
+   "Nombre": "LUIS PEDRO GARCIA",
+   "camiseta": "26",
+   "Capitan": ""
+  },
+  {
+   "carne": "22202",
+   "Nombre": "GERARDO GARCIA PINTOS",
+   "camiseta": "5",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "24441",
+   "Nombre": "NICOLAS GARCIA PINTOS",
+   "camiseta": "88",
+   "Capitan": ""
+  },
+  {
+   "carne": "18059",
+   "Nombre": "FEDERICO GREGORIO YOFFE",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "16336",
+   "Nombre": "DIEGO SEBASTIAN SUAREZ",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "18570",
+   "Nombre": "SANTIAGO DE VITTA",
+   "camiseta": "28",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "23421",
+   "Nombre": "WALTER DANIEL BORIO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "21963",
+   "Nombre": "GERMAN ALEJANDRO RARIZ",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "15676",
+   "Nombre": "PABLO JAVIER REBOLLO",
+   "camiseta": "11",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "59922",
+   "Nombre": "PABLO ANDRES FILIPPINI",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "24476",
+   "Nombre": "ANDRES MARIO ICHAZO",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "20066",
+   "Nombre": "DIEGO RAFAEL RIOS",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "67253",
+   "Nombre": "ANDRES SEBASTIAN MANEIRO",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "24641",
+   "Nombre": "FERNANDO CARLOS GAMARRA",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "27186",
+   "Nombre": "PABLO ESTEBAN FAGUNDEZ",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "38910",
+   "Nombre": "ROBERTO MIGUEL VILLAGRA",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "17149",
+   "Nombre": "CARLOS JAVIER SOUZA",
+   "camiseta": "9",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "43379",
+   "Jug_Sale": "FEDERICO RODOLFO MENDEZ",
+   "CarneEntra": "14507",
+   "Jug_Entra": "JOSE MARIA OBES",
+   "camiseta": "15",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "14507",
+   "Jug_Sale": "JOSE MARIA OBES",
+   "CarneEntra": "21636",
+   "Jug_Entra": "NICOLAS HENDERSON",
+   "camiseta": "9",
+   "minutos": "57"
+  },
+  {
+   "CarneSale": "18059",
+   "Jug_Sale": "FEDERICO GREGORIO YOFFE",
+   "CarneEntra": "21006",
+   "Jug_Entra": "MAURO FERNANDO SORRENTINO",
+   "camiseta": "32",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "16336",
+   "Jug_Sale": "DIEGO SEBASTIAN SUAREZ",
+   "CarneEntra": "49431",
+   "Jug_Entra": "JORGE JULIAN ZORITA",
+   "camiseta": "39",
+   "minutos": "73"
+  },
+  {
+   "CarneSale": "57117",
+   "Jug_Sale": "LUIS PEDRO GARCIA",
+   "CarneEntra": "16124",
+   "Jug_Entra": "JORGE ZAMBRA",
+   "camiseta": "81",
+   "minutos": "82"
+  },
+  {
+   "CarneSale": "16062",
+   "Jug_Sale": "JUAN MARTIN GONNET",
+   "CarneEntra": "18570",
+   "Jug_Entra": "SANTIAGO DE VITTA",
+   "camiseta": "30",
+   "minutos": "89"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "20066",
+   "Jug_Sale": "DIEGO RAFAEL RIOS",
+   "CarneEntra": "23704",
+   "Jug_Entra": "AGUSTIN DELLEPIANE",
+   "camiseta": "24",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "17149",
+   "Jug_Sale": "CARLOS JAVIER SOUZA",
+   "CarneEntra": "20876",
+   "Jug_Entra": "ALEJANDRO BALAZSI",
+   "camiseta": "15",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "59922",
+   "Jug_Sale": "PABLO ANDRES FILIPPINI",
+   "CarneEntra": "9767",
+   "Jug_Entra": "GUSTAVO ANIBAL LORDA",
+   "camiseta": "7",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "27186",
+   "Jug_Sale": "PABLO ESTEBAN FAGUNDEZ",
+   "CarneEntra": "38795",
+   "Jug_Entra": "FEDERICO BARBE",
+   "camiseta": "13",
+   "minutos": "70"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "18570",
+   "Nombre": "SANTIAGO DE VITTA",
+   "minutos": "66",
+   "EnContra": "0"
+  },
+  {
+   "carne": "24441",
+   "Nombre": "NICOLAS GARCIA PINTOS",
+   "minutos": "30",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

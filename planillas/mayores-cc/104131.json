@@ -1,0 +1,291 @@
+{
+ "id": "104131",
+ "categoria": "mayores-cc",
+ "serie": "THM4",
+ "fecha": 1,
+ "fechaHora": "2026-11-29 09:00:00",
+ "cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+ "local": "TENIS EL PINAR",
+ "visitante": "URUNDAY UNIVERSITARIO",
+ "gl": 3,
+ "gv": 0,
+ "detalle": {
+  "nro_partido": "12",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "MAYORES MASCULINO",
+  "rueda": "2",
+  "Divisional": "COPA DE CAMP. MAYORES 4to",
+  "Cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+  "Fecha_Inicio": "2026-11-29 11:00:00",
+  "Fecha_fin": "2026-11-29 11:00:00",
+  "Locatario": "TENIS EL PINAR",
+  "goles_locatario": "3",
+  "puntos_locatario": "3",
+  "Visitante": "URUNDAY UNIVERSITARIO",
+  "goles_visitante": "0",
+  "puntos_visitante": "0",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "46449",
+   "Nombre": "AGUSTIN LOMBARDO",
+   "camiseta": "99",
+   "Capitan": ""
+  },
+  {
+   "carne": "36994",
+   "Nombre": "AGUSTIN BAROFFIO",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "46828",
+   "Nombre": "CIPRIANO BAROFFIO",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "40761",
+   "Nombre": "MAXIMILIANO SIENRA",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "48796",
+   "Nombre": "MARTIN JAVIER DIAZ",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "38349",
+   "Nombre": "JUAN PABLO ECHEVERRIARZA",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "34528",
+   "Nombre": "JOAQUIN ANDRES AMOEDO",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "23904",
+   "Nombre": "GASTON ANDRES SUAREZ",
+   "camiseta": "8",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "51519",
+   "Nombre": "NICOLAS VOMERO",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "54830",
+   "Nombre": "GUILLERMO NIETO",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "45225",
+   "Nombre": "LAUTARO PEREZ",
+   "camiseta": "17",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "52399",
+   "Nombre": "FEDERICO JOAQUIN GARCIA",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "54532",
+   "Nombre": "MANUEL AGUSTIN DURE",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "36910",
+   "Nombre": "GERMAN CAYON",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "66692",
+   "Nombre": "FACUNDO MOLINA",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "54332",
+   "Nombre": "AGUSTIN PENELA",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "50454",
+   "Nombre": "RENZO LEMMO",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "62723",
+   "Nombre": "TOMAS GABRIEL ERRECARTT",
+   "camiseta": "27",
+   "Capitan": ""
+  },
+  {
+   "carne": "62165",
+   "Nombre": "JUAN IGNACIO AFFONSO",
+   "camiseta": "25",
+   "Capitan": ""
+  },
+  {
+   "carne": "66693",
+   "Nombre": "AGUSTIN LEMA",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "56470",
+   "Nombre": "BRUNO AGUSTIN FANTONI",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "36942",
+   "Nombre": "NICOLAS LOPEZ",
+   "camiseta": "9",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "48796",
+   "Jug_Sale": "MARTIN JAVIER DIAZ",
+   "CarneEntra": "34818",
+   "Jug_Entra": "JUAN MANUEL FRANZOSI",
+   "camiseta": "10",
+   "minutos": "61"
+  },
+  {
+   "CarneSale": "54830",
+   "Jug_Sale": "GUILLERMO NIETO",
+   "CarneEntra": "48870",
+   "Jug_Entra": "RENZO FORTI",
+   "camiseta": "30",
+   "minutos": "75"
+  },
+  {
+   "CarneSale": "45225",
+   "Jug_Sale": "LAUTARO PEREZ",
+   "CarneEntra": "46829",
+   "Jug_Entra": "FACUNDO LABARTHE",
+   "camiseta": "55",
+   "minutos": "75"
+  },
+  {
+   "CarneSale": "36994",
+   "Jug_Sale": "AGUSTIN BAROFFIO",
+   "CarneEntra": "54831",
+   "Jug_Entra": "JOAQUÌN GOLDARACENA",
+   "camiseta": "21",
+   "minutos": "93"
+  },
+  {
+   "CarneSale": "34528",
+   "Jug_Sale": "JOAQUIN ANDRES AMOEDO",
+   "CarneEntra": "39703",
+   "Jug_Entra": "GUILLERMO DANIEL TENCA",
+   "camiseta": "25",
+   "minutos": "93"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "36910",
+   "Jug_Sale": "GERMAN CAYON",
+   "CarneEntra": "52533",
+   "Jug_Entra": "GUZMAN FERNANDEZ",
+   "camiseta": "77",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "62165",
+   "Jug_Sale": "JUAN IGNACIO AFFONSO",
+   "CarneEntra": "46496",
+   "Jug_Entra": "RODRIGO AGUSTIN VEGA",
+   "camiseta": "20",
+   "minutos": "48"
+  },
+  {
+   "CarneSale": "62723",
+   "Jug_Sale": "TOMAS GABRIEL ERRECARTT",
+   "CarneEntra": "55417",
+   "Jug_Entra": "DIEGO HERNAN TABORDA",
+   "camiseta": "21",
+   "minutos": "58"
+  },
+  {
+   "CarneSale": "50454",
+   "Jug_Sale": "RENZO LEMMO",
+   "CarneEntra": "41114",
+   "Jug_Entra": "FACUNDO MEDEIROS",
+   "camiseta": "5",
+   "minutos": "66"
+  },
+  {
+   "CarneSale": "56470",
+   "Jug_Sale": "BRUNO AGUSTIN FANTONI",
+   "CarneEntra": "50071",
+   "Jug_Entra": "AGUSTIN SANTURIO",
+   "camiseta": "29",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "36942",
+   "Jug_Sale": "NICOLAS LOPEZ",
+   "CarneEntra": "58206",
+   "Jug_Entra": "TOMAS ARAGUSTO",
+   "camiseta": "92",
+   "minutos": "82"
+  },
+  {
+   "CarneSale": "66693",
+   "Jug_Sale": "AGUSTIN LEMA",
+   "CarneEntra": "54315",
+   "Jug_Entra": "JUAN ANDRES VILARIÑO",
+   "camiseta": "14",
+   "minutos": "82"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "36994",
+   "Nombre": "AGUSTIN BAROFFIO",
+   "minutos": "2",
+   "EnContra": "0"
+  },
+  {
+   "carne": "46828",
+   "Nombre": "CIPRIANO BAROFFIO",
+   "minutos": "44",
+   "EnContra": "0"
+  },
+  {
+   "carne": "51519",
+   "Nombre": "NICOLAS VOMERO",
+   "minutos": "22",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

@@ -1,0 +1,296 @@
+{
+ "id": "104079",
+ "categoria": "reserva-cc",
+ "serie": "THR8",
+ "fecha": 1,
+ "fechaHora": "2026-11-24 20:00:00",
+ "cancha": "COMPLEJO LAS CASUARINAS",
+ "local": "CENTRO CRISTOBAL COLON",
+ "visitante": "OLD CHRISTIANS AZUL",
+ "gl": 1,
+ "gv": 4,
+ "detalle": {
+  "nro_partido": "1",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "RESERVA MASCULINO",
+  "rueda": "1",
+  "Divisional": "COPA DE CAMP. RESERVA 8vs",
+  "Cancha": "COMPLEJO LAS CASUARINAS",
+  "Fecha_Inicio": "2026-11-24 22:00:00",
+  "Fecha_fin": "2026-11-24 22:00:00",
+  "Locatario": "CENTRO CRISTOBAL COLON",
+  "goles_locatario": "1",
+  "puntos_locatario": "0",
+  "Visitante": "OLD CHRISTIANS AZUL",
+  "goles_visitante": "4",
+  "puntos_visitante": "3",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "64261",
+   "Nombre": "SANTIAGO HERRERA",
+   "camiseta": "26",
+   "Capitan": ""
+  },
+  {
+   "carne": "55027",
+   "Nombre": "FERNANDO RIQUEL",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "52342",
+   "Nombre": "SANTIAGO MICHELINI",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "62352",
+   "Nombre": "SANTIAGO RICCONE",
+   "camiseta": "51",
+   "Capitan": ""
+  },
+  {
+   "carne": "62131",
+   "Nombre": "GONZALO RICCONE",
+   "camiseta": "41",
+   "Capitan": ""
+  },
+  {
+   "carne": "63850",
+   "Nombre": "FACUNDO NAHUEL VIDAL",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "59792",
+   "Nombre": "MATEO ARMANDO OLIVERA",
+   "camiseta": "88",
+   "Capitan": ""
+  },
+  {
+   "carne": "55648",
+   "Nombre": "DIEGO MONTERO",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "67324",
+   "Nombre": "FRANCO VALIENTE",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "50423",
+   "Nombre": "MARTIN GARCIA",
+   "camiseta": "24",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "50976",
+   "Nombre": "NICOLAS EZEQUIEL GUTIERREZ",
+   "camiseta": "8",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "55226",
+   "Nombre": "ALFONSO DEL CASTILLO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "39425",
+   "Nombre": "SANTIAGO MARAFFI",
+   "camiseta": "31",
+   "Capitan": ""
+  },
+  {
+   "carne": "37171",
+   "Nombre": "MATEO DIEGO BLENGIO",
+   "camiseta": "18",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "52606",
+   "Nombre": "JUAN DIEGO CALABUIG",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "46346",
+   "Nombre": "FELIPE BARRERE",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "35068",
+   "Nombre": "MATEO DI LORENZO",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "42263",
+   "Nombre": "JUAN MARTIN ROMANIELLO",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "32400",
+   "Nombre": "MATIAS DANIEL RIOS",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "63476",
+   "Nombre": "BAUTISTA MARIANO RODRIGUEZ ALEMPARTE",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "51886",
+   "Nombre": "LUCAS ALONSO",
+   "camiseta": "40",
+   "Capitan": ""
+  },
+  {
+   "carne": "37187",
+   "Nombre": "GUILLERMO DEAL",
+   "camiseta": "11",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "63850",
+   "Jug_Sale": "FACUNDO NAHUEL VIDAL",
+   "CarneEntra": "45350",
+   "Jug_Entra": "BRUNO GASTON DIAZ",
+   "camiseta": "44",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "52342",
+   "Jug_Sale": "SANTIAGO MICHELINI",
+   "CarneEntra": "61897",
+   "Jug_Entra": "MATIAS MARCELO VERO",
+   "camiseta": "18",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "50976",
+   "Jug_Sale": "NICOLAS EZEQUIEL GUTIERREZ",
+   "CarneEntra": "50424",
+   "Jug_Entra": "AGUSTIN CLARO",
+   "camiseta": "20",
+   "minutos": "75"
+  },
+  {
+   "CarneSale": "67324",
+   "Jug_Sale": "FRANCO VALIENTE",
+   "CarneEntra": "63517",
+   "Jug_Entra": "FELIPE FERREIRA",
+   "camiseta": "99",
+   "minutos": "85"
+  },
+  {
+   "CarneSale": "55027",
+   "Jug_Sale": "FERNANDO RIQUEL",
+   "CarneEntra": "61602",
+   "Jug_Entra": "JOAQUIN FERNANDEZ",
+   "camiseta": "66",
+   "minutos": "85"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "39425",
+   "Jug_Sale": "SANTIAGO MARAFFI",
+   "CarneEntra": "52697",
+   "Jug_Entra": "JOAQUIN DAVID LEAO",
+   "camiseta": "48",
+   "minutos": "62"
+  },
+  {
+   "CarneSale": "42263",
+   "Jug_Sale": "JUAN MARTIN ROMANIELLO",
+   "CarneEntra": "63805",
+   "Jug_Entra": "FRANCISCO GOMARA",
+   "camiseta": "25",
+   "minutos": "57"
+  },
+  {
+   "CarneSale": "63476",
+   "Jug_Sale": "BAUTISTA MARIANO RODRIGUEZ ALEMPARTE",
+   "CarneEntra": "52688",
+   "Jug_Entra": "FRANCO RAUL CORREA",
+   "camiseta": "22",
+   "minutos": "57"
+  },
+  {
+   "CarneSale": "51886",
+   "Jug_Sale": "LUCAS ALONSO",
+   "CarneEntra": "54053",
+   "Jug_Entra": "FRANCO BUYSAN",
+   "camiseta": "2",
+   "minutos": "57"
+  },
+  {
+   "CarneSale": "37187",
+   "Jug_Sale": "GUILLERMO DEAL",
+   "CarneEntra": "53219",
+   "Jug_Entra": "JOAQUIN LARRAECHA",
+   "camiseta": "12",
+   "minutos": "75"
+  },
+  {
+   "CarneSale": "52606",
+   "Jug_Sale": "JUAN DIEGO CALABUIG",
+   "CarneEntra": "41003",
+   "Jug_Entra": "FEDERICO BARRIOS",
+   "camiseta": "27",
+   "minutos": "75"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "62352",
+   "Nombre": "SANTIAGO RICCONE",
+   "minutos": "76",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "35068",
+   "Nombre": "MATEO DI LORENZO",
+   "minutos": "33",
+   "EnContra": "1"
+  },
+  {
+   "carne": "37187",
+   "Nombre": "GUILLERMO DEAL",
+   "minutos": "34",
+   "EnContra": "1"
+  },
+  {
+   "carne": "37187",
+   "Nombre": "GUILLERMO DEAL",
+   "minutos": "48",
+   "EnContra": "1"
+  },
+  {
+   "carne": "51886",
+   "Nombre": "LUCAS ALONSO",
+   "minutos": "18",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}
