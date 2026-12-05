@@ -669,9 +669,9 @@ th[aria-sort]{color:var(--accent)}
 .br-b{flex:1;display:flex;flex-direction:column;justify-content:space-around;gap:12px}
 .br-m{display:block;border:1px solid var(--line);border-radius:var(--r-sm);overflow:hidden;color:var(--fg);text-decoration:none}
 .br-m:hover{border-color:var(--line-strong);text-decoration:none}
-.br-m small{display:block;padding:5px 12px;font-size:.72rem;color:var(--muted);border-top:1px solid var(--line)}
+.br-m small{display:block;height:28px;line-height:28px;box-sizing:border-box;padding:0 12px;font-size:.72rem;color:var(--muted);border-top:1px solid var(--line)}
 .br-m.vac{opacity:.5}
-.br-t{display:flex;align-items:center;gap:8px;padding:9px 12px;color:var(--muted)}
+.br-t{display:flex;align-items:center;gap:8px;padding:0 12px;height:50px;box-sizing:border-box;color:var(--muted)}
 .br-t+.br-t{border-top:1px solid var(--line)}
 .br-t .n{flex:1;min-width:0;font-size:.9rem;line-height:1.2;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
 .br-t b{font-family:var(--font-score);font-size:1.1rem}
@@ -2075,6 +2075,8 @@ function vSinCargar(d) {
 // equipos y el resultado; el que avanzó va en negrita. Las rondas se ordenan para que cada partido quede al lado
 // del que sale de sus dos cruces anteriores. Los que faltan jugar aparecen sin resultado, con el día.
 const RONDAS = ['Octavos de final', 'Cuartos de final', 'Semifinales', 'Final'];
+// La Liga a veces escribe el mismo equipo distinto de una ronda a otra (por ejemplo "Tenis El Pinar Sub22").
+const nombreLlave = e => String(e || '').toLowerCase().replace(/\s+sub\s*\d+$/, '').trim();
 function vLlave(d, cat) {
   const pendientes = [...Object.values(d.previas || {}), ...(d.siguientes || []), ...(d.sinResultado || []).map(f => ({ ...f, sin: true }))];
   const rondas = RONDAS.map(r => {
@@ -2090,16 +2092,21 @@ function vLlave(d, cat) {
   });
   const primera = rondas.findIndex(x => x.items.length);
   if (primera < 0) return `<div class="page-h"><h2>Llave</h2></div><div class="empty">Todavía no hay partidos de la ${esc(DIVS[cat].nombre)}.</div>`;
-  // Quién avanzó de cada partido: el que aparece en la ronda siguiente o, si todavía no hay, el que ganó.
-  for (let i = rondas.length - 2; i >= primera; i--) for (const m of rondas[i].items) {
-    const sig = rondas[i + 1].items;
-    m.pasa = [m.l, m.v].find(e => sig.some(x => x.l === e || x.v === e)) || (m.gl == null || m.gl === m.gv ? null : m.gl > m.gv ? m.l : m.v);
-    m.sig = sig.findIndex(x => x.l === m.pasa || x.v === m.pasa);
-  }
+  // De atrás para adelante: primero se define quién avanzó de cada partido (el que aparece en la ronda siguiente o,
+  // si todavía no hay, el que ganó) y se lo ordena según el lugar que ya tiene su partido en la ronda siguiente,
+  // así cada cruce queda junto al que sale de sus dos partidos anteriores.
   const ult = rondas[rondas.length - 1].items[0];
   if (ult) ult.pasa = ult.gl == null || ult.gl === ult.gv ? null : ult.gl > ult.gv ? ult.l : ult.v;
-  // Orden dentro de cada ronda, de atrás para adelante: por el partido de la ronda siguiente al que van.
-  for (let i = rondas.length - 2; i >= primera; i--) rondas[i].items.sort((a, b) => (a.sig < 0 ? 99 : a.sig) - (b.sig < 0 ? 99 : b.sig));
+  for (let i = rondas.length - 2; i >= primera; i--) {
+    const sig = rondas[i + 1].items;
+    const mismo = (a, b) => nombreLlave(a) === nombreLlave(b);
+    for (const m of rondas[i].items) {
+      m.pasa = [m.l, m.v].find(e => sig.some(x => mismo(x.l, e) || mismo(x.v, e))) || (m.gl == null || m.gl === m.gv ? null : m.gl > m.gv ? m.l : m.v);
+      m.sig = sig.findIndex(x => mismo(x.l, m.pasa) || mismo(x.v, m.pasa));
+    }
+    // Sin ronda siguiente todavía (sig -1) se conserva el orden por fecha, al final.
+    rondas[i].items.sort((a, b) => (a.sig < 0 ? 99 : a.sig) - (b.sig < 0 ? 99 : b.sig));
+  }
   // Rondas que todavía no tienen partidos: un casillero "a definir" por cada dos de la anterior.
   for (let i = primera + 1; i < rondas.length; i++) if (!rondas[i].items.length) rondas[i].vacios = Math.max(1, Math.ceil(rondas[i - 1].items.length / 2 || rondas[i - 1].vacios / 2));
   const fila = (eq, g, pasa) => `<div class="br-t${pasa ? ' w' : ''}">${crest(eq)}<span class="n">${esc(eq)}</span><b>${g == null ? '' : g}</b></div>`;
