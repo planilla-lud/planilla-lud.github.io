@@ -1,0 +1,294 @@
+{
+ "id": "104210",
+ "categoria": "presenior-cc",
+ "serie": "THPS8",
+ "fecha": 1,
+ "fechaHora": "2026-12-03 22:00:00",
+ "cancha": "COMPLEJO LAS CASUARINAS",
+ "local": "OLD BRENDANS CLUB",
+ "visitante": "OLD BOYS CLUB",
+ "gl": 0,
+ "gv": 2,
+ "detalle": {
+  "nro_partido": "6",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "PRE-SENIOR MASCULINO",
+  "rueda": "1",
+  "Divisional": "COPA DE CAMP. PRESENIOR8v",
+  "Cancha": "COMPLEJO LAS CASUARINAS",
+  "Fecha_Inicio": "2026-12-03 23:50:00",
+  "Fecha_fin": "2026-12-03 23:50:00",
+  "Locatario": "OLD BRENDANS CLUB",
+  "goles_locatario": "0",
+  "puntos_locatario": "0",
+  "Visitante": "OLD BOYS CLUB",
+  "goles_visitante": "2",
+  "puntos_visitante": "3",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "21036",
+   "Nombre": "JUAN AGUSTIN MURIAS",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "28389",
+   "Nombre": "DIEGO FRANCO",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "20251",
+   "Nombre": "PABLO HERRERA",
+   "camiseta": "37",
+   "Capitan": ""
+  },
+  {
+   "carne": "38649",
+   "Nombre": "ADRIAN RIBERO",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "34281",
+   "Nombre": "MIGUEL PITETTA",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "63840",
+   "Nombre": "EMILIO NICOLAS CAMEJO",
+   "camiseta": "45",
+   "Capitan": ""
+  },
+  {
+   "carne": "24874",
+   "Nombre": "MARCELO ADRIAN CAMMARANO",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "33907",
+   "Nombre": "JOAQUIN CICATIELLO",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "20392",
+   "Nombre": "SEBASTIAN MOREIRA",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "25908",
+   "Nombre": "JUAN MANUEL LAZBAL",
+   "camiseta": "32",
+   "Capitan": ""
+  },
+  {
+   "carne": "37740",
+   "Nombre": "GONZALO RAMALLO",
+   "camiseta": "13",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "22548",
+   "Nombre": "FRANCISCO MARIA BOSCH",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "33900",
+   "Nombre": "SANTIAGO ARANCIBIA",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "26390",
+   "Nombre": "ROBERTO MATIAS GIMENEZ",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "26389",
+   "Nombre": "MARTIN JOSE DONAGARAY",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "26591",
+   "Nombre": "FELIPE DE SANTIAGO",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "49522",
+   "Nombre": "MATEO PEREIRA",
+   "camiseta": "94",
+   "Capitan": ""
+  },
+  {
+   "carne": "32038",
+   "Nombre": "LUCAS MARIA GARCIA",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "36432",
+   "Nombre": "ALBERTO FELIZ INCIARTE",
+   "camiseta": "23",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "31088",
+   "Nombre": "ELBIO MARIA FERNANDEZ",
+   "camiseta": "32",
+   "Capitan": ""
+  },
+  {
+   "carne": "26972",
+   "Nombre": "JUAN MANUEL MUSETTI",
+   "camiseta": "99",
+   "Capitan": ""
+  },
+  {
+   "carne": "29955",
+   "Nombre": "NICOLAS CASAROTTI",
+   "camiseta": "9",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "38649",
+   "Jug_Sale": "ADRIAN RIBERO",
+   "CarneEntra": "36517",
+   "Jug_Entra": "MANUEL MATIAS GONZALEZ",
+   "camiseta": "31",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "37740",
+   "Jug_Sale": "GONZALO RAMALLO",
+   "CarneEntra": "39879",
+   "Jug_Entra": "IGNACIO ADINOLFI",
+   "camiseta": "41",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "33907",
+   "Jug_Sale": "JOAQUIN CICATIELLO",
+   "CarneEntra": "41985",
+   "Jug_Entra": "PABLO ANDRES GINARD",
+   "camiseta": "2",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "20251",
+   "Jug_Sale": "PABLO HERRERA",
+   "CarneEntra": "34982",
+   "Jug_Entra": "GUILLERMO BURGOS",
+   "camiseta": "9",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "63840",
+   "Jug_Sale": "EMILIO NICOLAS CAMEJO",
+   "CarneEntra": "34841",
+   "Jug_Entra": "GONZALO FEDERICO ROSSO",
+   "camiseta": "73",
+   "minutos": "75"
+  },
+  {
+   "CarneSale": "34281",
+   "Jug_Sale": "MIGUEL PITETTA",
+   "CarneEntra": "34841",
+   "Jug_Entra": "GONZALO FEDERICO ROSSO",
+   "camiseta": "77",
+   "minutos": "81"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "31088",
+   "Jug_Sale": "ELBIO MARIA FERNANDEZ",
+   "CarneEntra": "27541",
+   "Jug_Entra": "GERMAN JOSE ALBANELL",
+   "camiseta": "13",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "29955",
+   "Jug_Sale": "NICOLAS CASAROTTI",
+   "CarneEntra": "28182",
+   "Jug_Entra": "ALFREDO AROCENA",
+   "camiseta": "31",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "49522",
+   "Jug_Sale": "MATEO PEREIRA",
+   "CarneEntra": "26395",
+   "Jug_Entra": "SANTIAGO JOSE DE HAEDO",
+   "camiseta": "5",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "26972",
+   "Jug_Sale": "JUAN MANUEL MUSETTI",
+   "CarneEntra": "29696",
+   "Jug_Entra": "FRANCISCO LOPEZ",
+   "camiseta": "92",
+   "minutos": "58"
+  },
+  {
+   "CarneSale": "32038",
+   "Jug_Sale": "LUCAS MARIA GARCIA",
+   "CarneEntra": "25060",
+   "Jug_Entra": "NICOLAS RUEDA",
+   "camiseta": "8",
+   "minutos": "58"
+  },
+  {
+   "CarneSale": "33900",
+   "Jug_Sale": "SANTIAGO ARANCIBIA",
+   "CarneEntra": "29672",
+   "Jug_Entra": "JUAN MARIA OREGGIA",
+   "camiseta": "16",
+   "minutos": "73"
+  }
+ ],
+ "golesL": [],
+ "golesV": [
+  {
+   "carne": "26972",
+   "Nombre": "JUAN MANUEL MUSETTI",
+   "minutos": "5",
+   "EnContra": "1"
+  },
+  {
+   "carne": "26972",
+   "Nombre": "JUAN MANUEL MUSETTI",
+   "minutos": "48",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [
+  {
+   "Nombre": "ADRIAN RIBERO",
+   "observaciones": ""
+  },
+  {
+   "Nombre": "JUAN MANUEL LAZBAL",
+   "observaciones": ""
+  }
+ ],
+ "expulsadosV": []
+}

@@ -1,0 +1,346 @@
+{
+ "id": "104206",
+ "categoria": "sub16",
+ "serie": "16O",
+ "fecha": 6,
+ "fechaHora": "2026-12-03 19:00:00",
+ "cancha": "ST. BRENDANS",
+ "local": "OLD BRENDANS CLUB",
+ "visitante": "DLS CLUB",
+ "gl": 2,
+ "gv": 2,
+ "detalle": {
+  "nro_partido": "304",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB 16 ",
+  "categoria": "SUB 16 MASCULINO",
+  "rueda": "3",
+  "Divisional": "SUB16 ORO",
+  "Cancha": "ST. BRENDANS",
+  "Fecha_Inicio": "2026-12-03 20:40:00",
+  "Fecha_fin": "2026-12-03 20:40:00",
+  "Locatario": "OLD BRENDANS CLUB",
+  "goles_locatario": "2",
+  "puntos_locatario": "1",
+  "Visitante": "DLS CLUB",
+  "goles_visitante": "2",
+  "puntos_visitante": "1",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "61804",
+   "Nombre": "JUAN MANUEL ZAMBRANO",
+   "camiseta": "1",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "59200",
+   "Nombre": "MATEO BIDEGAIN",
+   "camiseta": "75",
+   "Capitan": ""
+  },
+  {
+   "carne": "61805",
+   "Nombre": "FEDERICO REYES",
+   "camiseta": "25",
+   "Capitan": ""
+  },
+  {
+   "carne": "62510",
+   "Nombre": "LORENZO AUGUSTO BLANDI",
+   "camiseta": "38",
+   "Capitan": ""
+  },
+  {
+   "carne": "61809",
+   "Nombre": "MAXIMO ITURBURU",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "68904",
+   "Nombre": "JUAN VICENTE NOGUES",
+   "camiseta": "88",
+   "Capitan": ""
+  },
+  {
+   "carne": "61806",
+   "Nombre": "FELIPE MACHADO",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "61807",
+   "Nombre": "JUAN JOSE LASTRETO",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "61596",
+   "Nombre": "AGUSTIN BOZZOLO",
+   "camiseta": "99",
+   "Capitan": ""
+  },
+  {
+   "carne": "67761",
+   "Nombre": "BRUNO TELLERIA",
+   "camiseta": "26",
+   "Capitan": ""
+  },
+  {
+   "carne": "68484",
+   "Nombre": "LORENZO TRUCCO",
+   "camiseta": "16",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "64054",
+   "Nombre": "SALVADOR MANUEL LAGOA",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "67869",
+   "Nombre": "AGUSTIN IGNACIO BALAIS",
+   "camiseta": "44",
+   "Capitan": ""
+  },
+  {
+   "carne": "66730",
+   "Nombre": "MATIAS CATTINI",
+   "camiseta": "2",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "67081",
+   "Nombre": "LAUTARO CARLIS",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "61698",
+   "Nombre": "BENJAMIN MOREIRA",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "66007",
+   "Nombre": "MARCELO ALESSANDRO CEPELLINI",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "67087",
+   "Nombre": "FELIPE PARDO",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "67873",
+   "Nombre": "FIDEL ERNESTO REVELLO",
+   "camiseta": "43",
+   "Capitan": ""
+  },
+  {
+   "carne": "60291",
+   "Nombre": "FACUNDO CARREÑO",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "66728",
+   "Nombre": "GABRIEL SORIANO",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "67079",
+   "Nombre": "THIAGO MELGAREJO",
+   "camiseta": "9",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "62510",
+   "Jug_Sale": "LORENZO AUGUSTO BLANDI",
+   "CarneEntra": "61808",
+   "Jug_Entra": "LORENZO PAKCIARZ",
+   "camiseta": "13",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "68484",
+   "Jug_Sale": "LORENZO TRUCCO",
+   "CarneEntra": "62499",
+   "Jug_Entra": "BENITO BAQUERO",
+   "camiseta": "27",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "59200",
+   "Jug_Sale": "MATEO BIDEGAIN",
+   "CarneEntra": "68484",
+   "Jug_Entra": "LORENZO TRUCCO",
+   "camiseta": "16",
+   "minutos": "55"
+  },
+  {
+   "CarneSale": "61807",
+   "Jug_Sale": "JUAN JOSE LASTRETO",
+   "CarneEntra": "62510",
+   "Jug_Entra": "LORENZO AUGUSTO BLANDI",
+   "camiseta": "38",
+   "minutos": "67"
+  },
+  {
+   "CarneSale": "61596",
+   "Jug_Sale": "AGUSTIN BOZZOLO",
+   "CarneEntra": "59200",
+   "Jug_Entra": "MATEO BIDEGAIN",
+   "camiseta": "75",
+   "minutos": "67"
+  },
+  {
+   "CarneSale": "61809",
+   "Jug_Sale": "MAXIMO ITURBURU",
+   "CarneEntra": "61596",
+   "Jug_Entra": "AGUSTIN BOZZOLO",
+   "camiseta": "99",
+   "minutos": "45"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "67869",
+   "Jug_Sale": "AGUSTIN IGNACIO BALAIS",
+   "CarneEntra": "60704",
+   "Jug_Entra": "ALAN GABRIEL CHAPARRO",
+   "camiseta": "27",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "67081",
+   "Jug_Sale": "LAUTARO CARLIS",
+   "CarneEntra": "61702",
+   "Jug_Entra": "FRANCO MENDOZA",
+   "camiseta": "11",
+   "minutos": "48"
+  },
+  {
+   "CarneSale": "66007",
+   "Jug_Sale": "MARCELO ALESSANDRO CEPELLINI",
+   "CarneEntra": "68734",
+   "Jug_Entra": "FABIO LEONARDO DE ARMAS",
+   "camiseta": "40",
+   "minutos": "48"
+  },
+  {
+   "CarneSale": "67087",
+   "Jug_Sale": "FELIPE PARDO",
+   "CarneEntra": "61700",
+   "Jug_Entra": "MATIAS GONZALEZ",
+   "camiseta": "21",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "60291",
+   "Jug_Sale": "FACUNDO CARREÑO",
+   "CarneEntra": "60631",
+   "Jug_Entra": "EMILIANO PEREZ",
+   "camiseta": "7",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "66728",
+   "Jug_Sale": "GABRIEL SORIANO",
+   "CarneEntra": "61695",
+   "Jug_Entra": "BRUNO GABRIEL PAZO",
+   "camiseta": "20",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "64054",
+   "Jug_Sale": "SALVADOR MANUEL LAGOA",
+   "CarneEntra": "65473",
+   "Jug_Entra": "FACUNDO RODRIGUEZ",
+   "camiseta": "24",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "67869",
+   "Jug_Sale": "AGUSTIN IGNACIO BALAIS",
+   "CarneEntra": "61947",
+   "Jug_Entra": "TIZIANO GAMBAROTTA",
+   "camiseta": "18",
+   "minutos": "50"
+  },
+  {
+   "CarneSale": "66730",
+   "Jug_Sale": "MATIAS CATTINI",
+   "CarneEntra": "64058",
+   "Jug_Entra": "EMILIANO ANTELO",
+   "camiseta": "4",
+   "minutos": "50"
+  },
+  {
+   "CarneSale": "67873",
+   "Jug_Sale": "FIDEL ERNESTO REVELLO",
+   "CarneEntra": "61699",
+   "Jug_Entra": "MATIAS DELGADO",
+   "camiseta": "10",
+   "minutos": "50"
+  },
+  {
+   "CarneSale": "67079",
+   "Jug_Sale": "THIAGO MELGAREJO",
+   "CarneEntra": "64294",
+   "Jug_Entra": "BENJAMIN ALVARO VILA",
+   "camiseta": "11",
+   "minutos": "55"
+  },
+  {
+   "CarneSale": "67081",
+   "Jug_Sale": "LAUTARO CARLIS",
+   "CarneEntra": "68465",
+   "Jug_Entra": "RENZO VALENTINO PORRO",
+   "camiseta": "12",
+   "minutos": "45"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "61804",
+   "Nombre": "JUAN MANUEL ZAMBRANO",
+   "minutos": "83",
+   "EnContra": "0"
+  },
+  {
+   "carne": "67761",
+   "Nombre": "BRUNO TELLERIA",
+   "minutos": "5",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "64294",
+   "Nombre": "BENJAMIN ALVARO VILA",
+   "minutos": "79",
+   "EnContra": "1"
+  },
+  {
+   "carne": "67079",
+   "Nombre": "THIAGO MELGAREJO",
+   "minutos": "2",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

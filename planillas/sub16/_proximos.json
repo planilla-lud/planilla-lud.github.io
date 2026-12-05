@@ -7,32 +7,11 @@
   "visitante": "COLEGIO SANTA ELENA"
  },
  {
-  "serie": "16O",
-  "fechaHora": "2026-12-03 19:00:00",
-  "cancha": "ST. BRENDANS",
-  "local": "OLD BRENDANS CLUB",
-  "visitante": "DLS CLUB"
- },
- {
-  "serie": "16O",
-  "fechaHora": "2026-12-04 19:00:00",
-  "cancha": "OLD CHRISTIANS CLUB",
-  "local": "UNIVERSITARIO VERONES",
-  "visitante": "OLD CHRISTIANS CLUB"
- },
- {
   "serie": "16F",
   "fechaHora": "2026-12-04 19:00:00",
   "cancha": "COMPLEJO LOS NOGALES",
   "local": "ACADEMIA FRM",
   "visitante": "LA BLANQUEADA"
- },
- {
-  "serie": "16P",
-  "fechaHora": "2026-12-04 21:00:00",
-  "cancha": "PICHINCHA",
-  "local": "LA ESCALINATA",
-  "visitante": "TACUAREMBO UNIVERSITARIO"
  },
  {
   "serie": "16O",
