@@ -1,22 +1,4 @@
 {
- "actualizado": "2026-12-05T02:56:58.291Z",
- "partidos": [
-  {
-   "div": "sub18-oro",
-   "divNombre": "Sub 18 Oro",
-   "k": "Pelota Al Medio Universitario~Seminario",
-   "l": "Pelota Al Medio Universitario",
-   "v": "Seminario",
-   "dia": "2026-12-06",
-   "hora": "15:30",
-   "etapa": "Copa de Oro",
-   "pl": 4,
-   "pv": 1,
-   "n": 8,
-   "base": 0,
-   "tipo": "titulo",
-   "altasL": 1,
-   "altasV": 0
-  }
- ]
+ "actualizado": "2026-12-06T23:16:50.490Z",
+ "partidos": []
 }

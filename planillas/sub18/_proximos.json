@@ -28,13 +28,6 @@
   "visitante": "E.L.F."
  },
  {
-  "serie": "18O",
-  "fechaHora": "2026-12-04 19:00:00",
-  "cancha": "ST. BRENDANS",
-  "local": "OLD BRENDANS CLUB",
-  "visitante": "MARISTAS DEPORTIVO"
- },
- {
   "serie": "18A",
   "fechaHora": "2026-12-04 19:30:00",
   "cancha": "SCUOLA ITALIANA",
@@ -82,13 +75,6 @@
   "cancha": "LA MENNAIS",
   "local": "J.M.L.M",
   "visitante": "ALEMAN UNIVERSITARIO"
- },
- {
-  "serie": "18C",
-  "fechaHora": "2026-12-06 15:30:00",
-  "cancha": "COMPLEJO DEPORTIVO ARRAYANES",
-  "local": "ELBIO FERNANDEZ",
-  "visitante": "SEMINARIO UNIVERSITARIO"
  },
  {
   "serie": "18F",
