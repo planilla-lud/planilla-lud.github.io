@@ -18,8 +18,8 @@
   "rueda": "3",
   "Divisional": "SUB18 COMPETENCIA",
   "Cancha": "COMPLEJO DEPORTIVO ARRAYANES",
-  "Fecha_Inicio": "2026-12-06 17:00:00",
-  "Fecha_fin": "2026-12-06 17:00:00",
+  "Fecha_Inicio": "2026-12-06 17:30:00",
+  "Fecha_fin": "2026-12-06 17:30:00",
   "Locatario": "ELBIO FERNANDEZ",
   "goles_locatario": "4",
   "puntos_locatario": "3",
@@ -29,11 +29,252 @@
   "walk_over": "0",
   "observaciones": null
  },
- "titularesL": [],
- "titularesV": [],
- "cambiosL": [],
- "cambiosV": [],
- "golesL": [],
+ "titularesL": [
+  {
+   "carne": "58389",
+   "Nombre": "JERONIMO MARTINEZ",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "68974",
+   "Nombre": "LORENZO SILVERA",
+   "camiseta": "29",
+   "Capitan": ""
+  },
+  {
+   "carne": "66347",
+   "Nombre": "LEONIDAS ALEJANDRO VARELA",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "64372",
+   "Nombre": "AGUSTIN VALSANGIACOMO",
+   "camiseta": "99",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "64532",
+   "Nombre": "GUILLERMO NALERIO",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "64434",
+   "Nombre": "SANTIAGO LAPENTE",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "64536",
+   "Nombre": "JOAQUIN RODRIGUEZ",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "68372",
+   "Nombre": "FELIPE CORREA",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "66410",
+   "Nombre": "IGNACIO SEGUNDO BILCHE",
+   "camiseta": "31",
+   "Capitan": ""
+  },
+  {
+   "carne": "64371",
+   "Nombre": "RAFAEL AGUSTIN RODRIGUEZ",
+   "camiseta": "87",
+   "Capitan": ""
+  },
+  {
+   "carne": "64530",
+   "Nombre": "EMILIANO DOS SANTOS",
+   "camiseta": "10",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "64440",
+   "Nombre": "JUAN MANUEL CHIRIBAO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "62031",
+   "Nombre": "JUAN PEDRO GARCIA",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "58835",
+   "Nombre": "MATEO NAOR",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "63120",
+   "Nombre": "MANUEL LORENZO",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "62032",
+   "Nombre": "PEDRO NOVOA",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "63297",
+   "Nombre": "ALFONSO MONTESERIN",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "63122",
+   "Nombre": "PEDRO SANCHEZ",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "62034",
+   "Nombre": "FELIPE ALEJANDRO MORALES",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "59084",
+   "Nombre": "JUAN CRUZ ALVAREZ",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "58834",
+   "Nombre": "FEDERICO ELISSALDE",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "63299",
+   "Nombre": "JOAQUIN SANTIAGO",
+   "camiseta": "9",
+   "Capitan": "(C)"
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "66410",
+   "Jug_Sale": "IGNACIO SEGUNDO BILCHE",
+   "CarneEntra": "65414",
+   "Jug_Entra": "MATIAS AGUSTIN LOMBARDI",
+   "camiseta": "20",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "68372",
+   "Jug_Sale": "FELIPE CORREA",
+   "CarneEntra": "64373",
+   "Jug_Entra": "EDUARDO SABINO RODRIGUEZ",
+   "camiseta": "6",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "64536",
+   "Jug_Sale": "JOAQUIN RODRIGUEZ",
+   "CarneEntra": "64432",
+   "Jug_Entra": "FEDERICO GASTELUMENDI",
+   "camiseta": "7",
+   "minutos": "52"
+  },
+  {
+   "CarneSale": "68974",
+   "Jug_Sale": "LORENZO SILVERA",
+   "CarneEntra": "67298",
+   "Jug_Entra": "FRANCISCO BAUTISTA MARTINEZ",
+   "camiseta": "42",
+   "minutos": "61"
+  },
+  {
+   "CarneSale": "64372",
+   "Jug_Sale": "AGUSTIN VALSANGIACOMO",
+   "CarneEntra": "64537",
+   "Jug_Entra": "GIULIANO FRANCO",
+   "camiseta": "18",
+   "minutos": "77"
+  },
+  {
+   "CarneSale": "64371",
+   "Jug_Sale": "RAFAEL AGUSTIN RODRIGUEZ",
+   "CarneEntra": "65873",
+   "Jug_Entra": "FEDERICO GOÑI",
+   "camiseta": "9",
+   "minutos": "77"
+  },
+  {
+   "CarneSale": "64434",
+   "Jug_Sale": "SANTIAGO LAPENTE",
+   "CarneEntra": "68371",
+   "Jug_Entra": "LUIS IGNACIO PAULOS",
+   "camiseta": "12",
+   "minutos": "77"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "63299",
+   "Jug_Sale": "JOAQUIN SANTIAGO",
+   "CarneEntra": "68922",
+   "Jug_Entra": "BRUNO MIETTO",
+   "camiseta": "7",
+   "minutos": "64"
+  },
+  {
+   "CarneSale": "63297",
+   "Jug_Sale": "ALFONSO MONTESERIN",
+   "CarneEntra": "62558",
+   "Jug_Entra": "FELIPE PEREZ",
+   "camiseta": "20",
+   "minutos": "68"
+  },
+  {
+   "CarneSale": "62031",
+   "Jug_Sale": "JUAN PEDRO GARCIA",
+   "CarneEntra": "63299",
+   "Jug_Entra": "JOAQUIN SANTIAGO",
+   "camiseta": "9",
+   "minutos": "84"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "64373",
+   "Nombre": "EDUARDO SABINO RODRIGUEZ",
+   "minutos": "75",
+   "EnContra": "0"
+  },
+  {
+   "carne": "64530",
+   "Nombre": "EMILIANO DOS SANTOS",
+   "minutos": "36",
+   "EnContra": "0"
+  },
+  {
+   "carne": "65873",
+   "Nombre": "FEDERICO GOÑI",
+   "minutos": "90",
+   "EnContra": "0"
+  },
+  {
+   "carne": "65873",
+   "Nombre": "FEDERICO GOÑI",
+   "minutos": "91",
+   "EnContra": "0"
+  }
+ ],
  "golesV": [],
  "expulsadosL": [],
  "expulsadosV": []

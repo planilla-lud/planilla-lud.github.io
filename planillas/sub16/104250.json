@@ -1,0 +1,294 @@
+{
+ "id": "104250",
+ "categoria": "sub16",
+ "serie": "16F",
+ "fecha": 6,
+ "fechaHora": "2026-12-06 13:30:00",
+ "cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+ "local": "COLEGIO SANTA ELENA",
+ "visitante": "CRANDON UNIVERSITARIO",
+ "gl": 0,
+ "gv": 5,
+ "detalle": {
+  "nro_partido": "413",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB 16 ",
+  "categoria": "SUB 16 MASCULINO",
+  "rueda": "3",
+  "Divisional": "SUB16 CONFRATERNIDAD",
+  "Cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+  "Fecha_Inicio": "2026-12-06 17:15:00",
+  "Fecha_fin": "2026-12-06 17:15:00",
+  "Locatario": "COLEGIO SANTA ELENA",
+  "goles_locatario": "0",
+  "puntos_locatario": "0",
+  "Visitante": "CRANDON UNIVERSITARIO",
+  "goles_visitante": "5",
+  "puntos_visitante": "3",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "62758",
+   "Nombre": "MANUEL LORENZO FAZZIO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "65585",
+   "Nombre": "JOAQUIN MOREIRA",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "65396",
+   "Nombre": "IÑAKI SOSA",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "68395",
+   "Nombre": "BORJA QUIROGA",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "65398",
+   "Nombre": "BRUNO ANTONIO GIACOMINI",
+   "camiseta": "16",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "65402",
+   "Nombre": "FRANCO VILLAGRAN",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "65389",
+   "Nombre": "LORENZO PERROTTA",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "65400",
+   "Nombre": "JUAN EMILIO BORGEAUD",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "65893",
+   "Nombre": "FACUNDO QUARTINO",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "65403",
+   "Nombre": "MATEO VALENTIN LOPEZ",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "68396",
+   "Nombre": "JUAQUIN JACINTO PORCAL",
+   "camiseta": "6",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "61542",
+   "Nombre": "JOAQUIN BOGLIACCINI",
+   "camiseta": "31",
+   "Capitan": ""
+  },
+  {
+   "carne": "61769",
+   "Nombre": "SANTIAGO RAFANIELLO",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "61540",
+   "Nombre": "RAMIRO DANZA",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "58632",
+   "Nombre": "FAUSTO SASTRE",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "58634",
+   "Nombre": "THIAGO MISA",
+   "camiseta": "99",
+   "Capitan": ""
+  },
+  {
+   "carne": "58629",
+   "Nombre": "FRANCISCO AGOSTO",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "64379",
+   "Nombre": "MAURO MARIO ZORRILLA",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "64405",
+   "Nombre": "JUAN IGNACIO PERI",
+   "camiseta": "25",
+   "Capitan": ""
+  },
+  {
+   "carne": "61536",
+   "Nombre": "AGUSTIN PIRIZ",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "58626",
+   "Nombre": "SANTIAGO CASTRO",
+   "camiseta": "10",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "66502",
+   "Nombre": "PEDRO MELAZZI",
+   "camiseta": "11",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [],
+ "cambiosV": [
+  {
+   "CarneSale": "64405",
+   "Jug_Sale": "JUAN IGNACIO PERI",
+   "CarneEntra": "58623",
+   "Jug_Entra": "JUAN PEDRO BOLON",
+   "camiseta": "16",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "58629",
+   "Jug_Sale": "FRANCISCO AGOSTO",
+   "CarneEntra": "64398",
+   "Jug_Entra": "GUILLERMO NORIA",
+   "camiseta": "33",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "58634",
+   "Jug_Sale": "THIAGO MISA",
+   "CarneEntra": "64376",
+   "Jug_Entra": "JOSE PEDRO ARBILLA",
+   "camiseta": "27",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "61769",
+   "Jug_Sale": "SANTIAGO RAFANIELLO",
+   "CarneEntra": "67292",
+   "Jug_Entra": "NICOLAS PROCHET",
+   "camiseta": "19",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "66502",
+   "Jug_Sale": "PEDRO MELAZZI",
+   "CarneEntra": "66503",
+   "Jug_Entra": "CLAUDIO NICOLAS SOSA",
+   "camiseta": "17",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "61540",
+   "Jug_Sale": "RAMIRO DANZA",
+   "CarneEntra": "64387",
+   "Jug_Entra": "BENICIO BENJAMIN CURTO",
+   "camiseta": "15",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "58632",
+   "Jug_Sale": "FAUSTO SASTRE",
+   "CarneEntra": "61706",
+   "Jug_Entra": "GUILLERMO SOSA",
+   "camiseta": "7",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "58626",
+   "Jug_Sale": "SANTIAGO CASTRO",
+   "CarneEntra": "58635",
+   "Jug_Entra": "TOMAS MISA",
+   "camiseta": "23",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "66503",
+   "Jug_Sale": "CLAUDIO NICOLAS SOSA",
+   "CarneEntra": "58629",
+   "Jug_Entra": "FRANCISCO AGOSTO",
+   "camiseta": "9",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "61536",
+   "Jug_Sale": "AGUSTIN PIRIZ",
+   "CarneEntra": "61540",
+   "Jug_Entra": "RAMIRO DANZA",
+   "camiseta": "8",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "64379",
+   "Jug_Sale": "MAURO MARIO ZORRILLA",
+   "CarneEntra": "61769",
+   "Jug_Entra": "SANTIAGO RAFANIELLO",
+   "camiseta": "20",
+   "minutos": "70"
+  }
+ ],
+ "golesL": [],
+ "golesV": [
+  {
+   "carne": "58634",
+   "Nombre": "THIAGO MISA",
+   "minutos": "14",
+   "EnContra": "1"
+  },
+  {
+   "carne": "58634",
+   "Nombre": "THIAGO MISA",
+   "minutos": "22",
+   "EnContra": "1"
+  },
+  {
+   "carne": "61536",
+   "Nombre": "AGUSTIN PIRIZ",
+   "minutos": "50",
+   "EnContra": "1"
+  },
+  {
+   "carne": "61540",
+   "Nombre": "RAMIRO DANZA",
+   "minutos": "77",
+   "EnContra": "1"
+  },
+  {
+   "carne": "67292",
+   "Nombre": "NICOLAS PROCHET",
+   "minutos": "57",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

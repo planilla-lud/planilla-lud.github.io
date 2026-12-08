@@ -1,0 +1,309 @@
+{
+ "id": "104248",
+ "categoria": "sub16",
+ "serie": "16B",
+ "fecha": 6,
+ "fechaHora": "2026-12-06 13:30:00",
+ "cancha": "COMPLEJO LOS NOGALES",
+ "local": "TENIS EL PINAR",
+ "visitante": "POCO SITIO PLAYA VERDE",
+ "gl": 1,
+ "gv": 4,
+ "detalle": {
+  "nro_partido": "359",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB 16 ",
+  "categoria": "SUB 16 MASCULINO",
+  "rueda": "3",
+  "Divisional": "SUB16 BRONCE",
+  "Cancha": "COMPLEJO LOS NOGALES",
+  "Fecha_Inicio": "2026-12-06 15:10:00",
+  "Fecha_fin": "2026-12-06 15:10:00",
+  "Locatario": "TENIS EL PINAR",
+  "goles_locatario": "1",
+  "puntos_locatario": "0",
+  "Visitante": "POCO SITIO PLAYA VERDE",
+  "goles_visitante": "4",
+  "puntos_visitante": "3",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "67020",
+   "Nombre": "FELIPE DURAND",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "66600",
+   "Nombre": "AGUSTIN MARCHETTI",
+   "camiseta": "0",
+   "Capitan": ""
+  },
+  {
+   "carne": "63948",
+   "Nombre": "MATIAS FERNANDEZ",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "67019",
+   "Nombre": "JUAN MARTIN POLETTO",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "65295",
+   "Nombre": "BAUTISTA SOSA",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "61623",
+   "Nombre": "PABLO MARCELO TOPOLANSKY",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "64242",
+   "Nombre": "GERONIMO VAYTKEVCIUS",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "63945",
+   "Nombre": "CONSTANTINO AROCENA",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "66516",
+   "Nombre": "JUAN MANUEL BARRIOS",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "64247",
+   "Nombre": "MATEO NIETO",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "63940",
+   "Nombre": "GERONIMO SPERANZA",
+   "camiseta": "3",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "68723",
+   "Nombre": "MATIAS ARMAND UGON",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "67971",
+   "Nombre": "AGUSTIN LUCAS GALICIA",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "69097",
+   "Nombre": "FRANCO BASTOS",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "67118",
+   "Nombre": "PAOLO FORNARI TASHIRO",
+   "camiseta": "20",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "67973",
+   "Nombre": "LUCAS CASTRO",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "67111",
+   "Nombre": "FAUSTINO NOCETI",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "67123",
+   "Nombre": "FELIPE SALVIA",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "67117",
+   "Nombre": "FELIPE CONDON",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "68582",
+   "Nombre": "BENJAMIN DEMATTE",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "64430",
+   "Nombre": "JOAQUIN FERNANDO PERLA",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "67120",
+   "Nombre": "FAUSTINO BACHINI",
+   "camiseta": "3",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "64247",
+   "Jug_Sale": "MATEO NIETO",
+   "CarneEntra": "63940",
+   "Jug_Entra": "GERONIMO SPERANZA",
+   "camiseta": "8",
+   "minutos": "68"
+  },
+  {
+   "CarneSale": "65295",
+   "Jug_Sale": "BAUTISTA SOSA",
+   "CarneEntra": "64242",
+   "Jug_Entra": "GERONIMO VAYTKEVCIUS",
+   "camiseta": "16",
+   "minutos": "73"
+  },
+  {
+   "CarneSale": "67019",
+   "Jug_Sale": "JUAN MARTIN POLETTO",
+   "CarneEntra": "66604",
+   "Jug_Entra": "IGNACIO DOMINGUEZ",
+   "camiseta": "15",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "64242",
+   "Jug_Sale": "GERONIMO VAYTKEVCIUS",
+   "CarneEntra": "65291",
+   "Jug_Entra": "EMILIANO SALGUEIRO",
+   "camiseta": "17",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "63945",
+   "Jug_Sale": "CONSTANTINO AROCENA",
+   "CarneEntra": "67018",
+   "Jug_Entra": "JOAQUIN RAMIREZ",
+   "camiseta": "3",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "66516",
+   "Jug_Sale": "JUAN MANUEL BARRIOS",
+   "CarneEntra": "67912",
+   "Jug_Entra": "JUAN  MANUEL PICERNO",
+   "camiseta": "21",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "63940",
+   "Jug_Sale": "GERONIMO SPERANZA",
+   "CarneEntra": "66602",
+   "Jug_Entra": "EMILIANO CAUDURO",
+   "camiseta": "12",
+   "minutos": "45"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "67973",
+   "Jug_Sale": "LUCAS CASTRO",
+   "CarneEntra": "67970",
+   "Jug_Entra": "FEDERICO LUMACA",
+   "camiseta": "5",
+   "minutos": "42"
+  },
+  {
+   "CarneSale": "68582",
+   "Jug_Sale": "BENJAMIN DEMATTE",
+   "CarneEntra": "67119",
+   "Jug_Entra": "JUAN IGNACIO ESTELLES",
+   "camiseta": "5",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "69097",
+   "Jug_Sale": "FRANCO BASTOS",
+   "CarneEntra": "67973",
+   "Jug_Entra": "LUCAS CASTRO",
+   "camiseta": "19",
+   "minutos": "49"
+  },
+  {
+   "CarneSale": "64430",
+   "Jug_Sale": "JOAQUIN FERNANDO PERLA",
+   "CarneEntra": "69097",
+   "Jug_Entra": "FRANCO BASTOS",
+   "camiseta": "6",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "67111",
+   "Jug_Sale": "FAUSTINO NOCETI",
+   "CarneEntra": "64430",
+   "Jug_Entra": "JOAQUIN FERNANDO PERLA",
+   "camiseta": "9",
+   "minutos": "80"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "64247",
+   "Nombre": "MATEO NIETO",
+   "minutos": "36",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "67111",
+   "Nombre": "FAUSTINO NOCETI",
+   "minutos": "28",
+   "EnContra": "1"
+  },
+  {
+   "carne": "67111",
+   "Nombre": "FAUSTINO NOCETI",
+   "minutos": "68",
+   "EnContra": "1"
+  },
+  {
+   "carne": "67117",
+   "Nombre": "FELIPE CONDON",
+   "minutos": "22",
+   "EnContra": "1"
+  },
+  {
+   "carne": "68723",
+   "Nombre": "MATIAS ARMAND UGON",
+   "minutos": "16",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [
+  {
+   "Nombre": "MATIAS FERNANDEZ",
+   "observaciones": ""
+  }
+ ],
+ "expulsadosV": []
+}
