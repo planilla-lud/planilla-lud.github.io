@@ -1,0 +1,307 @@
+{
+ "id": "104228",
+ "categoria": "sub18",
+ "serie": "18B",
+ "fecha": 6,
+ "fechaHora": "2026-12-06 15:30:00",
+ "cancha": "LA MENNAIS",
+ "local": "J.M.L.M",
+ "visitante": "ALEMAN UNIVERSITARIO",
+ "gl": 0,
+ "gv": 3,
+ "detalle": {
+  "nro_partido": "422",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB 18 ",
+  "categoria": "SUB 18 MASCULINO",
+  "rueda": "3",
+  "Divisional": "SUB18 BRONCE",
+  "Cancha": "LA MENNAIS",
+  "Fecha_Inicio": "2026-12-06 17:16:00",
+  "Fecha_fin": "2026-12-06 17:16:00",
+  "Locatario": "J.M.L.M",
+  "goles_locatario": "0",
+  "puntos_locatario": "0",
+  "Visitante": "ALEMAN UNIVERSITARIO",
+  "goles_visitante": "3",
+  "puntos_visitante": "3",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "62408",
+   "Nombre": "VALENTIN CHADICOV",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "62406",
+   "Nombre": "BRUNO AREVALO",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "61733",
+   "Nombre": "BRUNO SANTINO COPPOLA",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "58174",
+   "Nombre": "MATEO MARTINEZ",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "61732",
+   "Nombre": "MARTIN CARBALLO",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "62154",
+   "Nombre": "FACUNDO MARTINEZ",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "57052",
+   "Nombre": "VALENTIN VIDAL",
+   "camiseta": "44",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "58807",
+   "Nombre": "ALEJANDRO FERRARI",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "58806",
+   "Nombre": "MATIAS CAGNOLI",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "60645",
+   "Nombre": "BENICIO CALERO",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "64186",
+   "Nombre": "MARCOS JAVIER RUIZ",
+   "camiseta": "29",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "58980",
+   "Nombre": "MATEO PONCE DE LEON",
+   "camiseta": "78",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "62637",
+   "Nombre": "AGUSTIN GAVEL",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "62640",
+   "Nombre": "FRANCO ANDRES LOPEZ",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "58855",
+   "Nombre": "JOAQUIN MARTINEZ",
+   "camiseta": "33",
+   "Capitan": ""
+  },
+  {
+   "carne": "59473",
+   "Nombre": "SANTIAGO OUTERELO",
+   "camiseta": "88",
+   "Capitan": ""
+  },
+  {
+   "carne": "57678",
+   "Nombre": "MATIAS AGUSTIN ALVES",
+   "camiseta": "29",
+   "Capitan": ""
+  },
+  {
+   "carne": "59474",
+   "Nombre": "AGUSTIN CHIAPPORI",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "59109",
+   "Nombre": "SANTIAGO ALVAREZ",
+   "camiseta": "82",
+   "Capitan": ""
+  },
+  {
+   "carne": "56121",
+   "Nombre": "TOMAS APRAHAMIAN",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "68153",
+   "Nombre": "MATEO DEAMBROSI",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "58845",
+   "Nombre": "JUAN ENRIQUE GONZALEZ",
+   "camiseta": "5",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "61733",
+   "Jug_Sale": "BRUNO SANTINO COPPOLA",
+   "CarneEntra": "67449",
+   "Jug_Entra": "MARCELO SALVADOR MARTI",
+   "camiseta": "42",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "60645",
+   "Jug_Sale": "BENICIO CALERO",
+   "CarneEntra": "58805",
+   "Jug_Entra": "JUAN MARTIN CLUA",
+   "camiseta": "12",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "64186",
+   "Jug_Sale": "MARCOS JAVIER RUIZ",
+   "CarneEntra": "58001",
+   "Jug_Entra": "JUAN MANUEL BENITEZ",
+   "camiseta": "17",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "62154",
+   "Jug_Sale": "FACUNDO MARTINEZ",
+   "CarneEntra": "64264",
+   "Jug_Entra": "DIEGO JAUNSOLO",
+   "camiseta": "5",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "58807",
+   "Jug_Sale": "ALEJANDRO FERRARI",
+   "CarneEntra": "62154",
+   "Jug_Entra": "FACUNDO MARTINEZ",
+   "camiseta": "20",
+   "minutos": "77"
+  },
+  {
+   "CarneSale": "58806",
+   "Jug_Sale": "MATIAS CAGNOLI",
+   "CarneEntra": "69067",
+   "Jug_Entra": "FACUNDO ACOSTA Y LARA",
+   "camiseta": "31",
+   "minutos": "77"
+  },
+  {
+   "CarneSale": "62406",
+   "Jug_Sale": "BRUNO AREVALO",
+   "CarneEntra": "60645",
+   "Jug_Entra": "BENICIO CALERO",
+   "camiseta": "30",
+   "minutos": "83"
+  },
+  {
+   "CarneSale": "57052",
+   "Jug_Sale": "VALENTIN VIDAL",
+   "CarneEntra": "61733",
+   "Jug_Entra": "BRUNO SANTINO COPPOLA",
+   "camiseta": "22",
+   "minutos": "90"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "62640",
+   "Jug_Sale": "FRANCO ANDRES LOPEZ",
+   "CarneEntra": "66398",
+   "Jug_Entra": "VALENTINO ESCAMES",
+   "camiseta": "21",
+   "minutos": "61"
+  },
+  {
+   "CarneSale": "68153",
+   "Jug_Sale": "MATEO DEAMBROSI",
+   "CarneEntra": "62939",
+   "Jug_Entra": "JOAQUIN PACHECO",
+   "camiseta": "19",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "57678",
+   "Jug_Sale": "MATIAS AGUSTIN ALVES",
+   "CarneEntra": "63461",
+   "Jug_Entra": "GUILLERMO SPILLER",
+   "camiseta": "9",
+   "minutos": "61"
+  },
+  {
+   "CarneSale": "59473",
+   "Jug_Sale": "SANTIAGO OUTERELO",
+   "CarneEntra": "64307",
+   "Jug_Entra": "VALENTIN GRUBITS",
+   "camiseta": "34",
+   "minutos": "61"
+  },
+  {
+   "CarneSale": "62637",
+   "Jug_Sale": "AGUSTIN GAVEL",
+   "CarneEntra": "62638",
+   "Jug_Entra": "LEANDRO BARBOZA",
+   "camiseta": "4",
+   "minutos": "80"
+  },
+  {
+   "CarneSale": "58855",
+   "Jug_Sale": "JOAQUIN MARTINEZ",
+   "CarneEntra": "68152",
+   "Jug_Entra": "LEANDRO FERNANDEZ",
+   "camiseta": "77",
+   "minutos": "80"
+  }
+ ],
+ "golesL": [],
+ "golesV": [
+  {
+   "carne": "58855",
+   "Nombre": "JOAQUIN MARTINEZ",
+   "minutos": "24",
+   "EnContra": "1"
+  },
+  {
+   "carne": "62640",
+   "Nombre": "FRANCO ANDRES LOPEZ",
+   "minutos": "51",
+   "EnContra": "1"
+  },
+  {
+   "carne": "63461",
+   "Nombre": "GUILLERMO SPILLER",
+   "minutos": "85",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

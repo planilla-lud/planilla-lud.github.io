@@ -1,23 +1,16 @@
 [
  {
-  "serie": "32TH4",
-  "fechaHora": "2026-12-06 09:00:00",
-  "cancha": "COMPLEJO DEPORTIVO ARRAYANES",
-  "local": "CENTRO CRISTOBAL COLON",
-  "visitante": "JUAN XXIII"
+  "serie": "THPSS",
+  "fechaHora": "2026-12-09 21:00:00",
+  "cancha": "COMPLEJO LAS CASUARINAS",
+  "local": "OLD BOYS CLUB",
+  "visitante": "CENTRO CRISTOBAL COLON"
  },
  {
-  "serie": "32TH4",
-  "fechaHora": "2026-12-06 09:00:00",
-  "cancha": "COMPLEJO DEPORTIVO ARRAYANES",
-  "local": "ALEMAN UNIVERSITARIO",
-  "visitante": "OLD BOYS CLUB"
- },
- {
-  "serie": "32TH4",
-  "fechaHora": "2026-12-06 09:00:00",
-  "cancha": "COMPLEJO DEPORTIVO ARRAYANES",
-  "local": "CARRASCO LAWN TENNIS",
+  "serie": "THPSS",
+  "fechaHora": "2026-12-09 21:00:00",
+  "cancha": "COMPLEJO LAS CASUARINAS",
+  "local": "INDEPENDIENTE",
   "visitante": "SAN JUAN BAUTISTA"
  }
 ]

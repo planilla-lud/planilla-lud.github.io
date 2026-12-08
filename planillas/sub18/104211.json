@@ -18,8 +18,8 @@
   "rueda": "3",
   "Divisional": "SUB18 ORO",
   "Cancha": "CARRASCO LAWN TENIS (KM 23)",
-  "Fecha_Inicio": "2026-12-04 20:30:00",
-  "Fecha_fin": "2026-12-04 20:30:00",
+  "Fecha_Inicio": "2026-12-04 20:50:00",
+  "Fecha_fin": "2026-12-04 20:50:00",
   "Locatario": "CARRASCO LAWN TENNIS",
   "goles_locatario": "5",
   "puntos_locatario": "3",
@@ -29,12 +29,272 @@
   "walk_over": "0",
   "observaciones": null
  },
- "titularesL": [],
- "titularesV": [],
- "cambiosL": [],
- "cambiosV": [],
- "golesL": [],
- "golesV": [],
+ "titularesL": [
+  {
+   "carne": "57786",
+   "Nombre": "FAUSTINO ARDITTI",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "62734",
+   "Nombre": "BALTAZAR FERRARO",
+   "camiseta": "48",
+   "Capitan": ""
+  },
+  {
+   "carne": "62744",
+   "Nombre": "FELIPE SARACCO",
+   "camiseta": "53",
+   "Capitan": ""
+  },
+  {
+   "carne": "62737",
+   "Nombre": "VALENTINO SPOSITO",
+   "camiseta": "29",
+   "Capitan": ""
+  },
+  {
+   "carne": "67652",
+   "Nombre": "FACUNDO PEREZ",
+   "camiseta": "61",
+   "Capitan": ""
+  },
+  {
+   "carne": "63410",
+   "Nombre": "TOMAS GRUDZIEN",
+   "camiseta": "34",
+   "Capitan": ""
+  },
+  {
+   "carne": "56127",
+   "Nombre": "FELIPE CROCI",
+   "camiseta": "33",
+   "Capitan": ""
+  },
+  {
+   "carne": "60773",
+   "Nombre": "ALFONSO SCHAICH",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "57612",
+   "Nombre": "TOMAS ANTUÑA",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "57593",
+   "Nombre": "GENARO DE MORI",
+   "camiseta": "38",
+   "Capitan": ""
+  },
+  {
+   "carne": "56869",
+   "Nombre": "NICOLAS PODESTA",
+   "camiseta": "36",
+   "Capitan": "(C)"
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "68857",
+   "Nombre": "FRANCISCO PINTOS",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "60738",
+   "Nombre": "ALFONSO RUVIRA",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "60209",
+   "Nombre": "BAUTISTA COSTA",
+   "camiseta": "96",
+   "Capitan": ""
+  },
+  {
+   "carne": "60581",
+   "Nombre": "JUAN IGNACIO PIRES",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "57500",
+   "Nombre": "TOMAS FESTA",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "62469",
+   "Nombre": "TEO VALENTE",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "61201",
+   "Nombre": "EMILIANO MAGLIONE",
+   "camiseta": "35",
+   "Capitan": ""
+  },
+  {
+   "carne": "57496",
+   "Nombre": "TOMAS FERNANDEZ",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "56128",
+   "Nombre": "FRANCESCO SETTIN",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "60563",
+   "Nombre": "LORENZO HUGHES",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "57486",
+   "Nombre": "AGUSTIN TORRES",
+   "camiseta": "9",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "57612",
+   "Jug_Sale": "TOMAS ANTUÑA",
+   "CarneEntra": "61859",
+   "Jug_Entra": "JUAN SEGUNDO RODRIGUEZ",
+   "camiseta": "19",
+   "minutos": "56"
+  },
+  {
+   "CarneSale": "62734",
+   "Jug_Sale": "BALTAZAR FERRARO",
+   "CarneEntra": "63144",
+   "Jug_Entra": "DIEGO RAFAEL DECARLINI",
+   "camiseta": "23",
+   "minutos": "56"
+  },
+  {
+   "CarneSale": "62744",
+   "Jug_Sale": "FELIPE SARACCO",
+   "CarneEntra": "62740",
+   "Jug_Entra": "FELIPE CLEMENT",
+   "camiseta": "31",
+   "minutos": "56"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "57496",
+   "Jug_Sale": "TOMAS FERNANDEZ",
+   "CarneEntra": "62999",
+   "Jug_Entra": "LUCAS GURMENDEZ",
+   "camiseta": "31",
+   "minutos": "57"
+  },
+  {
+   "CarneSale": "57500",
+   "Jug_Sale": "TOMAS FESTA",
+   "CarneEntra": "60574",
+   "Jug_Entra": "AGUSTIN CASANOVA",
+   "camiseta": "71",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "60738",
+   "Jug_Sale": "ALFONSO RUVIRA",
+   "CarneEntra": "60737",
+   "Jug_Entra": "SANTIAGO ROSPIDE",
+   "camiseta": "18",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "60738",
+   "Jug_Sale": "ALFONSO RUVIRA",
+   "CarneEntra": "57493",
+   "Jug_Entra": "MATIAS VIEITES",
+   "camiseta": "8",
+   "minutos": "61"
+  },
+  {
+   "CarneSale": "57486",
+   "Jug_Sale": "AGUSTIN TORRES",
+   "CarneEntra": "57494",
+   "Jug_Entra": "MATEO APARICIO TELLERIA",
+   "camiseta": "84",
+   "minutos": "72"
+  },
+  {
+   "CarneSale": "56128",
+   "Jug_Sale": "FRANCESCO SETTIN",
+   "CarneEntra": "57483",
+   "Jug_Entra": "FRANCISCO YAÑEZ",
+   "camiseta": "20",
+   "minutos": "87"
+  },
+  {
+   "CarneSale": "60563",
+   "Jug_Sale": "LORENZO HUGHES",
+   "CarneEntra": "60203",
+   "Jug_Entra": "SANTINO PRATTO",
+   "camiseta": "28",
+   "minutos": "90"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "57593",
+   "Nombre": "GENARO DE MORI",
+   "minutos": "14",
+   "EnContra": "0"
+  },
+  {
+   "carne": "57593",
+   "Nombre": "GENARO DE MORI",
+   "minutos": "80",
+   "EnContra": "0"
+  },
+  {
+   "carne": "57612",
+   "Nombre": "TOMAS ANTUÑA",
+   "minutos": "35",
+   "EnContra": "0"
+  },
+  {
+   "carne": "63410",
+   "Nombre": "TOMAS GRUDZIEN",
+   "minutos": "40",
+   "EnContra": "0"
+  },
+  {
+   "carne": "63410",
+   "Nombre": "TOMAS GRUDZIEN",
+   "minutos": "75",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "60563",
+   "Nombre": "LORENZO HUGHES",
+   "minutos": "16",
+   "EnContra": "1"
+  },
+  {
+   "carne": "60563",
+   "Nombre": "LORENZO HUGHES",
+   "minutos": "20",
+   "EnContra": "1"
+  }
+ ],
  "expulsadosL": [],
  "expulsadosV": []
 }

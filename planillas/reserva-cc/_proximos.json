@@ -1,16 +1,9 @@
 [
  {
-  "serie": "RTHS",
-  "fechaHora": "2026-12-04 21:00:00",
-  "cancha": "COMPLEJO LAS CASUARINAS",
-  "local": "E.L.F.",
-  "visitante": "SAN AGUSTIN"
- },
- {
-  "serie": "RTHS",
-  "fechaHora": "2026-12-04 21:00:00",
-  "cancha": "COMPLEJO LAS CASUARINAS",
+  "serie": "RFCC",
+  "fechaHora": "2026-12-13 19:15:00",
+  "cancha": "ESTADIO CHARRUA",
   "local": "OLD CHRISTIANS AZUL",
-  "visitante": "CARRASCO LAWN TENNIS"
+  "visitante": "E.L.F."
  }
 ]

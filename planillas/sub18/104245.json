@@ -1,0 +1,335 @@
+{
+ "id": "104245",
+ "categoria": "sub18",
+ "serie": "18A",
+ "fecha": 7,
+ "fechaHora": "2026-12-04 20:00:00",
+ "cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+ "local": "NUMA TURCATTI",
+ "visitante": "SANTA ELENA LAGOMAR",
+ "gl": 0,
+ "gv": 9,
+ "detalle": {
+  "nro_partido": "517",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB 18 ",
+  "categoria": "SUB 18 MASCULINO",
+  "rueda": "3",
+  "Divisional": "SUB18 AMISTAD",
+  "Cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+  "Fecha_Inicio": "2026-12-04 21:50:00",
+  "Fecha_fin": "2026-12-04 21:50:00",
+  "Locatario": "NUMA TURCATTI",
+  "goles_locatario": "0",
+  "puntos_locatario": "0",
+  "Visitante": "SANTA ELENA LAGOMAR",
+  "goles_visitante": "9",
+  "puntos_visitante": "3",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "68621",
+   "Nombre": "NICOLAS ONIRA DEVITTA",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "67233",
+   "Nombre": "RENZO SAMUEL GENTILIO",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "67234",
+   "Nombre": "RODRIGO HERNAN MARTINEZ",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "67175",
+   "Nombre": "FACUNDO AGUSTIN DUARTE",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "56571",
+   "Nombre": "SANTIAGO GUSTAVO ALVAREZ",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "65681",
+   "Nombre": "NICOLAS IGNACIO LARROSA",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "67304",
+   "Nombre": "JUAN MANUEL PAZOS",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "68232",
+   "Nombre": "THIAGO MATEO FERREIRA",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "69074",
+   "Nombre": "LAUTARO NICOLAS RODRIGUEZ",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "65468",
+   "Nombre": "IVAN LAUTARO MORALES",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "69187",
+   "Nombre": "MATEO ISMAEL CHARLE FAGUNDEZ",
+   "camiseta": "9",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "57824",
+   "Nombre": "JOAQUIN DE AVILA",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "57455",
+   "Nombre": "DEVIN NOAH SALDAÑA",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "57817",
+   "Nombre": "SANTIAGO PALO",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "60617",
+   "Nombre": "MATEO SCARONE",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "57806",
+   "Nombre": "TOMAS ELIZEIRE",
+   "camiseta": "32",
+   "Capitan": ""
+  },
+  {
+   "carne": "60632",
+   "Nombre": "LEANDRO FERNANDEZ",
+   "camiseta": "25",
+   "Capitan": ""
+  },
+  {
+   "carne": "60633",
+   "Nombre": "MIRKO ANGEL IBARBURU",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "57813",
+   "Nombre": "BRUNO CAMADINI",
+   "camiseta": "92",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "57797",
+   "Nombre": "JUAN CRUZ GÜENA",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "68856",
+   "Nombre": "JUAN VALENTINO BERRUTTI",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "66424",
+   "Nombre": "JUAN GUICHON",
+   "camiseta": "12",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "56571",
+   "Jug_Sale": "SANTIAGO GUSTAVO ALVAREZ",
+   "CarneEntra": "67234",
+   "Jug_Entra": "RODRIGO HERNAN MARTINEZ",
+   "camiseta": "8",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "69187",
+   "Jug_Sale": "MATEO ISMAEL CHARLE FAGUNDEZ",
+   "CarneEntra": "68284",
+   "Jug_Entra": "MANUEL ALEJANDRO FERNANDEZ",
+   "camiseta": "13",
+   "minutos": "20"
+  },
+  {
+   "CarneSale": "68621",
+   "Jug_Sale": "NICOLAS ONIRA DEVITTA",
+   "CarneEntra": "67233",
+   "Jug_Entra": "RENZO SAMUEL GENTILIO",
+   "camiseta": "11",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "65468",
+   "Jug_Sale": "IVAN LAUTARO MORALES",
+   "CarneEntra": "68621",
+   "Jug_Entra": "NICOLAS ONIRA DEVITTA",
+   "camiseta": "15",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "67304",
+   "Jug_Sale": "JUAN MANUEL PAZOS",
+   "CarneEntra": "65479",
+   "Jug_Entra": "NAHUEL LUCIANO MONTENEGRO",
+   "camiseta": "20",
+   "minutos": "70"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "60633",
+   "Jug_Sale": "MIRKO ANGEL IBARBURU",
+   "CarneEntra": "60635",
+   "Jug_Entra": "ALEX FERRER",
+   "camiseta": "80",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "57806",
+   "Jug_Sale": "TOMAS ELIZEIRE",
+   "CarneEntra": "57823",
+   "Jug_Entra": "GUILLERMO RODRIGUEZ",
+   "camiseta": "72",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "66424",
+   "Jug_Sale": "JUAN GUICHON",
+   "CarneEntra": "57807",
+   "Jug_Entra": "BENJAMIN BARLOCCI",
+   "camiseta": "14",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "68856",
+   "Jug_Sale": "JUAN VALENTINO BERRUTTI",
+   "CarneEntra": "65911",
+   "Jug_Entra": "SANTINO MERINGOLO",
+   "camiseta": "10",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "57813",
+   "Jug_Sale": "BRUNO CAMADINI",
+   "CarneEntra": "60633",
+   "Jug_Entra": "MIRKO ANGEL IBARBURU",
+   "camiseta": "15",
+   "minutos": "82"
+  },
+  {
+   "CarneSale": "57797",
+   "Jug_Sale": "JUAN CRUZ GÜENA",
+   "CarneEntra": "66424",
+   "Jug_Entra": "JUAN GUICHON",
+   "camiseta": "12",
+   "minutos": "82"
+  },
+  {
+   "CarneSale": "60617",
+   "Jug_Sale": "MATEO SCARONE",
+   "CarneEntra": "68856",
+   "Jug_Entra": "JUAN VALENTINO BERRUTTI",
+   "camiseta": "7",
+   "minutos": "82"
+  },
+  {
+   "CarneSale": "57813",
+   "Jug_Sale": "BRUNO CAMADINI",
+   "CarneEntra": "57806",
+   "Jug_Entra": "TOMAS ELIZEIRE",
+   "camiseta": "32",
+   "minutos": "82"
+  }
+ ],
+ "golesL": [],
+ "golesV": [
+  {
+   "carne": "57455",
+   "Nombre": "DEVIN NOAH SALDAÑA",
+   "minutos": "88",
+   "EnContra": "1"
+  },
+  {
+   "carne": "57455",
+   "Nombre": "DEVIN NOAH SALDAÑA",
+   "minutos": "90",
+   "EnContra": "1"
+  },
+  {
+   "carne": "57797",
+   "Nombre": "JUAN CRUZ GÜENA",
+   "minutos": "8",
+   "EnContra": "1"
+  },
+  {
+   "carne": "57797",
+   "Nombre": "JUAN CRUZ GÜENA",
+   "minutos": "38",
+   "EnContra": "1"
+  },
+  {
+   "carne": "57797",
+   "Nombre": "JUAN CRUZ GÜENA",
+   "minutos": "82",
+   "EnContra": "1"
+  },
+  {
+   "carne": "68856",
+   "Nombre": "JUAN VALENTINO BERRUTTI",
+   "minutos": "24",
+   "EnContra": "1"
+  },
+  {
+   "carne": "68856",
+   "Nombre": "JUAN VALENTINO BERRUTTI",
+   "minutos": "50",
+   "EnContra": "1"
+  },
+  {
+   "carne": "68856",
+   "Nombre": "JUAN VALENTINO BERRUTTI",
+   "minutos": "60",
+   "EnContra": "1"
+  },
+  {
+   "carne": "68856",
+   "Nombre": "JUAN VALENTINO BERRUTTI",
+   "minutos": "70",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

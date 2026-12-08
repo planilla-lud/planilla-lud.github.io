@@ -3,7 +3,7 @@
  "categoria": "sub16",
  "serie": "16O",
  "fecha": 6,
- "fechaHora": "2026-12-04 19:00:00",
+ "fechaHora": "2026-12-04 19:10:00",
  "cancha": "OLD CHRISTIANS CLUB",
  "local": "UNIVERSITARIO VERONES",
  "visitante": "OLD CHRISTIANS CLUB",
@@ -18,8 +18,8 @@
   "rueda": "3",
   "Divisional": "SUB16 ORO",
   "Cancha": "OLD CHRISTIANS CLUB",
-  "Fecha_Inicio": "2026-12-04 20:30:00",
-  "Fecha_fin": "2026-12-04 20:30:00",
+  "Fecha_Inicio": "2026-12-04 21:00:00",
+  "Fecha_fin": "2026-12-04 21:00:00",
   "Locatario": "UNIVERSITARIO VERONES",
   "goles_locatario": "4",
   "puntos_locatario": "3",
@@ -29,11 +29,300 @@
   "walk_over": "0",
   "observaciones": null
  },
- "titularesL": [],
- "titularesV": [],
- "cambiosL": [],
- "cambiosV": [],
- "golesL": [],
+ "titularesL": [
+  {
+   "carne": "62515",
+   "Nombre": "SANTIAGO ACOSTA",
+   "camiseta": "19",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "67436",
+   "Nombre": "FACUNDO NICOLAS ROLIN",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "62519",
+   "Nombre": "TIAGO ZUVELA",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "64345",
+   "Nombre": "ELIAS DAVID MARTINEZ",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "62832",
+   "Nombre": "FRANCO DANIEL PAZ",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "62520",
+   "Nombre": "RODRIGO LIGÜERA",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "68189",
+   "Nombre": "MATEO BENTANCOR",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "68101",
+   "Nombre": "KEVIN SANTIAGO MONTES",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "62532",
+   "Nombre": "AUGUSTO RODRIGUEZ",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "60532",
+   "Nombre": "MANUEL FELIPE PEREIRA",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "62828",
+   "Nombre": "FELIPE DUARTE",
+   "camiseta": "7",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "61958",
+   "Nombre": "EUGENIO RESTANO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "64846",
+   "Nombre": "SANTIAGO LUSSICH",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "62855",
+   "Nombre": "FELIPE PEREZ",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "60379",
+   "Nombre": "JUAN FRANCISCO MILA",
+   "camiseta": "25",
+   "Capitan": ""
+  },
+  {
+   "carne": "62095",
+   "Nombre": "BAUTISTA MAULION",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "68037",
+   "Nombre": "DIEGO LAVISTA",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "62094",
+   "Nombre": "JUAN MARTIN MAGRI",
+   "camiseta": "5",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "65274",
+   "Nombre": "BAUTISTA COSTA",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "65265",
+   "Nombre": "BAUTISTA SHAW",
+   "camiseta": "46",
+   "Capitan": ""
+  },
+  {
+   "carne": "68039",
+   "Nombre": "SANTINO BORRAZAS",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "67536",
+   "Nombre": "LUCAS STORACE",
+   "camiseta": "24",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "62520",
+   "Jug_Sale": "RODRIGO LIGÜERA",
+   "CarneEntra": "62832",
+   "Jug_Entra": "FRANCO DANIEL PAZ",
+   "camiseta": "18",
+   "minutos": "57"
+  },
+  {
+   "CarneSale": "62832",
+   "Jug_Sale": "FRANCO DANIEL PAZ",
+   "CarneEntra": "64022",
+   "Jug_Entra": "BENJAMIN MENDEZ",
+   "camiseta": "17",
+   "minutos": "45"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "62855",
+   "Jug_Sale": "FELIPE PEREZ",
+   "CarneEntra": "65271",
+   "Jug_Entra": "PEDRO JOSE LAPETINA",
+   "camiseta": "4",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "60379",
+   "Jug_Sale": "JUAN FRANCISCO MILA",
+   "CarneEntra": "62229",
+   "Jug_Entra": "FRANCISCO CARDOSO",
+   "camiseta": "4",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "62095",
+   "Jug_Sale": "BAUTISTA MAULION",
+   "CarneEntra": "61957",
+   "Jug_Entra": "JUAN BAUTISTA MARTINEZ",
+   "camiseta": "8",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "68037",
+   "Jug_Sale": "DIEGO LAVISTA",
+   "CarneEntra": "63326",
+   "Jug_Entra": "JOAQUIN MENAFRA",
+   "camiseta": "90",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "62094",
+   "Jug_Sale": "JUAN MARTIN MAGRI",
+   "CarneEntra": "68167",
+   "Jug_Entra": "IGNACIO COMAS",
+   "camiseta": "97",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "65274",
+   "Jug_Sale": "BAUTISTA COSTA",
+   "CarneEntra": "68826",
+   "Jug_Entra": "NICOLAS SCHNECK",
+   "camiseta": "80",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "65265",
+   "Jug_Sale": "BAUTISTA SHAW",
+   "CarneEntra": "65269",
+   "Jug_Entra": "TOMAS LUSSICH",
+   "camiseta": "13",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "68039",
+   "Jug_Sale": "SANTINO BORRAZAS",
+   "CarneEntra": "62854",
+   "Jug_Entra": "JUAN IGNACIO PIVEL",
+   "camiseta": "18",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "67536",
+   "Jug_Sale": "LUCAS STORACE",
+   "CarneEntra": "62096",
+   "Jug_Entra": "APARICIO SUAREZ",
+   "camiseta": "41",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "64846",
+   "Jug_Sale": "SANTIAGO LUSSICH",
+   "CarneEntra": "64680",
+   "Jug_Entra": "JUAN CRUZ LUSSICH",
+   "camiseta": "44",
+   "minutos": "56"
+  },
+  {
+   "CarneSale": "68826",
+   "Jug_Sale": "NICOLAS SCHNECK",
+   "CarneEntra": "68820",
+   "Jug_Entra": "LUCAS BACHINO",
+   "camiseta": "28",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "62096",
+   "Jug_Sale": "APARICIO SUAREZ",
+   "CarneEntra": "64837",
+   "Jug_Entra": "SANTIAGO FERRES",
+   "camiseta": "99",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "65269",
+   "Jug_Sale": "TOMAS LUSSICH",
+   "CarneEntra": "63325",
+   "Jug_Entra": "JUAN MIGUEL REGUSCI",
+   "camiseta": "29",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "63326",
+   "Jug_Sale": "JOAQUIN MENAFRA",
+   "CarneEntra": "65264",
+   "Jug_Entra": "JUANCRUZ STORACE",
+   "camiseta": "20",
+   "minutos": "70"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "60532",
+   "Nombre": "MANUEL FELIPE PEREIRA",
+   "minutos": "29",
+   "EnContra": "0"
+  },
+  {
+   "carne": "62519",
+   "Nombre": "TIAGO ZUVELA",
+   "minutos": "75",
+   "EnContra": "0"
+  },
+  {
+   "carne": "62520",
+   "Nombre": "RODRIGO LIGÜERA",
+   "minutos": "33",
+   "EnContra": "0"
+  },
+  {
+   "carne": "67436",
+   "Nombre": "FACUNDO NICOLAS ROLIN",
+   "minutos": "70",
+   "EnContra": "0"
+  }
+ ],
  "golesV": [],
  "expulsadosL": [],
  "expulsadosV": []

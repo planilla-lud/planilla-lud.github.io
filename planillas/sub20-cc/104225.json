@@ -1,0 +1,254 @@
+{
+ "id": "104225",
+ "categoria": "sub20-cc",
+ "serie": "FCC20",
+ "fecha": 1,
+ "fechaHora": "2026-12-05 19:00:00",
+ "cancha": "()",
+ "local": "CARRASCO POLO CLUB",
+ "visitante": "OLD WOODLANDS CLUB",
+ "gl": 1,
+ "gv": 1,
+ "detalle": {
+  "nro_partido": "7",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "SUB 20 MASCULINO",
+  "rueda": "3",
+  "Divisional": "FINAL COPA CAMPEONES S20",
+  "Cancha": "()",
+  "Fecha_Inicio": "2026-12-05 21:30:00",
+  "Fecha_fin": "2026-12-05 21:30:00",
+  "Locatario": "CARRASCO POLO CLUB",
+  "goles_locatario": "1",
+  "puntos_locatario": "1",
+  "Visitante": "OLD WOODLANDS CLUB",
+  "goles_visitante": "1",
+  "puntos_visitante": "1",
+  "walk_over": "0",
+  "observaciones": " Partido se define desde el punto penal, ganando el equipo de Old Woodlands 3-2."
+ },
+ "titularesL": [
+  {
+   "carne": "68944",
+   "Nombre": "MANUEL EMILIANO RODRIGUEZ",
+   "camiseta": "0",
+   "Capitan": ""
+  },
+  {
+   "carne": "59058",
+   "Nombre": "VALENTIN MANGINI",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "59056",
+   "Nombre": "TOMAS MANGINI",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "56790",
+   "Nombre": "JUAN BAUTISTA GUEDES",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "56786",
+   "Nombre": "JUAN DIEGO CASTELLS",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "56802",
+   "Nombre": "SANTIAGO CARDELINO",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "62036",
+   "Nombre": "FRANCO COLMAN",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "55483",
+   "Nombre": "IGNACIO PAGES",
+   "camiseta": "5",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "59748",
+   "Nombre": "SANTIAGO MENDEZ",
+   "camiseta": "77",
+   "Capitan": ""
+  },
+  {
+   "carne": "57347",
+   "Nombre": "FACUNDO COSTA",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "65460",
+   "Nombre": "JUAN SANTIAGO RADO",
+   "camiseta": "9",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "65071",
+   "Nombre": "MANUEL FELIPE DOMINGUEZ",
+   "camiseta": "32",
+   "Capitan": ""
+  },
+  {
+   "carne": "63286",
+   "Nombre": "ENZO PIGNANELLI",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "65736",
+   "Nombre": "CONSTANTINO JUAN SOTO",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "55093",
+   "Nombre": "TIMOTEO MORELLI",
+   "camiseta": "31",
+   "Capitan": ""
+  },
+  {
+   "carne": "52677",
+   "Nombre": "JUAN MARTIN CANAN",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "52997",
+   "Nombre": "FELIX MARTIN ALVAREZ",
+   "camiseta": "25",
+   "Capitan": ""
+  },
+  {
+   "carne": "55243",
+   "Nombre": "FELIPE LYONNET",
+   "camiseta": "90",
+   "Capitan": ""
+  },
+  {
+   "carne": "62361",
+   "Nombre": "FACUNDO GONZALEZ",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "55084",
+   "Nombre": "FRANCO PIGNANELLI",
+   "camiseta": "14",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "57168",
+   "Nombre": "PEDRO ROMERO",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "59187",
+   "Nombre": "FACUNDO FERNANDEZ",
+   "camiseta": "72",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "56790",
+   "Jug_Sale": "JUAN BAUTISTA GUEDES",
+   "CarneEntra": "62494",
+   "Jug_Entra": "FRANCISCO JESUS GUERRERO",
+   "camiseta": "17",
+   "minutos": "51"
+  },
+  {
+   "CarneSale": "65460",
+   "Jug_Sale": "JUAN SANTIAGO RADO",
+   "CarneEntra": "60825",
+   "Jug_Entra": "THIAGO NAHUEL CORDERO",
+   "camiseta": "88",
+   "minutos": "51"
+  },
+  {
+   "CarneSale": "62036",
+   "Jug_Sale": "FRANCO COLMAN",
+   "CarneEntra": "67160",
+   "Jug_Entra": "AGUSTIN GARI",
+   "camiseta": "21",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "59056",
+   "Jug_Sale": "TOMAS MANGINI",
+   "CarneEntra": "60516",
+   "Jug_Entra": "ENZO BARIZO",
+   "camiseta": "80",
+   "minutos": "94"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "52677",
+   "Jug_Sale": "JUAN MARTIN CANAN",
+   "CarneEntra": "55065",
+   "Jug_Entra": "FELIPE SONEIRA",
+   "camiseta": "77",
+   "minutos": "50"
+  },
+  {
+   "CarneSale": "57168",
+   "Jug_Sale": "PEDRO ROMERO",
+   "CarneEntra": "55097",
+   "Jug_Entra": "ALFONSO FERNANDEZ",
+   "camiseta": "38",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "55093",
+   "Jug_Sale": "TIMOTEO MORELLI",
+   "CarneEntra": "62191",
+   "Jug_Entra": "NICOLAS PIRIZ",
+   "camiseta": "27",
+   "minutos": "87"
+  },
+  {
+   "CarneSale": "52997",
+   "Jug_Sale": "FELIX MARTIN ALVAREZ",
+   "CarneEntra": "57173",
+   "Jug_Entra": "ALFONSO FLEURQUIN",
+   "camiseta": "7",
+   "minutos": "90"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "59748",
+   "Nombre": "SANTIAGO MENDEZ",
+   "minutos": "72",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "59187",
+   "Nombre": "FACUNDO FERNANDEZ",
+   "minutos": "50",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

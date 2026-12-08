@@ -1,31 +1,10 @@
 [
  {
   "serie": "16F",
-  "fechaHora": "2026-11-15 13:30:00",
-  "cancha": "COMPLEJO JUAN XXIII",
-  "local": "LA BLANQUEADA",
-  "visitante": "COLEGIO SANTA ELENA"
- },
- {
-  "serie": "16F",
   "fechaHora": "2026-12-04 19:00:00",
   "cancha": "COMPLEJO LOS NOGALES",
   "local": "ACADEMIA FRM",
   "visitante": "LA BLANQUEADA"
- },
- {
-  "serie": "16O",
-  "fechaHora": "2026-12-06 13:30:00",
-  "cancha": "COMPLEJO WOODLANDS SCHOOL",
-  "local": "CLUB NAUTICO",
-  "visitante": "OLD WOODLANDS CLUB"
- },
- {
-  "serie": "16B",
-  "fechaHora": "2026-12-06 13:30:00",
-  "cancha": "COMPLEJO DFC",
-  "local": "DFC",
-  "visitante": "YAGUARI"
  },
  {
   "serie": "16B",
@@ -33,13 +12,6 @@
   "cancha": "TENIS EL PINAR",
   "local": "TENIS EL PINAR",
   "visitante": "POCO SITIO PLAYA VERDE"
- },
- {
-  "serie": "16C",
-  "fechaHora": "2026-12-06 13:30:00",
-  "cancha": "COMPLEJO RUTA 48",
-  "local": "ESCUELA L.P.",
-  "visitante": "HEBRAICA UNIVERSITARIO"
  },
  {
   "serie": "16F",
@@ -145,13 +117,6 @@
   "cancha": "NO SE JUEGA",
   "local": "DLS CLUB",
   "visitante": "FECHA LIBRE"
- },
- {
-  "serie": "16C",
-  "fechaHora": "2026-12-30 00:00:00",
-  "cancha": "NO SE JUEGA",
-  "local": "NAUTICO CARRASCO Y PUNTA GORDA",
-  "visitante": "PERRY SEXTA UNIVERSITARIO"
  },
  {
   "serie": "16F",

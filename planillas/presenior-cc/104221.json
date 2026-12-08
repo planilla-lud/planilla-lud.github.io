@@ -1,0 +1,281 @@
+{
+ "id": "104221",
+ "categoria": "presenior-cc",
+ "serie": "32TH4",
+ "fecha": 1,
+ "fechaHora": "2026-12-06 09:00:00",
+ "cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+ "local": "CARRASCO LAWN TENNIS",
+ "visitante": "SAN JUAN BAUTISTA",
+ "gl": 1,
+ "gv": 2,
+ "detalle": {
+  "nro_partido": "10",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "PRE-SENIOR MASCULINO",
+  "rueda": "2",
+  "Divisional": "PRESR. COPA DE CAMP. 4tos",
+  "Cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+  "Fecha_Inicio": "2026-12-06 11:15:00",
+  "Fecha_fin": "2026-12-06 11:15:00",
+  "Locatario": "CARRASCO LAWN TENNIS",
+  "goles_locatario": "1",
+  "puntos_locatario": "0",
+  "Visitante": "SAN JUAN BAUTISTA",
+  "goles_visitante": "2",
+  "puntos_visitante": "3",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "63411",
+   "Nombre": "MAURICIO MANASSI",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "29289",
+   "Nombre": "ANKIN APRAHAMIAN",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "18137",
+   "Nombre": "MATIAS VALENTIN ROSENDE",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "29072",
+   "Nombre": "BRUNO RODRIGUEZ",
+   "camiseta": "69",
+   "Capitan": ""
+  },
+  {
+   "carne": "25821",
+   "Nombre": "JOAQUIN MAGALLAN",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "18574",
+   "Nombre": "PABLO AGUSTIN FERNANDEZ",
+   "camiseta": "35",
+   "Capitan": ""
+  },
+  {
+   "carne": "28144",
+   "Nombre": "ANDRES ANTONIO BESIO",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "34400",
+   "Nombre": "CARLOS MANUEL DE MELLO",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "26011",
+   "Nombre": "MAURO GIAMMARCHI",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "23708",
+   "Nombre": "LEANDRO JOSE FERNANDEZ",
+   "camiseta": "46",
+   "Capitan": ""
+  },
+  {
+   "carne": "29653",
+   "Nombre": "MARTIN MUSETTI",
+   "camiseta": "21",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "47924",
+   "Nombre": "NICOLAS CARDOZO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "33796",
+   "Nombre": "HERNAN NUÑEZ",
+   "camiseta": "24",
+   "Capitan": ""
+  },
+  {
+   "carne": "19891",
+   "Nombre": "ANDRES LAMAS",
+   "camiseta": "39",
+   "Capitan": ""
+  },
+  {
+   "carne": "18492",
+   "Nombre": "LEANDRO MAGALLANES",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "31579",
+   "Nombre": "MATIAS JAVIER GONZALEZ",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "41310",
+   "Nombre": "JORGE AGUSTIN VIZCAINO",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "68241",
+   "Nombre": "JUAN PEDRO PACHECO",
+   "camiseta": "45",
+   "Capitan": ""
+  },
+  {
+   "carne": "26404",
+   "Nombre": "FEDERICO DE LEON",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "37683",
+   "Nombre": "PABLO GASTON OLIVERA",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "22171",
+   "Nombre": "MARTIN JAVIER SOSA",
+   "camiseta": "38",
+   "Capitan": ""
+  },
+  {
+   "carne": "32100",
+   "Nombre": "FEDERICO FARACHIO",
+   "camiseta": "7",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "25821",
+   "Jug_Sale": "JOAQUIN MAGALLAN",
+   "CarneEntra": "28371",
+   "Jug_Entra": "MAXIMILIANO JAVIER CRISTIANI",
+   "camiseta": "25",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "29289",
+   "Jug_Sale": "ANKIN APRAHAMIAN",
+   "CarneEntra": "48257",
+   "Jug_Entra": "RODRIGO CABRAL",
+   "camiseta": "14",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "34400",
+   "Jug_Sale": "CARLOS MANUEL DE MELLO",
+   "CarneEntra": "20483",
+   "Jug_Entra": "NICOLAS KARDJIAN",
+   "camiseta": "15",
+   "minutos": "85"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "18492",
+   "Jug_Sale": "LEANDRO MAGALLANES",
+   "CarneEntra": "23529",
+   "Jug_Entra": "SANTIAGO MARIA PUIG",
+   "camiseta": "21",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "31579",
+   "Jug_Sale": "MATIAS JAVIER GONZALEZ",
+   "CarneEntra": "41550",
+   "Jug_Entra": "SEBASTIAN EIRALDI",
+   "camiseta": "11",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "26404",
+   "Jug_Sale": "FEDERICO DE LEON",
+   "CarneEntra": "16998",
+   "Jug_Entra": "IGNACIO GRANDAL",
+   "camiseta": "12",
+   "minutos": "56"
+  },
+  {
+   "CarneSale": "33796",
+   "Jug_Sale": "HERNAN NUÑEZ",
+   "CarneEntra": "26703",
+   "Jug_Entra": "ANDRES CAZALES",
+   "camiseta": "9",
+   "minutos": "62"
+  },
+  {
+   "CarneSale": "26404",
+   "Jug_Sale": "FEDERICO DE LEON",
+   "CarneEntra": "25371",
+   "Jug_Entra": "SANTIAGO RAMIS",
+   "camiseta": "6",
+   "minutos": "79"
+  },
+  {
+   "CarneSale": "32100",
+   "Jug_Sale": "FEDERICO FARACHIO",
+   "CarneEntra": "31447",
+   "Jug_Entra": "DAVID PEREZ",
+   "camiseta": "10",
+   "minutos": "94"
+  },
+  {
+   "CarneSale": "22171",
+   "Jug_Sale": "MARTIN JAVIER SOSA",
+   "CarneEntra": "27951",
+   "Jug_Entra": "JONATHAN FRANCISCO LEMOS",
+   "camiseta": "33",
+   "minutos": "97"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "23708",
+   "Nombre": "LEANDRO JOSE FERNANDEZ",
+   "minutos": "32",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "32100",
+   "Nombre": "FEDERICO FARACHIO",
+   "minutos": "77",
+   "EnContra": "1"
+  },
+  {
+   "carne": "68241",
+   "Nombre": "JUAN PEDRO PACHECO",
+   "minutos": "89",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": [
+  {
+   "Nombre": "LEANDRO MAGALLANES",
+   "observaciones": ""
+  }
+ ]
+}

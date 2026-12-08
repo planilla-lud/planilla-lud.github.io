@@ -3,7 +3,7 @@
  "categoria": "sub16",
  "serie": "16P",
  "fecha": 6,
- "fechaHora": "2026-12-04 21:00:00",
+ "fechaHora": "2026-12-04 21:15:00",
  "cancha": "PICHINCHA",
  "local": "LA ESCALINATA",
  "visitante": "TACUAREMBO UNIVERSITARIO",
@@ -18,8 +18,8 @@
   "rueda": "3",
   "Divisional": "SUB16 PLATA",
   "Cancha": "PICHINCHA",
-  "Fecha_Inicio": "2026-12-04 22:30:00",
-  "Fecha_fin": "2026-12-04 22:30:00",
+  "Fecha_Inicio": "2026-12-04 22:45:00",
+  "Fecha_fin": "2026-12-04 22:45:00",
   "Locatario": "LA ESCALINATA",
   "goles_locatario": "2",
   "puntos_locatario": "0",
@@ -29,12 +29,317 @@
   "walk_over": "0",
   "observaciones": null
  },
- "titularesL": [],
- "titularesV": [],
- "cambiosL": [],
- "cambiosV": [],
- "golesL": [],
- "golesV": [],
- "expulsadosL": [],
+ "titularesL": [
+  {
+   "carne": "69014",
+   "Nombre": "RAMIRO NUÑEZ",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "62878",
+   "Nombre": "SANTIAGO TORRES",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "65088",
+   "Nombre": "JUAN IGNACIO FONSECA",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "65089",
+   "Nombre": "IGNACIO VARELA",
+   "camiseta": "4",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "65087",
+   "Nombre": "GUILLERMO CACERES",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "63557",
+   "Nombre": "MANUEL CANTERA",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "62895",
+   "Nombre": "ALEK MOURADIAN",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "65553",
+   "Nombre": "FEDERICO SURRA",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "67911",
+   "Nombre": "JUAN BAUTISTA SCOTTI",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "63376",
+   "Nombre": "JOAQUIN BUSTOS",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "65086",
+   "Nombre": "JUAN MANUEL FERNANDEZ",
+   "camiseta": "17",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "67833",
+   "Nombre": "EMILIANO COR",
+   "camiseta": "99",
+   "Capitan": ""
+  },
+  {
+   "carne": "66916",
+   "Nombre": "THIAGO MARTIN QUIRICO",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "66912",
+   "Nombre": "RODRIGO SANCHEZ",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "66914",
+   "Nombre": "VICENTE BERRIEL",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "65277",
+   "Nombre": "THIAGO CALCAGNO",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "66756",
+   "Nombre": "BAUTISTA FUENTES",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "66753",
+   "Nombre": "ISMAEL ALEJANDRO IFRAN",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "66750",
+   "Nombre": "EMILIANO MOLINA",
+   "camiseta": "67",
+   "Capitan": ""
+  },
+  {
+   "carne": "66917",
+   "Nombre": "JUAN IGNACIO ADORIAN",
+   "camiseta": "76",
+   "Capitan": ""
+  },
+  {
+   "carne": "66918",
+   "Nombre": "SIMON BADIA",
+   "camiseta": "11",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "67829",
+   "Nombre": "MANUEL RAMIREZ",
+   "camiseta": "7",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "63376",
+   "Jug_Sale": "JOAQUIN BUSTOS",
+   "CarneEntra": "65524",
+   "Jug_Entra": "FRANCO TOMAS NUÑEZ",
+   "camiseta": "11",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "65087",
+   "Jug_Sale": "GUILLERMO CACERES",
+   "CarneEntra": "65521",
+   "Jug_Entra": "MAXIMO CAL",
+   "camiseta": "27",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "65088",
+   "Jug_Sale": "JUAN IGNACIO FONSECA",
+   "CarneEntra": "65082",
+   "Jug_Entra": "ALFONSO GERVAZ",
+   "camiseta": "2",
+   "minutos": "52"
+  },
+  {
+   "CarneSale": "67911",
+   "Jug_Sale": "JUAN BAUTISTA SCOTTI",
+   "CarneEntra": "62887",
+   "Jug_Entra": "AGUSTIN VIERA",
+   "camiseta": "91",
+   "minutos": "67"
+  },
+  {
+   "CarneSale": "65086",
+   "Jug_Sale": "JUAN MANUEL FERNANDEZ",
+   "CarneEntra": "65087",
+   "Jug_Entra": "GUILLERMO CACERES",
+   "camiseta": "19",
+   "minutos": "67"
+  },
+  {
+   "CarneSale": "62878",
+   "Jug_Sale": "SANTIAGO TORRES",
+   "CarneEntra": "63376",
+   "Jug_Entra": "JOAQUIN BUSTOS",
+   "camiseta": "9",
+   "minutos": "74"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "66916",
+   "Jug_Sale": "THIAGO MARTIN QUIRICO",
+   "CarneEntra": "66750",
+   "Jug_Entra": "EMILIANO MOLINA",
+   "camiseta": "67",
+   "minutos": "20"
+  },
+  {
+   "CarneSale": "66912",
+   "Jug_Sale": "RODRIGO SANCHEZ",
+   "CarneEntra": "67834",
+   "Jug_Entra": "MANUEL TALLAC",
+   "camiseta": "19",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "66756",
+   "Jug_Sale": "BAUTISTA FUENTES",
+   "CarneEntra": "66918",
+   "Jug_Entra": "SIMON BADIA",
+   "camiseta": "30",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "66750",
+   "Jug_Sale": "EMILIANO MOLINA",
+   "CarneEntra": "67214",
+   "Jug_Entra": "PEDRO AMATUZZI",
+   "camiseta": "8",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "66917",
+   "Jug_Sale": "JUAN IGNACIO ADORIAN",
+   "CarneEntra": "67217",
+   "Jug_Entra": "NICOLAS CASTELLUCCIO",
+   "camiseta": "3",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "66918",
+   "Jug_Sale": "SIMON BADIA",
+   "CarneEntra": "67837",
+   "Jug_Entra": "JUAN IGNACIO MENENDEZ",
+   "camiseta": "10",
+   "minutos": "40"
+  },
+  {
+   "CarneSale": "66918",
+   "Jug_Sale": "SIMON BADIA",
+   "CarneEntra": "66917",
+   "Jug_Entra": "JUAN IGNACIO ADORIAN",
+   "camiseta": "76",
+   "minutos": "20"
+  },
+  {
+   "CarneSale": "65277",
+   "Jug_Sale": "THIAGO CALCAGNO",
+   "CarneEntra": "66756",
+   "Jug_Entra": "BAUTISTA FUENTES",
+   "camiseta": "6",
+   "minutos": "20"
+  },
+  {
+   "CarneSale": "66753",
+   "Jug_Sale": "ISMAEL ALEJANDRO IFRAN",
+   "CarneEntra": "66912",
+   "Jug_Entra": "RODRIGO SANCHEZ",
+   "camiseta": "2",
+   "minutos": "20"
+  },
+  {
+   "CarneSale": "67829",
+   "Jug_Sale": "MANUEL RAMIREZ",
+   "CarneEntra": "66918",
+   "Jug_Entra": "SIMON BADIA",
+   "camiseta": "14",
+   "minutos": "30"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "65086",
+   "Nombre": "JUAN MANUEL FERNANDEZ",
+   "minutos": "14",
+   "EnContra": "0"
+  },
+  {
+   "carne": "65089",
+   "Nombre": "IGNACIO VARELA",
+   "minutos": "23",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "67214",
+   "Nombre": "PEDRO AMATUZZI",
+   "minutos": "64",
+   "EnContra": "1"
+  },
+  {
+   "carne": "67829",
+   "Nombre": "MANUEL RAMIREZ",
+   "minutos": "70",
+   "EnContra": "1"
+  },
+  {
+   "carne": "67837",
+   "Nombre": "JUAN IGNACIO MENENDEZ",
+   "minutos": "57",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [
+  {
+   "Nombre": "GUILLERMO CACERES",
+   "observaciones": ""
+  },
+  {
+   "Nombre": "FEDERICO SURRA",
+   "observaciones": ""
+  }
+ ],
  "expulsadosV": []
 }

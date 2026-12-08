@@ -1,0 +1,342 @@
+{
+ "id": "104227",
+ "categoria": "sub18",
+ "serie": "18P",
+ "fecha": 6,
+ "fechaHora": "2026-12-06 11:30:00",
+ "cancha": "VILLA MARIA",
+ "local": "DEPORTIVO MORON",
+ "visitante": "DEPORTIVO LS UNIVERSITARIO",
+ "gl": 4,
+ "gv": 0,
+ "detalle": {
+  "nro_partido": "396",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB 18 ",
+  "categoria": "SUB 18 MASCULINO",
+  "rueda": "3",
+  "Divisional": "SUB18 PLATA",
+  "Cancha": "VILLA MARIA",
+  "Fecha_Inicio": "2026-12-06 13:20:00",
+  "Fecha_fin": "2026-12-06 13:20:00",
+  "Locatario": "DEPORTIVO MORON",
+  "goles_locatario": "4",
+  "puntos_locatario": "3",
+  "Visitante": "DEPORTIVO LS UNIVERSITARIO",
+  "goles_visitante": "0",
+  "puntos_visitante": "0",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "61996",
+   "Nombre": "JUAN MATEO MAGUNA",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "63643",
+   "Nombre": "MATEO FAULORD",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "57790",
+   "Nombre": "FELIPE VALENTIN GARI",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "61178",
+   "Nombre": "BENJAMIN OLIVERA",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "64944",
+   "Nombre": "VALENTINO DECIA",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "61144",
+   "Nombre": "FACUNDO LUIS D’AMICO",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "57780",
+   "Nombre": "DIEGO BETTINELLI",
+   "camiseta": "10",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "68022",
+   "Nombre": "FACUNDO SEBASTIAN VILLAGRAN",
+   "camiseta": "26",
+   "Capitan": ""
+  },
+  {
+   "carne": "68258",
+   "Nombre": "MAXIMILIANO CUBA",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "58621",
+   "Nombre": "JUAN IGNACIO DUFFAU",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "66111",
+   "Nombre": "MATIAS PEPELESCOV",
+   "camiseta": "3",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "64302",
+   "Nombre": "MANUEL TASENDE",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "60212",
+   "Nombre": "VALENTIN RODRIGUEZ",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "59981",
+   "Nombre": "JUAN PABLO PORTA",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "66726",
+   "Nombre": "FACUNDO BIQUE",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "67080",
+   "Nombre": "LUCIANO DAVID MOURA",
+   "camiseta": "26",
+   "Capitan": ""
+  },
+  {
+   "carne": "60293",
+   "Nombre": "JOAQUIN PASSADORE",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "59411",
+   "Nombre": "TIAGO MARTIN RAYMONDO",
+   "camiseta": "41",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "59417",
+   "Nombre": "BENJAMIN ALVAREZ",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "67172",
+   "Nombre": "JOAQUIN ACOSTA",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "61696",
+   "Nombre": "SANTIAGO CHA",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "67085",
+   "Nombre": "SANTINO IPARRAGUIRRE",
+   "camiseta": "8",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "57790",
+   "Jug_Sale": "FELIPE VALENTIN GARI",
+   "CarneEntra": "59260",
+   "Jug_Entra": "ALFONSO VERDUN",
+   "camiseta": "7",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "61178",
+   "Jug_Sale": "BENJAMIN OLIVERA",
+   "CarneEntra": "66813",
+   "Jug_Entra": "EXCER JOSE MONTILLA",
+   "camiseta": "13",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "64944",
+   "Jug_Sale": "VALENTINO DECIA",
+   "CarneEntra": "64937",
+   "Jug_Entra": "IGNACIO CASADO CASADO",
+   "camiseta": "27",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "61144",
+   "Jug_Sale": "FACUNDO LUIS D’AMICO",
+   "CarneEntra": "66249",
+   "Jug_Entra": "FACUNDO DIAZ",
+   "camiseta": "17",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "57780",
+   "Jug_Sale": "DIEGO BETTINELLI",
+   "CarneEntra": "58771",
+   "Jug_Entra": "ALEJO RODRIGUEZ",
+   "camiseta": "4",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "68022",
+   "Jug_Sale": "FACUNDO SEBASTIAN VILLAGRAN",
+   "CarneEntra": "57778",
+   "Jug_Entra": "MANUEL CAMPOS",
+   "camiseta": "14",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "68258",
+   "Jug_Sale": "MAXIMILIANO CUBA",
+   "CarneEntra": "68658",
+   "Jug_Entra": "SANTINO GOMEZ",
+   "camiseta": "20",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "58621",
+   "Jug_Sale": "JUAN IGNACIO DUFFAU",
+   "CarneEntra": "58390",
+   "Jug_Entra": "LUCAS EMILIANO MESSERE",
+   "camiseta": "28",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "66111",
+   "Jug_Sale": "MATIAS PEPELESCOV",
+   "CarneEntra": "57779",
+   "Jug_Entra": "NICOLAS LLANES",
+   "camiseta": "6",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "63643",
+   "Jug_Sale": "MATEO FAULORD",
+   "CarneEntra": "68022",
+   "Jug_Entra": "FACUNDO SEBASTIAN VILLAGRAN",
+   "camiseta": "26",
+   "minutos": "55"
+  },
+  {
+   "CarneSale": "58390",
+   "Jug_Sale": "LUCAS EMILIANO MESSERE",
+   "CarneEntra": "68258",
+   "Jug_Entra": "MAXIMILIANO CUBA",
+   "camiseta": "21",
+   "minutos": "85"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "67085",
+   "Jug_Sale": "SANTINO IPARRAGUIRRE",
+   "CarneEntra": "59433",
+   "Jug_Entra": "TOMAS SEBASTIAN FRANCO",
+   "camiseta": "18",
+   "minutos": "33"
+  },
+  {
+   "CarneSale": "67172",
+   "Jug_Sale": "JOAQUIN ACOSTA",
+   "CarneEntra": "61026",
+   "Jug_Entra": "MANUEL BARRERA",
+   "camiseta": "9",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "59981",
+   "Jug_Sale": "JUAN PABLO PORTA",
+   "CarneEntra": "67085",
+   "Jug_Entra": "SANTINO IPARRAGUIRRE",
+   "camiseta": "8",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "59433",
+   "Jug_Sale": "TOMAS SEBASTIAN FRANCO",
+   "CarneEntra": "67172",
+   "Jug_Entra": "JOAQUIN ACOSTA",
+   "camiseta": "17",
+   "minutos": "55"
+  },
+  {
+   "CarneSale": "66726",
+   "Jug_Sale": "FACUNDO BIQUE",
+   "CarneEntra": "59981",
+   "Jug_Entra": "JUAN PABLO PORTA",
+   "camiseta": "15",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "59417",
+   "Jug_Sale": "BENJAMIN ALVAREZ",
+   "CarneEntra": "66726",
+   "Jug_Entra": "FACUNDO BIQUE",
+   "camiseta": "20",
+   "minutos": "70"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "57790",
+   "Nombre": "FELIPE VALENTIN GARI",
+   "minutos": "3",
+   "EnContra": "0"
+  },
+  {
+   "carne": "57790",
+   "Nombre": "FELIPE VALENTIN GARI",
+   "minutos": "15",
+   "EnContra": "0"
+  },
+  {
+   "carne": "64944",
+   "Nombre": "VALENTINO DECIA",
+   "minutos": "19",
+   "EnContra": "0"
+  },
+  {
+   "carne": "64944",
+   "Nombre": "VALENTINO DECIA",
+   "minutos": "45",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [],
+ "expulsadosL": [],
+ "expulsadosV": [
+  {
+   "Nombre": "LUCIANO DAVID MOURA",
+   "observaciones": ""
+  }
+ ]
+}

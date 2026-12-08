@@ -1,0 +1,312 @@
+{
+ "id": "104222",
+ "categoria": "presenior-cc",
+ "serie": "32TH4",
+ "fecha": 1,
+ "fechaHora": "2026-12-06 09:00:00",
+ "cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+ "local": "ALEMAN UNIVERSITARIO",
+ "visitante": "OLD BOYS CLUB",
+ "gl": 0,
+ "gv": 3,
+ "detalle": {
+  "nro_partido": "11",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "PRE-SENIOR MASCULINO",
+  "rueda": "2",
+  "Divisional": "PRESR. COPA DE CAMP. 4tos",
+  "Cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+  "Fecha_Inicio": "2026-12-06 11:00:00",
+  "Fecha_fin": "2026-12-06 11:00:00",
+  "Locatario": "ALEMAN UNIVERSITARIO",
+  "goles_locatario": "0",
+  "puntos_locatario": "0",
+  "Visitante": "OLD BOYS CLUB",
+  "goles_visitante": "3",
+  "puntos_visitante": "3",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "26521",
+   "Nombre": "SEBASTIAN DE AZPITARTE",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "27147",
+   "Nombre": "JUAN IGNACIO LEONE",
+   "camiseta": "99",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "39835",
+   "Nombre": "FRANCISCO HELMUT QUINCKE",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "28020",
+   "Nombre": "JOAQUIN JOSE CURA",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "30718",
+   "Nombre": "RUDOLF RAUHUT",
+   "camiseta": "92",
+   "Capitan": ""
+  },
+  {
+   "carne": "38064",
+   "Nombre": "TEOFILO SCHAICH",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "31527",
+   "Nombre": "ANDRES BERNARDO LEGNANI",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "29507",
+   "Nombre": "ANTONIO SOTO",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "32273",
+   "Nombre": "NICOLAS SCHAICH",
+   "camiseta": "31",
+   "Capitan": ""
+  },
+  {
+   "carne": "23517",
+   "Nombre": "ALEXANDER REINER KOSSMANN",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "27930",
+   "Nombre": "SANTIAGO DE AZPITARTE",
+   "camiseta": "13",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "22548",
+   "Nombre": "FRANCISCO MARIA BOSCH",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "26390",
+   "Nombre": "ROBERTO MATIAS GIMENEZ",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "33900",
+   "Nombre": "SANTIAGO ARANCIBIA",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "26389",
+   "Nombre": "MARTIN JOSE DONAGARAY",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "26591",
+   "Nombre": "FELIPE DE SANTIAGO",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "49522",
+   "Nombre": "MATEO PEREIRA",
+   "camiseta": "94",
+   "Capitan": ""
+  },
+  {
+   "carne": "36432",
+   "Nombre": "ALBERTO FELIZ INCIARTE",
+   "camiseta": "23",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "26395",
+   "Nombre": "SANTIAGO JOSE DE HAEDO",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "31088",
+   "Nombre": "ELBIO MARIA FERNANDEZ",
+   "camiseta": "32",
+   "Capitan": ""
+  },
+  {
+   "carne": "28182",
+   "Nombre": "ALFREDO AROCENA",
+   "camiseta": "31",
+   "Capitan": ""
+  },
+  {
+   "carne": "26972",
+   "Nombre": "JUAN MANUEL MUSETTI",
+   "camiseta": "9",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "27930",
+   "Jug_Sale": "SANTIAGO DE AZPITARTE",
+   "CarneEntra": "39836",
+   "Jug_Entra": "NICOLAS ALEJANDRO BORDAGORRI",
+   "camiseta": "71",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "26521",
+   "Jug_Sale": "SEBASTIAN DE AZPITARTE",
+   "CarneEntra": "40039",
+   "Jug_Entra": "ANDRES FORTE",
+   "camiseta": "93",
+   "minutos": "33"
+  },
+  {
+   "CarneSale": "29507",
+   "Jug_Sale": "ANTONIO SOTO",
+   "CarneEntra": "27961",
+   "Jug_Entra": "JUAN MANUEL SCHAICH",
+   "camiseta": "7",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "27147",
+   "Jug_Sale": "JUAN IGNACIO LEONE",
+   "CarneEntra": "57860",
+   "Jug_Entra": "ALFRED GOLLER",
+   "camiseta": "6",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "30718",
+   "Jug_Sale": "RUDOLF RAUHUT",
+   "CarneEntra": "27970",
+   "Jug_Entra": "FELIPE GIRIBALDI",
+   "camiseta": "87",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "28020",
+   "Jug_Sale": "JOAQUIN JOSE CURA",
+   "CarneEntra": "28376",
+   "Jug_Entra": "JUAN MANUEL ROMERO",
+   "camiseta": "17",
+   "minutos": "85"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "28182",
+   "Jug_Sale": "ALFREDO AROCENA",
+   "CarneEntra": "26980",
+   "Jug_Entra": "SANTIAGO NIELS SHAW",
+   "camiseta": "6",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "31088",
+   "Jug_Sale": "ELBIO MARIA FERNANDEZ",
+   "CarneEntra": "25060",
+   "Jug_Entra": "NICOLAS RUEDA",
+   "camiseta": "8",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "26591",
+   "Jug_Sale": "FELIPE DE SANTIAGO",
+   "CarneEntra": "29672",
+   "Jug_Entra": "JUAN MARIA OREGGIA",
+   "camiseta": "16",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "22548",
+   "Jug_Sale": "FRANCISCO MARIA BOSCH",
+   "CarneEntra": "35712",
+   "Jug_Entra": "JOAQUIN FERNANDO GONZALEZ",
+   "camiseta": "10",
+   "minutos": "43"
+  },
+  {
+   "CarneSale": "49522",
+   "Jug_Sale": "MATEO PEREIRA",
+   "CarneEntra": "29696",
+   "Jug_Entra": "FRANCISCO LOPEZ",
+   "camiseta": "92",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "33900",
+   "Jug_Sale": "SANTIAGO ARANCIBIA",
+   "CarneEntra": "26397",
+   "Jug_Entra": "TIMOTEO OLIVERA",
+   "camiseta": "3",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "26395",
+   "Jug_Sale": "SANTIAGO JOSE DE HAEDO",
+   "CarneEntra": "28292",
+   "Jug_Entra": "FRANCISCO CEA",
+   "camiseta": "11",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "26972",
+   "Jug_Sale": "JUAN MANUEL MUSETTI",
+   "CarneEntra": "34613",
+   "Jug_Entra": "DIEGO MARIA CROSA",
+   "camiseta": "15",
+   "minutos": "70"
+  }
+ ],
+ "golesL": [],
+ "golesV": [
+  {
+   "carne": "26395",
+   "Nombre": "SANTIAGO JOSE DE HAEDO",
+   "minutos": "30",
+   "EnContra": "1"
+  },
+  {
+   "carne": "26972",
+   "Nombre": "JUAN MANUEL MUSETTI",
+   "minutos": "60",
+   "EnContra": "1"
+  },
+  {
+   "carne": "28182",
+   "Nombre": "ALFREDO AROCENA",
+   "minutos": "31",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [
+  {
+   "Nombre": "FRANCISCO HELMUT QUINCKE",
+   "observaciones": ""
+  }
+ ],
+ "expulsadosV": []
+}

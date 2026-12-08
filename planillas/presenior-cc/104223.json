@@ -1,0 +1,308 @@
+{
+ "id": "104223",
+ "categoria": "presenior-cc",
+ "serie": "32TH4",
+ "fecha": 1,
+ "fechaHora": "2026-12-06 09:00:00",
+ "cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+ "local": "CENTRO CRISTOBAL COLON",
+ "visitante": "JUAN XXIII",
+ "gl": 2,
+ "gv": 1,
+ "detalle": {
+  "nro_partido": "12",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "PRE-SENIOR MASCULINO",
+  "rueda": "2",
+  "Divisional": "PRESR. COPA DE CAMP. 4tos",
+  "Cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+  "Fecha_Inicio": "2026-12-06 10:50:00",
+  "Fecha_fin": "2026-12-06 10:50:00",
+  "Locatario": "CENTRO CRISTOBAL COLON",
+  "goles_locatario": "2",
+  "puntos_locatario": "3",
+  "Visitante": "JUAN XXIII",
+  "goles_visitante": "1",
+  "puntos_visitante": "0",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "29107",
+   "Nombre": "FABRIZIO DANIEL BORSANI",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "35668",
+   "Nombre": "MATTIAS JOAN ALVEZ",
+   "camiseta": "24",
+   "Capitan": ""
+  },
+  {
+   "carne": "45399",
+   "Nombre": "MATIAS DANIEL AGUIRREZABAL",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "24898",
+   "Nombre": "MATIAS SENTANARO",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "31583",
+   "Nombre": "ADRIAN MAYOR",
+   "camiseta": "25",
+   "Capitan": ""
+  },
+  {
+   "carne": "40038",
+   "Nombre": "EMILIANO DARIO WUNSCH",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "31424",
+   "Nombre": "DIEGO ALBERTO LOPEZ",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "59789",
+   "Nombre": "DANIEL LUZ",
+   "camiseta": "70",
+   "Capitan": ""
+  },
+  {
+   "carne": "28194",
+   "Nombre": "CHRISTIAN GABRIEL QUINTERO",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "30355",
+   "Nombre": "SEBASTIAN SANTOS",
+   "camiseta": "28",
+   "Capitan": ""
+  },
+  {
+   "carne": "28196",
+   "Nombre": "WALTER GUILLERMO RIVERO",
+   "camiseta": "7",
+   "Capitan": "(C)"
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "36530",
+   "Nombre": "MATIAS IROLDI",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "27083",
+   "Nombre": "NICOLAS DIEGO MOURE",
+   "camiseta": "31",
+   "Capitan": ""
+  },
+  {
+   "carne": "21348",
+   "Nombre": "PABLO CORREA",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "33743",
+   "Nombre": "DIEGO CAYOTA",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "54395",
+   "Nombre": "ANDRES VECINO",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "21478",
+   "Nombre": "RENZO SEBASTIAN CHIMELIR",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "37774",
+   "Nombre": "RICHARD FERNANDO BARBOZA",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "28086",
+   "Nombre": "GUZMAN PRESNO",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "29899",
+   "Nombre": "ALEJANDRO PUCHIELE",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "21269",
+   "Nombre": "ALFONSO LUIS VIDAL",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "18778",
+   "Nombre": "SANTIAGO WALTER CAMPO",
+   "camiseta": "7",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "28194",
+   "Jug_Sale": "CHRISTIAN GABRIEL QUINTERO",
+   "CarneEntra": "30822",
+   "Jug_Entra": "MAXIMILIANO GABRIEL CODEVILA",
+   "camiseta": "92",
+   "minutos": "55"
+  },
+  {
+   "CarneSale": "30355",
+   "Jug_Sale": "SEBASTIAN SANTOS",
+   "CarneEntra": "36351",
+   "Jug_Entra": "DANIEL ALEJANDRO TUCUNA",
+   "camiseta": "99",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "35668",
+   "Jug_Sale": "MATTIAS JOAN ALVEZ",
+   "CarneEntra": "27306",
+   "Jug_Entra": "FABRICIO GASTON BONILLA",
+   "camiseta": "17",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "59789",
+   "Jug_Sale": "DANIEL LUZ",
+   "CarneEntra": "41674",
+   "Jug_Entra": "GERMAN ARAUJO",
+   "camiseta": "13",
+   "minutos": "61"
+  },
+  {
+   "CarneSale": "24898",
+   "Jug_Sale": "MATIAS SENTANARO",
+   "CarneEntra": "34452",
+   "Jug_Entra": "BRUNO SANTIAGO MARITATO",
+   "camiseta": "11",
+   "minutos": "77"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "21348",
+   "Jug_Sale": "PABLO CORREA",
+   "CarneEntra": "35845",
+   "Jug_Entra": "GABRIEL TARUSELLI",
+   "camiseta": "27",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "33743",
+   "Jug_Sale": "DIEGO CAYOTA",
+   "CarneEntra": "28887",
+   "Jug_Entra": "JAVIER URRESTARAZU",
+   "camiseta": "5",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "54395",
+   "Jug_Sale": "ANDRES VECINO",
+   "CarneEntra": "30983",
+   "Jug_Entra": "RENZO LUCAS",
+   "camiseta": "10",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "21478",
+   "Jug_Sale": "RENZO SEBASTIAN CHIMELIR",
+   "CarneEntra": "40583",
+   "Jug_Entra": "NICOLAS BRANCATO",
+   "camiseta": "14",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "36530",
+   "Jug_Sale": "MATIAS IROLDI",
+   "CarneEntra": "22065",
+   "Jug_Entra": "PABLO JAVIER VERGES",
+   "camiseta": "10",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "37774",
+   "Jug_Sale": "RICHARD FERNANDO BARBOZA",
+   "CarneEntra": "32536",
+   "Jug_Entra": "DIEGO ALBERTO PEREZ",
+   "camiseta": "12",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "29899",
+   "Jug_Sale": "ALEJANDRO PUCHIELE",
+   "CarneEntra": "22120",
+   "Jug_Entra": "SANTIAGO ESCOBAR",
+   "camiseta": "24",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "21269",
+   "Jug_Sale": "ALFONSO LUIS VIDAL",
+   "CarneEntra": "33489",
+   "Jug_Entra": "JUAN MANUEL YAÑEZ",
+   "camiseta": "4",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "18778",
+   "Jug_Sale": "SANTIAGO WALTER CAMPO",
+   "CarneEntra": "53016",
+   "Jug_Entra": "MIKAEL DEMIRDJIAN",
+   "camiseta": "17",
+   "minutos": "45"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "24898",
+   "Nombre": "MATIAS SENTANARO",
+   "minutos": "53",
+   "EnContra": "0"
+  },
+  {
+   "carne": "28196",
+   "Nombre": "WALTER GUILLERMO RIVERO",
+   "minutos": "71",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "18778",
+   "Nombre": "SANTIAGO WALTER CAMPO",
+   "minutos": "43",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

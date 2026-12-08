@@ -18,8 +18,8 @@
   "rueda": "3",
   "Divisional": "SUB18 ORO",
   "Cancha": "ST. BRENDANS",
-  "Fecha_Inicio": "2026-12-04 20:30:00",
-  "Fecha_fin": "2026-12-04 20:30:00",
+  "Fecha_Inicio": "2026-12-04 20:49:00",
+  "Fecha_fin": "2026-12-04 20:49:00",
   "Locatario": "OLD BRENDANS CLUB",
   "goles_locatario": "4",
   "puntos_locatario": "3",
@@ -29,12 +29,242 @@
   "walk_over": "0",
   "observaciones": null
  },
- "titularesL": [],
- "titularesV": [],
- "cambiosL": [],
- "cambiosV": [],
- "golesL": [],
- "golesV": [],
+ "titularesL": [
+  {
+   "carne": "57034",
+   "Nombre": "LUCA BURGHI",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "57835",
+   "Nombre": "ALFONSO ZAMBRANO",
+   "camiseta": "14",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "56688",
+   "Nombre": "TOMAS PASSADORE",
+   "camiseta": "34",
+   "Capitan": ""
+  },
+  {
+   "carne": "58427",
+   "Nombre": "FACUNDO FIORE",
+   "camiseta": "25",
+   "Capitan": ""
+  },
+  {
+   "carne": "63255",
+   "Nombre": "JOAQUIN YAGODA",
+   "camiseta": "33",
+   "Capitan": ""
+  },
+  {
+   "carne": "57838",
+   "Nombre": "SANTINO DANTONIO",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "57837",
+   "Nombre": "TOMAS ASTIAZARAN",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "56510",
+   "Nombre": "JULIO PATRICIO JAKOB",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "65485",
+   "Nombre": "FRANCISCO CAYAFA",
+   "camiseta": "24",
+   "Capitan": ""
+  },
+  {
+   "carne": "58479",
+   "Nombre": "TOMAS TELLERIA",
+   "camiseta": "26",
+   "Capitan": ""
+  },
+  {
+   "carne": "58004",
+   "Nombre": "TIAGO KAMINIETZKY",
+   "camiseta": "66",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "62933",
+   "Nombre": "JUAN DIEGO ACOSTA",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "67545",
+   "Nombre": "JOAQUIN TEO FUSTES",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "59055",
+   "Nombre": "JUAN PABLO MIGUEZ",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "62908",
+   "Nombre": "MATHEUS JOSE DE MORAES",
+   "camiseta": "79",
+   "Capitan": ""
+  },
+  {
+   "carne": "62890",
+   "Nombre": "BAUTISTA ALBERTO SPENCER",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "60829",
+   "Nombre": "SANTIAGO MORALES",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "59049",
+   "Nombre": "SANTIAGO CABRERA",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "68860",
+   "Nombre": "IGNACIO DUARTE",
+   "camiseta": "77",
+   "Capitan": ""
+  },
+  {
+   "carne": "60754",
+   "Nombre": "FELIPE DIAZ",
+   "camiseta": "80",
+   "Capitan": ""
+  },
+  {
+   "carne": "58923",
+   "Nombre": "MATEO CORREA",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "67689",
+   "Nombre": "FELIPE FAHRADJIAN",
+   "camiseta": "19",
+   "Capitan": "(C)"
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "56510",
+   "Jug_Sale": "JULIO PATRICIO JAKOB",
+   "CarneEntra": "60472",
+   "Jug_Entra": "SANCHO CONTI",
+   "camiseta": "10",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "56688",
+   "Jug_Sale": "TOMAS PASSADORE",
+   "CarneEntra": "57836",
+   "Jug_Entra": "JUAN MANUEL ABELLA",
+   "camiseta": "18",
+   "minutos": "77"
+  },
+  {
+   "CarneSale": "65485",
+   "Jug_Sale": "FRANCISCO CAYAFA",
+   "CarneEntra": "62978",
+   "Jug_Entra": "LUCAS CAPLIVSCHI",
+   "camiseta": "29",
+   "minutos": "85"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "68860",
+   "Jug_Sale": "IGNACIO DUARTE",
+   "CarneEntra": "68381",
+   "Jug_Entra": "FRANCO VALENTIN LIMA",
+   "camiseta": "77",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "67689",
+   "Jug_Sale": "FELIPE FAHRADJIAN",
+   "CarneEntra": "68722",
+   "Jug_Entra": "FABRICIO MANUEL RABELA",
+   "camiseta": "19",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "58923",
+   "Jug_Sale": "MATEO CORREA",
+   "CarneEntra": "67689",
+   "Jug_Entra": "FELIPE FAHRADJIAN",
+   "camiseta": "77",
+   "minutos": "80"
+  },
+  {
+   "CarneSale": "59049",
+   "Jug_Sale": "SANTIAGO CABRERA",
+   "CarneEntra": "68860",
+   "Jug_Entra": "IGNACIO DUARTE",
+   "camiseta": "18",
+   "minutos": "81"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "57835",
+   "Nombre": "ALFONSO ZAMBRANO",
+   "minutos": "9",
+   "EnContra": "0"
+  },
+  {
+   "carne": "58479",
+   "Nombre": "TOMAS TELLERIA",
+   "minutos": "45",
+   "EnContra": "0"
+  },
+  {
+   "carne": "58479",
+   "Nombre": "TOMAS TELLERIA",
+   "minutos": "60",
+   "EnContra": "0"
+  },
+  {
+   "carne": "65485",
+   "Nombre": "FRANCISCO CAYAFA",
+   "minutos": "18",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "58923",
+   "Nombre": "MATEO CORREA",
+   "minutos": "44",
+   "EnContra": "1"
+  },
+  {
+   "carne": "67689",
+   "Nombre": "FELIPE FAHRADJIAN",
+   "minutos": "60",
+   "EnContra": "1"
+  }
+ ],
  "expulsadosL": [],
  "expulsadosV": []
 }

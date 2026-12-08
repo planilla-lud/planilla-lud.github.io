@@ -18,8 +18,8 @@
   "rueda": "2",
   "Divisional": "PRESR. COPA DE CAMP. 4tos",
   "Cancha": "COMPLEJO DEPORTIVO ARRAYANES",
-  "Fecha_Inicio": "2026-12-06 10:30:00",
-  "Fecha_fin": "2026-12-06 10:30:00",
+  "Fecha_Inicio": "2026-12-06 10:55:00",
+  "Fecha_fin": "2026-12-06 10:55:00",
   "Locatario": "WANDERERS",
   "goles_locatario": "0",
   "puntos_locatario": "0",
@@ -29,12 +29,275 @@
   "walk_over": "0",
   "observaciones": null
  },
- "titularesL": [],
- "titularesV": [],
- "cambiosL": [],
- "cambiosV": [],
+ "titularesL": [
+  {
+   "carne": "25866",
+   "Nombre": "DIEGO ANDRES LOPEZ",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "48560",
+   "Nombre": "HERNAN FABRICIO DI MATTIA",
+   "camiseta": "4",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "35393",
+   "Nombre": "MATIAS NICOLAS SOMMA",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "54723",
+   "Nombre": "MICHAEL ANDRES MARTINEZ",
+   "camiseta": "28",
+   "Capitan": ""
+  },
+  {
+   "carne": "46824",
+   "Nombre": "ERNESTO FERNANDEZ",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "32667",
+   "Nombre": "AGUSTIN IGNACIO FLIELLER",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "41786",
+   "Nombre": "MATHIAS EZEQUIEL BONILLA",
+   "camiseta": "24",
+   "Capitan": ""
+  },
+  {
+   "carne": "41698",
+   "Nombre": "MARCOS CARDOZO",
+   "camiseta": "52",
+   "Capitan": ""
+  },
+  {
+   "carne": "37872",
+   "Nombre": "JONATHAN EMANUEL CABRERA",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "49734",
+   "Nombre": "MAXIMILIANO TEJERA",
+   "camiseta": "35",
+   "Capitan": ""
+  },
+  {
+   "carne": "44673",
+   "Nombre": "SANTIAGO ISAIAS SOLE",
+   "camiseta": "18",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "26091",
+   "Nombre": "JESUS MORALES",
+   "camiseta": "89",
+   "Capitan": ""
+  },
+  {
+   "carne": "26209",
+   "Nombre": "FEDERICO ISMAEL OLIVERA",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "22901",
+   "Nombre": "JUAN IGNACIO LOZANO",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "52863",
+   "Nombre": "DAMIAN IGNACIO BAGINI",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "26197",
+   "Nombre": "AGUSTIN RODAS",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "31037",
+   "Nombre": "JOHN CHRISTOPHER AYALA",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "29449",
+   "Nombre": "JAVIER MAGNONE",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "30261",
+   "Nombre": "JOAQUIN MURARA",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "26525",
+   "Nombre": "JOAQUIN ROSSI",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "60709",
+   "Nombre": "LAUTARO DIAZ",
+   "camiseta": "24",
+   "Capitan": ""
+  },
+  {
+   "carne": "24773",
+   "Nombre": "DIEGO KSIAZENICKI",
+   "camiseta": "9",
+   "Capitan": "(C)"
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "41698",
+   "Jug_Sale": "MARCOS CARDOZO",
+   "CarneEntra": "51999",
+   "Jug_Entra": "DIEGO GODOY",
+   "camiseta": "9",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "44673",
+   "Jug_Sale": "SANTIAGO ISAIAS SOLE",
+   "CarneEntra": "40769",
+   "Jug_Entra": "NICOLAS ANDRES PORTERO",
+   "camiseta": "32",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "51999",
+   "Jug_Sale": "DIEGO GODOY",
+   "CarneEntra": "44857",
+   "Jug_Entra": "FRANCO SORMANI",
+   "camiseta": "33",
+   "minutos": "67"
+  },
+  {
+   "CarneSale": "37872",
+   "Jug_Sale": "JONATHAN EMANUEL CABRERA",
+   "CarneEntra": "42323",
+   "Jug_Entra": "FEDERICO MOREIRA",
+   "camiseta": "21",
+   "minutos": "80"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "24773",
+   "Jug_Sale": "DIEGO KSIAZENICKI",
+   "CarneEntra": "66577",
+   "Jug_Entra": "JORGE ANDRES ZUBILLAGA",
+   "camiseta": "25",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "26525",
+   "Jug_Sale": "JOAQUIN ROSSI",
+   "CarneEntra": "21386",
+   "Jug_Entra": "EMILIANO PEDRAGOSA",
+   "camiseta": "7",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "26197",
+   "Jug_Sale": "AGUSTIN RODAS",
+   "CarneEntra": "26963",
+   "Jug_Entra": "MATIAS PEREZ",
+   "camiseta": "2",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "52863",
+   "Jug_Sale": "DAMIAN IGNACIO BAGINI",
+   "CarneEntra": "32123",
+   "Jug_Entra": "AGUSTIN ANANIA",
+   "camiseta": "10",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "22901",
+   "Jug_Sale": "JUAN IGNACIO LOZANO",
+   "CarneEntra": "40282",
+   "Jug_Entra": "DIEGO FERNANDO VARINI",
+   "camiseta": "6",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "26091",
+   "Jug_Sale": "JESUS MORALES",
+   "CarneEntra": "31467",
+   "Jug_Entra": "RODRIGO HUGO OLIVERA",
+   "camiseta": "1",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "30261",
+   "Jug_Sale": "JOAQUIN MURARA",
+   "CarneEntra": "40122",
+   "Jug_Entra": "HUGO FERNANDO DONATTO",
+   "camiseta": "26",
+   "minutos": "57"
+  },
+  {
+   "CarneSale": "29449",
+   "Jug_Sale": "JAVIER MAGNONE",
+   "CarneEntra": "21862",
+   "Jug_Entra": "JUAN PABLO TERNANDE",
+   "camiseta": "27",
+   "minutos": "57"
+  },
+  {
+   "CarneSale": "31037",
+   "Jug_Sale": "JOHN CHRISTOPHER AYALA",
+   "CarneEntra": "22901",
+   "Jug_Entra": "JUAN IGNACIO LOZANO",
+   "camiseta": "11",
+   "minutos": "71"
+  },
+  {
+   "CarneSale": "60709",
+   "Jug_Sale": "LAUTARO DIAZ",
+   "CarneEntra": "24773",
+   "Jug_Entra": "DIEGO KSIAZENICKI",
+   "camiseta": "9",
+   "minutos": "71"
+  },
+  {
+   "CarneSale": "26963",
+   "Jug_Sale": "MATIAS PEREZ",
+   "CarneEntra": "30261",
+   "Jug_Entra": "JOAQUIN MURARA",
+   "camiseta": "8",
+   "minutos": "83"
+  }
+ ],
  "golesL": [],
- "golesV": [],
+ "golesV": [
+  {
+   "carne": "26963",
+   "Nombre": "MATIAS PEREZ",
+   "minutos": "50",
+   "EnContra": "1"
+  }
+ ],
  "expulsadosL": [],
  "expulsadosV": []
 }
