@@ -1,16 +1,9 @@
 [
  {
-  "serie": "THSF",
-  "fechaHora": "2026-12-07 21:00:00",
+  "serie": "FCCM",
+  "fechaHora": "2026-12-13 21:30:00",
   "cancha": "ESTADIO CHARRUA",
-  "local": "NACIONAL UNIVERSITARIO",
-  "visitante": "CEIBOS CLUB"
- },
- {
-  "serie": "THSF",
-  "fechaHora": "2026-12-08 21:00:00",
-  "cancha": "ESTADIO CHARRUA",
-  "local": "SAN ISIDRO LOMAS UNIVERSITARIO",
+  "local": "CEIBOS CLUB",
   "visitante": "TENIS EL PINAR"
  }
 ]

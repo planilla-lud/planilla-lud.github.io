@@ -16625,5 +16625,31 @@
   "fechas": 1,
   "detalle": "F:1 - UR:1",
   "texto": "Art. 146 del C.P. Que cumpla en todas las categorías de la disciplina deportiva."
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-09",
+  "partido": "1263",
+  "serie": "BP",
+  "carne": "45360",
+  "nombre": "IVO THIAGO PEREZ",
+  "club": "INDEPENDIENTE",
+  "sancion": "SUSPENDIDO",
+  "fechas": 3,
+  "detalle": "F:3 - UR:0",
+  "texto": "Art. 150 del C.P. Que cumpla en todas las categorías de la disciplina deportiva."
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-09",
+  "partido": "1263",
+  "serie": "BP",
+  "carne": "55640",
+  "nombre": "SANTIAGO SUAREZ",
+  "club": "OLIMAR",
+  "sancion": "SUSPENDIDO",
+  "fechas": 4,
+  "detalle": "F:4 - UR:0",
+  "texto": "Art. 150 del C.P. Que cumpla en todas las categorías de la disciplina deportiva."
  }
 ]

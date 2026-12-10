@@ -1,0 +1,279 @@
+{
+ "id": "104253",
+ "categoria": "mayores-cc",
+ "serie": "THSF",
+ "fecha": 1,
+ "fechaHora": "2026-12-07 21:00:00",
+ "cancha": "ESTADIO CHARRUA",
+ "local": "NACIONAL UNIVERSITARIO",
+ "visitante": "CEIBOS CLUB",
+ "gl": 0,
+ "gv": 1,
+ "detalle": {
+  "nro_partido": "13",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "MAYORES MASCULINO",
+  "rueda": "3",
+  "Divisional": "COPA DE CAMP. SEMIFINALES",
+  "Cancha": "ESTADIO CHARRUA",
+  "Fecha_Inicio": "2026-12-07 23:00:00",
+  "Fecha_fin": "2026-12-07 23:00:00",
+  "Locatario": "NACIONAL UNIVERSITARIO",
+  "goles_locatario": "0",
+  "puntos_locatario": "0",
+  "Visitante": "CEIBOS CLUB",
+  "goles_visitante": "1",
+  "puntos_visitante": "3",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "48534",
+   "Nombre": "LEANDRO LOBELCHO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "28307",
+   "Nombre": "ALEJANDRO DA CUNHA",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "42913",
+   "Nombre": "MARTIN MASLLORENS",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "40727",
+   "Nombre": "RODRIGO YAMANDU TISCORNIA",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "46942",
+   "Nombre": "IGNACIO REGUEIRO",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "52667",
+   "Nombre": "ENZO GALEANO",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "35132",
+   "Nombre": "GIANFRANCO ROVETTA",
+   "camiseta": "80",
+   "Capitan": ""
+  },
+  {
+   "carne": "54680",
+   "Nombre": "GUILLERMO GUERRICO",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "35011",
+   "Nombre": "FEDERICO MANUEL ALFARO",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "56666",
+   "Nombre": "FACUNDO JAVIER GODOY",
+   "camiseta": "19",
+   "Capitan": ""
+  },
+  {
+   "carne": "44968",
+   "Nombre": "JOAQUIN GARCIA",
+   "camiseta": "9",
+   "Capitan": "(C)"
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "48416",
+   "Nombre": "NICOLAS HOBBINS",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "60669",
+   "Nombre": "ISMAEL MAESO",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "56580",
+   "Nombre": "RODRIGO FERNANDEZ",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "56663",
+   "Nombre": "IGNACIO SERE",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "56664",
+   "Nombre": "SANTIAGO MIGUEL ROCCA",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "57114",
+   "Nombre": "JOSE FRANCISCO IRURETA GOYENA",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "67223",
+   "Nombre": "MARIANO DIAZ",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "58164",
+   "Nombre": "SANTIAGO PONS",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "57406",
+   "Nombre": "JUAN MARTIN SZELAGOWSKI",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "55123",
+   "Nombre": "RAFAEL MARIANO BERAMENDI",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "50651",
+   "Nombre": "JUAN PEDRO IRURETA-GOYENA",
+   "camiseta": "10",
+   "Capitan": "(C)"
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "54680",
+   "Jug_Sale": "GUILLERMO GUERRICO",
+   "CarneEntra": "56667",
+   "Jug_Entra": "JUAN DIEGO GODOY",
+   "camiseta": "23",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "28307",
+   "Jug_Sale": "ALEJANDRO DA CUNHA",
+   "CarneEntra": "50717",
+   "Jug_Entra": "SANTIAGO VEIGA",
+   "camiseta": "4",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "40727",
+   "Jug_Sale": "RODRIGO YAMANDU TISCORNIA",
+   "CarneEntra": "56963",
+   "Jug_Entra": "LUCAS BERTIN",
+   "camiseta": "22",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "52667",
+   "Jug_Sale": "ENZO GALEANO",
+   "CarneEntra": "58507",
+   "Jug_Entra": "VALENTINO MUYANO",
+   "camiseta": "20",
+   "minutos": "84"
+  },
+  {
+   "CarneSale": "46942",
+   "Jug_Sale": "IGNACIO REGUEIRO",
+   "CarneEntra": "52718",
+   "Jug_Entra": "AGUSTIN CHAIA",
+   "camiseta": "8",
+   "minutos": "84"
+  },
+  {
+   "CarneSale": "35011",
+   "Jug_Sale": "FEDERICO MANUEL ALFARO",
+   "CarneEntra": "66558",
+   "Jug_Entra": "CONSTANTINO BENTANCUR",
+   "camiseta": "16",
+   "minutos": "90"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "55123",
+   "Jug_Sale": "RAFAEL MARIANO BERAMENDI",
+   "CarneEntra": "64872",
+   "Jug_Entra": "FRANCISCO ROSSIGUOLO",
+   "camiseta": "19",
+   "minutos": "54"
+  },
+  {
+   "CarneSale": "58164",
+   "Jug_Sale": "SANTIAGO PONS",
+   "CarneEntra": "67617",
+   "Jug_Entra": "RODRIGO LOPEZ",
+   "camiseta": "18",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "56664",
+   "Jug_Sale": "SANTIAGO MIGUEL ROCCA",
+   "CarneEntra": "53507",
+   "Jug_Entra": "PATRICK HOBBINS",
+   "camiseta": "14",
+   "minutos": "66"
+  },
+  {
+   "CarneSale": "50651",
+   "Jug_Sale": "JUAN PEDRO IRURETA-GOYENA",
+   "CarneEntra": "60875",
+   "Jug_Entra": "ALFONSO FERBER",
+   "camiseta": "16",
+   "minutos": "71"
+  },
+  {
+   "CarneSale": "57114",
+   "Jug_Sale": "JOSE FRANCISCO IRURETA GOYENA",
+   "CarneEntra": "43260",
+   "Jug_Entra": "JUAN DIEGO TORRES NEGREIRA",
+   "camiseta": "13",
+   "minutos": "90"
+  },
+  {
+   "CarneSale": "64872",
+   "Jug_Sale": "FRANCISCO ROSSIGUOLO",
+   "CarneEntra": "49452",
+   "Jug_Entra": "VALENTIN ALGARE",
+   "camiseta": "2",
+   "minutos": "94"
+  }
+ ],
+ "golesL": [],
+ "golesV": [
+  {
+   "carne": "55123",
+   "Nombre": "RAFAEL MARIANO BERAMENDI",
+   "minutos": "29",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

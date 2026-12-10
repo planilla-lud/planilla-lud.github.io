@@ -1,0 +1,271 @@
+{
+ "id": "104252",
+ "categoria": "mayores-cc",
+ "serie": "THSF",
+ "fecha": 1,
+ "fechaHora": "2026-12-08 21:00:00",
+ "cancha": "ESTADIO CHARRUA",
+ "local": "SAN ISIDRO LOMAS UNIVERSITARIO",
+ "visitante": "TENIS EL PINAR",
+ "gl": 0,
+ "gv": 1,
+ "detalle": {
+  "nro_partido": "14",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "MAYORES MASCULINO",
+  "rueda": "3",
+  "Divisional": "COPA DE CAMP. SEMIFINALES",
+  "Cancha": "ESTADIO CHARRUA",
+  "Fecha_Inicio": "2026-12-08 23:00:00",
+  "Fecha_fin": "2026-12-08 23:00:00",
+  "Locatario": "SAN ISIDRO LOMAS UNIVERSITARIO",
+  "goles_locatario": "0",
+  "puntos_locatario": "0",
+  "Visitante": "TENIS EL PINAR",
+  "goles_visitante": "1",
+  "puntos_visitante": "3",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "67584",
+   "Nombre": "MATIAS SANTIAGO VILLAR",
+   "camiseta": "25",
+   "Capitan": ""
+  },
+  {
+   "carne": "52683",
+   "Nombre": "FRANCO CHEMELLO",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "43591",
+   "Nombre": "BRUNO LENZUE",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "52781",
+   "Nombre": "MAXIMILIANO ZUNINO",
+   "camiseta": "3",
+   "Capitan": ""
+  },
+  {
+   "carne": "60073",
+   "Nombre": "MAXIMILIANO CAMBON",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "56507",
+   "Nombre": "LUCAS OLIVERA",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "40527",
+   "Nombre": "SANTIAGO LARRALDE",
+   "camiseta": "22",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "47677",
+   "Nombre": "JUAN PABLO SILVIO NICOLETTI",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "52991",
+   "Nombre": "FRANCO MICHELENA",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "32028",
+   "Nombre": "FACUNDO RODRIGUEZ",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "53965",
+   "Nombre": "BRUNO MICHELENA",
+   "camiseta": "16",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "46449",
+   "Nombre": "AGUSTIN LOMBARDO",
+   "camiseta": "99",
+   "Capitan": ""
+  },
+  {
+   "carne": "46828",
+   "Nombre": "CIPRIANO BAROFFIO",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "36994",
+   "Nombre": "AGUSTIN BAROFFIO",
+   "camiseta": "2",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "40761",
+   "Nombre": "MAXIMILIANO SIENRA",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "48796",
+   "Nombre": "MARTIN JAVIER DIAZ",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "38349",
+   "Nombre": "JUAN PABLO ECHEVERRIARZA",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "23904",
+   "Nombre": "GASTON ANDRES SUAREZ",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "54830",
+   "Nombre": "GUILLERMO NIETO",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "34528",
+   "Nombre": "JOAQUIN ANDRES AMOEDO",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "51519",
+   "Nombre": "NICOLAS VOMERO",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "45225",
+   "Nombre": "LAUTARO PEREZ",
+   "camiseta": "17",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "52781",
+   "Jug_Sale": "MAXIMILIANO ZUNINO",
+   "CarneEntra": "56143",
+   "Jug_Entra": "CARLOS ROBERTO SARDEÑA",
+   "camiseta": "11",
+   "minutos": "12"
+  },
+  {
+   "CarneSale": "32028",
+   "Jug_Sale": "FACUNDO RODRIGUEZ",
+   "CarneEntra": "54357",
+   "Jug_Entra": "JUAN PEDRO GUERRA",
+   "camiseta": "19",
+   "minutos": "55"
+  },
+  {
+   "CarneSale": "53965",
+   "Jug_Sale": "BRUNO MICHELENA",
+   "CarneEntra": "57708",
+   "Jug_Entra": "VALENTIN CUÑA",
+   "camiseta": "17",
+   "minutos": "55"
+  },
+  {
+   "CarneSale": "60073",
+   "Jug_Sale": "MAXIMILIANO CAMBON",
+   "CarneEntra": "43407",
+   "Jug_Entra": "LAUTARO GALINIANES",
+   "camiseta": "5",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "52991",
+   "Jug_Sale": "FRANCO MICHELENA",
+   "CarneEntra": "29926",
+   "Jug_Entra": "JOAQUIN TEJERIA",
+   "camiseta": "9",
+   "minutos": "80"
+  },
+  {
+   "CarneSale": "56507",
+   "Jug_Sale": "LUCAS OLIVERA",
+   "CarneEntra": "55370",
+   "Jug_Entra": "BRIAN JOEL CORREA",
+   "camiseta": "18",
+   "minutos": "84"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "45225",
+   "Jug_Sale": "LAUTARO PEREZ",
+   "CarneEntra": "46829",
+   "Jug_Entra": "FACUNDO LABARTHE",
+   "camiseta": "55",
+   "minutos": "62"
+  },
+  {
+   "CarneSale": "48796",
+   "Jug_Sale": "MARTIN JAVIER DIAZ",
+   "CarneEntra": "39703",
+   "Jug_Entra": "GUILLERMO DANIEL TENCA",
+   "camiseta": "15",
+   "minutos": "62"
+  },
+  {
+   "CarneSale": "54830",
+   "Jug_Sale": "GUILLERMO NIETO",
+   "CarneEntra": "34818",
+   "Jug_Entra": "JUAN MANUEL FRANZOSI",
+   "camiseta": "10",
+   "minutos": "73"
+  },
+  {
+   "CarneSale": "34528",
+   "Jug_Sale": "JOAQUIN ANDRES AMOEDO",
+   "CarneEntra": "48870",
+   "Jug_Entra": "RENZO FORTI",
+   "camiseta": "30",
+   "minutos": "84"
+  },
+  {
+   "CarneSale": "46829",
+   "Jug_Sale": "FACUNDO LABARTHE",
+   "CarneEntra": "67917",
+   "Jug_Entra": "SANTIAGO CASTRO",
+   "camiseta": "17",
+   "minutos": "92"
+  }
+ ],
+ "golesL": [],
+ "golesV": [
+  {
+   "carne": "34528",
+   "Nombre": "JOAQUIN ANDRES AMOEDO",
+   "minutos": "3",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}
