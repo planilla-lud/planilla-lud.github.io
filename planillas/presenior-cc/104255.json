@@ -1,0 +1,281 @@
+{
+ "id": "104255",
+ "categoria": "presenior-cc",
+ "serie": "THPSS",
+ "fecha": 1,
+ "fechaHora": "2026-12-09 21:00:00",
+ "cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+ "local": "OLD BOYS CLUB",
+ "visitante": "CENTRO CRISTOBAL COLON",
+ "gl": 4,
+ "gv": 0,
+ "detalle": {
+  "nro_partido": "14",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "PRE-SENIOR MASCULINO",
+  "rueda": "3",
+  "Divisional": "COPA DE CAMP. PRESR. SEMI",
+  "Cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+  "Fecha_Inicio": "2026-12-09 23:00:00",
+  "Fecha_fin": "2026-12-09 23:00:00",
+  "Locatario": "OLD BOYS CLUB",
+  "goles_locatario": "4",
+  "puntos_locatario": "3",
+  "Visitante": "CENTRO CRISTOBAL COLON",
+  "goles_visitante": "0",
+  "puntos_visitante": "0",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "44514",
+   "Nombre": "MAURO CESAR ASPLANATO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "26389",
+   "Nombre": "MARTIN JOSE DONAGARAY",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "26390",
+   "Nombre": "ROBERTO MATIAS GIMENEZ",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "26591",
+   "Nombre": "FELIPE DE SANTIAGO",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "49522",
+   "Nombre": "MATEO PEREIRA",
+   "camiseta": "94",
+   "Capitan": ""
+  },
+  {
+   "carne": "26395",
+   "Nombre": "SANTIAGO JOSE DE HAEDO",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "36432",
+   "Nombre": "ALBERTO FELIZ INCIARTE",
+   "camiseta": "23",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "29662",
+   "Nombre": "SANTIAGO JUAN ALBANELL",
+   "camiseta": "38",
+   "Capitan": ""
+  },
+  {
+   "carne": "32038",
+   "Nombre": "LUCAS MARIA GARCIA",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "28182",
+   "Nombre": "ALFREDO AROCENA",
+   "camiseta": "31",
+   "Capitan": ""
+  },
+  {
+   "carne": "26972",
+   "Nombre": "JUAN MANUEL MUSETTI",
+   "camiseta": "99",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "29107",
+   "Nombre": "FABRIZIO DANIEL BORSANI",
+   "camiseta": "16",
+   "Capitan": ""
+  },
+  {
+   "carne": "35668",
+   "Nombre": "MATTIAS JOAN ALVEZ",
+   "camiseta": "24",
+   "Capitan": ""
+  },
+  {
+   "carne": "45399",
+   "Nombre": "MATIAS DANIEL AGUIRREZABAL",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "24898",
+   "Nombre": "MATIAS SENTANARO",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "31583",
+   "Nombre": "ADRIAN MAYOR",
+   "camiseta": "25",
+   "Capitan": ""
+  },
+  {
+   "carne": "40038",
+   "Nombre": "EMILIANO DARIO WUNSCH",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "31424",
+   "Nombre": "DIEGO ALBERTO LOPEZ",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "30355",
+   "Nombre": "SEBASTIAN SANTOS",
+   "camiseta": "28",
+   "Capitan": ""
+  },
+  {
+   "carne": "59789",
+   "Nombre": "DANIEL LUZ",
+   "camiseta": "70",
+   "Capitan": ""
+  },
+  {
+   "carne": "36351",
+   "Nombre": "DANIEL ALEJANDRO TUCUNA",
+   "camiseta": "99",
+   "Capitan": ""
+  },
+  {
+   "carne": "28196",
+   "Nombre": "WALTER GUILLERMO RIVERO",
+   "camiseta": "0",
+   "Capitan": "(C)"
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "29662",
+   "Jug_Sale": "SANTIAGO JUAN ALBANELL",
+   "CarneEntra": "33900",
+   "Jug_Entra": "SANTIAGO ARANCIBIA",
+   "camiseta": "14",
+   "minutos": "17"
+  },
+  {
+   "CarneSale": "28182",
+   "Jug_Sale": "ALFREDO AROCENA",
+   "CarneEntra": "29696",
+   "Jug_Entra": "FRANCISCO LOPEZ",
+   "camiseta": "92",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "29696",
+   "Jug_Sale": "FRANCISCO LOPEZ",
+   "CarneEntra": "29672",
+   "Jug_Entra": "JUAN MARIA OREGGIA",
+   "camiseta": "16",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "26972",
+   "Jug_Sale": "JUAN MANUEL MUSETTI",
+   "CarneEntra": "31896",
+   "Jug_Entra": "ALFONSO GUZMAN GALLO",
+   "camiseta": "10",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "32038",
+   "Jug_Sale": "LUCAS MARIA GARCIA",
+   "CarneEntra": "25060",
+   "Jug_Entra": "NICOLAS RUEDA",
+   "camiseta": "8",
+   "minutos": "70"
+  },
+  {
+   "CarneSale": "44514",
+   "Jug_Sale": "MAURO CESAR ASPLANATO",
+   "CarneEntra": "27541",
+   "Jug_Entra": "GERMAN JOSE ALBANELL",
+   "camiseta": "13",
+   "minutos": "80"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "35668",
+   "Jug_Sale": "MATTIAS JOAN ALVEZ",
+   "CarneEntra": "27306",
+   "Jug_Entra": "FABRICIO GASTON BONILLA",
+   "camiseta": "17",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "30355",
+   "Jug_Sale": "SEBASTIAN SANTOS",
+   "CarneEntra": "30822",
+   "Jug_Entra": "MAXIMILIANO GABRIEL CODEVILA",
+   "camiseta": "92",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "45399",
+   "Jug_Sale": "MATIAS DANIEL AGUIRREZABAL",
+   "CarneEntra": "41674",
+   "Jug_Entra": "GERMAN ARAUJO",
+   "camiseta": "13",
+   "minutos": "53"
+  },
+  {
+   "CarneSale": "36351",
+   "Jug_Sale": "DANIEL ALEJANDRO TUCUNA",
+   "CarneEntra": "34452",
+   "Jug_Entra": "BRUNO SANTIAGO MARITATO",
+   "camiseta": "11",
+   "minutos": "80"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "26395",
+   "Nombre": "SANTIAGO JOSE DE HAEDO",
+   "minutos": "36",
+   "EnContra": "0"
+  },
+  {
+   "carne": "28182",
+   "Nombre": "ALFREDO AROCENA",
+   "minutos": "13",
+   "EnContra": "0"
+  },
+  {
+   "carne": "29672",
+   "Nombre": "JUAN MARIA OREGGIA",
+   "minutos": "83",
+   "EnContra": "0"
+  },
+  {
+   "carne": "29696",
+   "Nombre": "FRANCISCO LOPEZ",
+   "minutos": "78",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

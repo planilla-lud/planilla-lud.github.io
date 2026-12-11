@@ -11474,8 +11474,8 @@
   "nombre": "JUAN MANUEL LAZBAL",
   "club": "OLD BRENDANS CLUB",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -11513,8 +11513,8 @@
   "nombre": "FEDERICO DANIEL ZANETTI",
   "club": "CLUB RICHARD ANDERSON UNIV.",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -11526,8 +11526,8 @@
   "nombre": "GONZALO FEDERICO ROSSO",
   "club": "OLD BRENDANS CLUB",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -11539,8 +11539,8 @@
   "nombre": "GONZALO FEDERICO ROSSO",
   "club": "OLD BRENDANS CLUB",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -11552,8 +11552,8 @@
   "nombre": "ADRIAN RIBERO",
   "club": "OLD BRENDANS CLUB",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -11591,8 +11591,112 @@
   "nombre": "FRANCISCO HELMUT QUINCKE",
   "club": "ALEMAN UNIVERSITARIO",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-10",
+  "partido": "10",
+  "serie": "32TH4",
+  "carne": "18492",
+  "nombre": "LEANDRO MAGALLANES",
+  "club": "SAN JUAN BAUTISTA",
+  "sancion": "SUSPENDIDO",
+  "fechas": 2,
+  "detalle": "F:2 - UR:2",
+  "texto": "Art. 135, 147 del C.P"
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-10",
+  "partido": "10",
+  "serie": "32TH4",
+  "carne": "25371",
+  "nombre": "SANTIAGO RAMIS",
+  "club": "SAN JUAN BAUTISTA",
+  "sancion": "SUSPENDIDO",
+  "fechas": 2,
+  "detalle": "F:2 - UR:2",
+  "texto": "Art. 149 del C.P"
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-10",
+  "partido": "6",
+  "serie": "THPS8",
+  "carne": "25908",
+  "nombre": "JUAN MANUEL LAZBAL",
+  "club": "OLD BRENDANS CLUB",
+  "sancion": "SUSPENDIDO",
+  "fechas": 4,
+  "detalle": "F:4 - UR:0",
+  "texto": "Art. 148 del C.P"
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-10",
+  "partido": "6",
+  "serie": "THPS8",
+  "carne": "27541",
+  "nombre": "GERMAN JOSE ALBANELL",
+  "club": "OLD BOYS CLUB",
+  "sancion": "SUSPENDIDO",
+  "fechas": 2,
+  "detalle": "F:2 - UR:2",
+  "texto": "Art. 147 del C.P"
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-10",
+  "partido": "4",
+  "serie": "THPS8",
+  "carne": "31254",
+  "nombre": "FEDERICO DANIEL ZANETTI",
+  "club": "CLUB RICHARD ANDERSON UNIV.",
+  "sancion": "SUSPENDIDO",
+  "fechas": 2,
+  "detalle": "F:2 - UR:2",
+  "texto": "Art. 147 del C.P"
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-10",
+  "partido": "6",
+  "serie": "THPS8",
+  "carne": "34841",
+  "nombre": "GONZALO FEDERICO ROSSO",
+  "club": "OLD BRENDANS CLUB",
+  "sancion": "SUSPENDIDO",
+  "fechas": 1,
+  "detalle": "F:1 - UR:1",
+  "texto": "Art. 151 del C.P"
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-10",
+  "partido": "6",
+  "serie": "THPS8",
+  "carne": "38649",
+  "nombre": "ADRIAN RIBERO",
+  "club": "OLD BRENDANS CLUB",
+  "sancion": "SUSPENDIDO",
+  "fechas": 5,
+  "detalle": "F:5 - UR:0",
+  "texto": "Art. 148, 149 del C.P"
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-10",
+  "partido": "11",
+  "serie": "32TH4",
+  "carne": "39835",
+  "nombre": "FRANCISCO HELMUT QUINCKE",
+  "club": "ALEMAN UNIVERSITARIO",
+  "sancion": "SUSPENDIDO",
+  "fechas": 1,
+  "detalle": "F:1 - UR:1",
+  "texto": "Art. 151 del C.P"
  }
 ]

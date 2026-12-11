@@ -3388,8 +3388,8 @@
   "nombre": "JUAN ALFONSO ODDONE",
   "club": "THE BRITISH SCHOOL",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -3440,8 +3440,8 @@
   "nombre": "SANTIAGO MANUEL RODRIGUEZ",
   "club": "DEPORTIVO LS UNIVERSITARIO",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -3453,8 +3453,8 @@
   "nombre": "FRANCO SILVA",
   "club": "DEPORTIVO MORON",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -3466,8 +3466,8 @@
   "nombre": "RUBEN FELIPE GURIDI",
   "club": "DEPORTIVO LS UNIVERSITARIO",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -3492,8 +3492,8 @@
   "nombre": "FEDERICO SURRA",
   "club": "LA ESCALINATA",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -3505,8 +3505,8 @@
   "nombre": "NICOLAS CASTELLUCCIO",
   "club": "TACUAREMBO UNIVERSITARIO",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
  },
  {
@@ -3518,8 +3518,151 @@
   "nombre": "MATIAS FERNANDEZ",
   "club": "TENIS EL PINAR",
   "sancion": "SANCIÓN AUTOMÁTICA",
-  "fechas": 1,
-  "detalle": "F:1 - UR:0",
+  "fechas": 0,
+  "detalle": "F:0 - UR:0",
   "texto": "Sanción generada automáticamente por expulsión en el partido"
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-10",
+  "partido": "308",
+  "serie": "16O",
+  "carne": "62554",
+  "nombre": "SANTIAGO MARTINEZ",
+  "club": "UNIVERSITARIO VERONES",
+  "sancion": "SUSPENDIDO",
+  "fechas": 2,
+  "detalle": "F:2 - UR:0",
+  "texto": "Art. 151 del C.P"
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-10",
+  "partido": "334",
+  "serie": "16P",
+  "carne": "62922",
+  "nombre": "JUAN MANUEL PEREYRA",
+  "club": "DEPORTIVO LS UNIVERSITARIO",
+  "sancion": "SUSPENDIDO",
+  "fechas": 2,
+  "detalle": "F:2 - UR:0",
+  "texto": "Art. 151 del C.P"
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-10",
+  "partido": "359",
+  "serie": "16B",
+  "carne": "63948",
+  "nombre": "MATIAS FERNANDEZ",
+  "club": "TENIS EL PINAR",
+  "sancion": "SUSPENDIDO",
+  "fechas": 1,
+  "detalle": "F:1 - UR:1",
+  "texto": "Art. 147 del C.P"
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-10",
+  "partido": "331",
+  "serie": "16P",
+  "carne": "64314",
+  "nombre": "SANTIAGO MANUEL RODRIGUEZ",
+  "club": "DEPORTIVO LS UNIVERSITARIO",
+  "sancion": "SUSPENDIDO",
+  "fechas": 2,
+  "detalle": "F:2 - UR:0",
+  "texto": "Art. 151 del C.P"
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-10",
+  "partido": "308",
+  "serie": "16O",
+  "carne": "65049",
+  "nombre": "JUAN ALFONSO ODDONE",
+  "club": "THE BRITISH SCHOOL",
+  "sancion": "SUSPENDIDO",
+  "fechas": 1,
+  "detalle": "F:1 - UR:1",
+  "texto": "Art. 151 del C.P"
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-10",
+  "partido": "307",
+  "serie": "16O",
+  "carne": "65111",
+  "nombre": "FELIPE VIOLA",
+  "club": "CLUB SEMINARIO",
+  "sancion": "SUSPENDIDO",
+  "fechas": 1,
+  "detalle": "F:1 - UR:1",
+  "texto": "Art. 151 del C.P"
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-10",
+  "partido": "332",
+  "serie": "16P",
+  "carne": "65553",
+  "nombre": "FEDERICO SURRA",
+  "club": "LA ESCALINATA",
+  "sancion": "SUSPENDIDO",
+  "fechas": 3,
+  "detalle": "F:3 - UR:3",
+  "texto": "Art. 132 del C.P"
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-10",
+  "partido": "332",
+  "serie": "16P",
+  "carne": "67217",
+  "nombre": "NICOLAS CASTELLUCCIO",
+  "club": "TACUAREMBO UNIVERSITARIO",
+  "sancion": "SUSPENDIDO",
+  "fechas": 2,
+  "detalle": "F:2 - UR:2",
+  "texto": "Art. 147 del C.P"
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-10",
+  "partido": "390",
+  "serie": "16C",
+  "carne": "67220",
+  "nombre": "FERNANDO TROSTCHANSKY",
+  "club": "HEBRAICA UNIVERSITARIO",
+  "sancion": "SUSPENDIDO",
+  "fechas": 1,
+  "detalle": "F:1 - UR:1",
+  "texto": "Art. 147 del C.P"
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-10",
+  "partido": "331",
+  "serie": "16P",
+  "carne": "67499",
+  "nombre": "FRANCO SILVA",
+  "club": "DEPORTIVO MORON",
+  "sancion": "SUSPENDIDO",
+  "fechas": 4,
+  "detalle": "F:4 - UR:0",
+  "texto": "Art. 148 del C.P"
+ },
+ {
+  "tipo": "fallo",
+  "fecha": "2026-12-10",
+  "partido": "331",
+  "serie": "16P",
+  "carne": "69152",
+  "nombre": "RUBEN FELIPE GURIDI",
+  "club": "DEPORTIVO LS UNIVERSITARIO",
+  "sancion": "SUSPENDIDO",
+  "fechas": 3,
+  "detalle": "F:3 - UR:3",
+  "texto": "Art. 148 del C.P"
  }
 ]

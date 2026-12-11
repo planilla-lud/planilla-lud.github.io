@@ -1,16 +1,9 @@
 [
  {
-  "serie": "THPSS",
-  "fechaHora": "2026-12-09 21:00:00",
-  "cancha": "COMPLEJO DEPORTIVO ARRAYANES",
-  "local": "OLD BOYS CLUB",
-  "visitante": "CENTRO CRISTOBAL COLON"
- },
- {
-  "serie": "THPSS",
-  "fechaHora": "2026-12-09 21:00:00",
-  "cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+  "serie": "FPSCC",
+  "fechaHora": "2026-12-13 16:45:00",
+  "cancha": "ESTADIO CHARRUA",
   "local": "INDEPENDIENTE",
-  "visitante": "SAN JUAN BAUTISTA"
+  "visitante": "OLD BOYS CLUB"
  }
 ]

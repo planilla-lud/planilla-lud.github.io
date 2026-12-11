@@ -1,0 +1,288 @@
+{
+ "id": "104254",
+ "categoria": "presenior-cc",
+ "serie": "THPSS",
+ "fecha": 1,
+ "fechaHora": "2026-12-09 21:00:00",
+ "cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+ "local": "INDEPENDIENTE",
+ "visitante": "SAN JUAN BAUTISTA",
+ "gl": 3,
+ "gv": 2,
+ "detalle": {
+  "nro_partido": "13",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "PRE-SENIOR MASCULINO",
+  "rueda": "3",
+  "Divisional": "COPA DE CAMP. PRESR. SEMI",
+  "Cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+  "Fecha_Inicio": "2026-12-09 23:00:00",
+  "Fecha_fin": "2026-12-09 23:00:00",
+  "Locatario": "INDEPENDIENTE",
+  "goles_locatario": "3",
+  "puntos_locatario": "3",
+  "Visitante": "SAN JUAN BAUTISTA",
+  "goles_visitante": "2",
+  "puntos_visitante": "0",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "26091",
+   "Nombre": "JESUS MORALES",
+   "camiseta": "89",
+   "Capitan": ""
+  },
+  {
+   "carne": "26209",
+   "Nombre": "FEDERICO ISMAEL OLIVERA",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "40122",
+   "Nombre": "HUGO FERNANDO DONATTO",
+   "camiseta": "26",
+   "Capitan": ""
+  },
+  {
+   "carne": "30261",
+   "Nombre": "JOAQUIN MURARA",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "26197",
+   "Nombre": "AGUSTIN RODAS",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "31037",
+   "Nombre": "JOHN CHRISTOPHER AYALA",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "29449",
+   "Nombre": "JAVIER MAGNONE",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "60709",
+   "Nombre": "LAUTARO DIAZ",
+   "camiseta": "24",
+   "Capitan": ""
+  },
+  {
+   "carne": "26525",
+   "Nombre": "JOAQUIN ROSSI",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "66577",
+   "Nombre": "JORGE ANDRES ZUBILLAGA",
+   "camiseta": "25",
+   "Capitan": ""
+  },
+  {
+   "carne": "24773",
+   "Nombre": "DIEGO KSIAZENICKI",
+   "camiseta": "9",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "48274",
+   "Nombre": "BRUNO IGNACIO VITACCA",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "31579",
+   "Nombre": "MATIAS JAVIER GONZALEZ",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "19891",
+   "Nombre": "ANDRES LAMAS",
+   "camiseta": "39",
+   "Capitan": ""
+  },
+  {
+   "carne": "16998",
+   "Nombre": "IGNACIO GRANDAL",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "41310",
+   "Nombre": "JORGE AGUSTIN VIZCAINO",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "33796",
+   "Nombre": "HERNAN NUÑEZ",
+   "camiseta": "24",
+   "Capitan": ""
+  },
+  {
+   "carne": "26404",
+   "Nombre": "FEDERICO DE LEON",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "32100",
+   "Nombre": "FEDERICO FARACHIO",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "22171",
+   "Nombre": "MARTIN JAVIER SOSA",
+   "camiseta": "38",
+   "Capitan": ""
+  },
+  {
+   "carne": "37683",
+   "Nombre": "PABLO GASTON OLIVERA",
+   "camiseta": "30",
+   "Capitan": ""
+  },
+  {
+   "carne": "68241",
+   "Nombre": "JUAN PEDRO PACHECO",
+   "camiseta": "45",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "24773",
+   "Jug_Sale": "DIEGO KSIAZENICKI",
+   "CarneEntra": "21862",
+   "Jug_Entra": "JUAN PABLO TERNANDE",
+   "camiseta": "27",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "26091",
+   "Jug_Sale": "JESUS MORALES",
+   "CarneEntra": "31467",
+   "Jug_Entra": "RODRIGO HUGO OLIVERA",
+   "camiseta": "1",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "60709",
+   "Jug_Sale": "LAUTARO DIAZ",
+   "CarneEntra": "29888",
+   "Jug_Entra": "ANDRES RAPETTI",
+   "camiseta": "33",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "26525",
+   "Jug_Sale": "JOAQUIN ROSSI",
+   "CarneEntra": "33714",
+   "Jug_Entra": "NATHAN PERLA",
+   "camiseta": "14",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "66577",
+   "Jug_Sale": "JORGE ANDRES ZUBILLAGA",
+   "CarneEntra": "33470",
+   "Jug_Entra": "JOAQUIN CORRALES",
+   "camiseta": "17",
+   "minutos": "90"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "33796",
+   "Jug_Sale": "HERNAN NUÑEZ",
+   "CarneEntra": "31343",
+   "Jug_Entra": "JUAN FRANCISCO INSA",
+   "camiseta": "39",
+   "minutos": "85"
+  },
+  {
+   "CarneSale": "26404",
+   "Jug_Sale": "FEDERICO DE LEON",
+   "CarneEntra": "41550",
+   "Jug_Entra": "SEBASTIAN EIRALDI",
+   "camiseta": "11",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "16998",
+   "Jug_Sale": "IGNACIO GRANDAL",
+   "CarneEntra": "31320",
+   "Jug_Entra": "SANTIAGO AGUSTIN OCHOA",
+   "camiseta": "8",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "22171",
+   "Jug_Sale": "MARTIN JAVIER SOSA",
+   "CarneEntra": "26703",
+   "Jug_Entra": "ANDRES CAZALES",
+   "camiseta": "40",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "31579",
+   "Jug_Sale": "MATIAS JAVIER GONZALEZ",
+   "CarneEntra": "31447",
+   "Jug_Entra": "DAVID PEREZ",
+   "camiseta": "41",
+   "minutos": "75"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "21862",
+   "Nombre": "JUAN PABLO TERNANDE",
+   "minutos": "71",
+   "EnContra": "0"
+  },
+  {
+   "carne": "26525",
+   "Nombre": "JOAQUIN ROSSI",
+   "minutos": "35",
+   "EnContra": "0"
+  },
+  {
+   "carne": "66577",
+   "Nombre": "JORGE ANDRES ZUBILLAGA",
+   "minutos": "26",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "32100",
+   "Nombre": "FEDERICO FARACHIO",
+   "minutos": "81",
+   "EnContra": "1"
+  },
+  {
+   "carne": "41310",
+   "Nombre": "JORGE AGUSTIN VIZCAINO",
+   "minutos": "18",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}
