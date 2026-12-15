@@ -1,0 +1,286 @@
+{
+ "id": "104258",
+ "categoria": "presenior-cc",
+ "serie": "FPSCC",
+ "fecha": 1,
+ "fechaHora": "2026-12-13 16:45:00",
+ "cancha": "ESTADIO CHARRUA",
+ "local": "INDEPENDIENTE",
+ "visitante": "OLD BOYS CLUB",
+ "gl": 1,
+ "gv": 1,
+ "detalle": {
+  "nro_partido": "15",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "PRE-SENIOR MASCULINO",
+  "rueda": "4",
+  "Divisional": "COPA DE CAMP. PRES. FINAL",
+  "Cancha": "ESTADIO CHARRUA",
+  "Fecha_Inicio": "2026-12-13 19:00:00",
+  "Fecha_fin": "2026-12-13 19:00:00",
+  "Locatario": "INDEPENDIENTE",
+  "goles_locatario": "1",
+  "puntos_locatario": "1",
+  "Visitante": "OLD BOYS CLUB",
+  "goles_visitante": "1",
+  "puntos_visitante": "1",
+  "walk_over": "0",
+  "observaciones": "Partido se define desde el punto penal, ganando el equipo de Old Boys 4-3."
+ },
+ "titularesL": [
+  {
+   "carne": "26091",
+   "Nombre": "JESUS MORALES",
+   "camiseta": "89",
+   "Capitan": ""
+  },
+  {
+   "carne": "26209",
+   "Nombre": "FEDERICO ISMAEL OLIVERA",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "40122",
+   "Nombre": "HUGO FERNANDO DONATTO",
+   "camiseta": "26",
+   "Capitan": ""
+  },
+  {
+   "carne": "30261",
+   "Nombre": "JOAQUIN MURARA",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "26197",
+   "Nombre": "AGUSTIN RODAS",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "31037",
+   "Nombre": "JOHN CHRISTOPHER AYALA",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "22901",
+   "Nombre": "JUAN IGNACIO LOZANO",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "32123",
+   "Nombre": "AGUSTIN ANANIA",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "29449",
+   "Nombre": "JAVIER MAGNONE",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "24833",
+   "Nombre": "PABLO SASIAIN",
+   "camiseta": "20",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "66577",
+   "Nombre": "JORGE ANDRES ZUBILLAGA",
+   "camiseta": "25",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "44514",
+   "Nombre": "MAURO CESAR ASPLANATO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "26390",
+   "Nombre": "ROBERTO MATIAS GIMENEZ",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "26389",
+   "Nombre": "MARTIN JOSE DONAGARAY",
+   "camiseta": "26",
+   "Capitan": ""
+  },
+  {
+   "carne": "26591",
+   "Nombre": "FELIPE DE SANTIAGO",
+   "camiseta": "25",
+   "Capitan": ""
+  },
+  {
+   "carne": "49522",
+   "Nombre": "MATEO PEREIRA",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "36432",
+   "Nombre": "ALBERTO FELIZ INCIARTE",
+   "camiseta": "15",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "26395",
+   "Nombre": "SANTIAGO JOSE DE HAEDO",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "29662",
+   "Nombre": "SANTIAGO JUAN ALBANELL",
+   "camiseta": "36",
+   "Capitan": ""
+  },
+  {
+   "carne": "32038",
+   "Nombre": "LUCAS MARIA GARCIA",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "28182",
+   "Nombre": "ALFREDO AROCENA",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "26972",
+   "Nombre": "JUAN MANUEL MUSETTI",
+   "camiseta": "19",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "40122",
+   "Jug_Sale": "HUGO FERNANDO DONATTO",
+   "CarneEntra": "60709",
+   "Jug_Entra": "LAUTARO DIAZ",
+   "camiseta": "24",
+   "minutos": "23"
+  },
+  {
+   "CarneSale": "66577",
+   "Jug_Sale": "JORGE ANDRES ZUBILLAGA",
+   "CarneEntra": "40282",
+   "Jug_Entra": "DIEGO FERNANDO VARINI",
+   "camiseta": "6",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "26209",
+   "Jug_Sale": "FEDERICO ISMAEL OLIVERA",
+   "CarneEntra": "21386",
+   "Jug_Entra": "EMILIANO PEDRAGOSA",
+   "camiseta": "7",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "26091",
+   "Jug_Sale": "JESUS MORALES",
+   "CarneEntra": "31467",
+   "Jug_Entra": "RODRIGO HUGO OLIVERA",
+   "camiseta": "12",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "26197",
+   "Jug_Sale": "AGUSTIN RODAS",
+   "CarneEntra": "21862",
+   "Jug_Entra": "JUAN PABLO TERNANDE",
+   "camiseta": "27",
+   "minutos": "86"
+  },
+  {
+   "CarneSale": "30261",
+   "Jug_Sale": "JOAQUIN MURARA",
+   "CarneEntra": "26525",
+   "Jug_Entra": "JOAQUIN ROSSI",
+   "camiseta": "18",
+   "minutos": "86"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "32038",
+   "Jug_Sale": "LUCAS MARIA GARCIA",
+   "CarneEntra": "31896",
+   "Jug_Entra": "ALFONSO GUZMAN GALLO",
+   "camiseta": "9",
+   "minutos": "60"
+  },
+  {
+   "CarneSale": "28182",
+   "Jug_Sale": "ALFREDO AROCENA",
+   "CarneEntra": "29696",
+   "Jug_Entra": "FRANCISCO LOPEZ",
+   "camiseta": "23",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "49522",
+   "Jug_Sale": "MATEO PEREIRA",
+   "CarneEntra": "25060",
+   "Jug_Entra": "NICOLAS RUEDA",
+   "camiseta": "28",
+   "minutos": "77"
+  },
+  {
+   "CarneSale": "26591",
+   "Jug_Sale": "FELIPE DE SANTIAGO",
+   "CarneEntra": "26980",
+   "Jug_Entra": "SANTIAGO NIELS SHAW",
+   "camiseta": "6",
+   "minutos": "71"
+  },
+  {
+   "CarneSale": "29662",
+   "Jug_Sale": "SANTIAGO JUAN ALBANELL",
+   "CarneEntra": "27541",
+   "Jug_Entra": "GERMAN JOSE ALBANELL",
+   "camiseta": "22",
+   "minutos": "71"
+  },
+  {
+   "CarneSale": "26972",
+   "Jug_Sale": "JUAN MANUEL MUSETTI",
+   "CarneEntra": "33900",
+   "Jug_Entra": "SANTIAGO ARANCIBIA",
+   "camiseta": "29",
+   "minutos": "86"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "60709",
+   "Nombre": "LAUTARO DIAZ",
+   "minutos": "70",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "26972",
+   "Nombre": "JUAN MANUEL MUSETTI",
+   "minutos": "15",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}

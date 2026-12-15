@@ -1,0 +1,304 @@
+{
+ "id": "104257",
+ "categoria": "reserva-cc",
+ "serie": "RFCC",
+ "fecha": 1,
+ "fechaHora": "2026-12-13 19:35:00",
+ "cancha": "ESTADIO CHARRUA",
+ "local": "OLD CHRISTIANS AZUL",
+ "visitante": "E.L.F.",
+ "gl": 1,
+ "gv": 4,
+ "detalle": {
+  "nro_partido": "15",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "RESERVA MASCULINO",
+  "rueda": "4",
+  "Divisional": "COPA DE CAMP. RESE. FINAL",
+  "Cancha": "ESTADIO CHARRUA",
+  "Fecha_Inicio": "2026-12-13 21:30:00",
+  "Fecha_fin": "2026-12-13 21:30:00",
+  "Locatario": "OLD CHRISTIANS AZUL",
+  "goles_locatario": "1",
+  "puntos_locatario": "0",
+  "Visitante": "E.L.F.",
+  "goles_visitante": "4",
+  "puntos_visitante": "3",
+  "walk_over": "0",
+  "observaciones": null
+ },
+ "titularesL": [
+  {
+   "carne": "55226",
+   "Nombre": "ALFONSO DEL CASTILLO",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "54053",
+   "Nombre": "FRANCO BUYSAN",
+   "camiseta": "2",
+   "Capitan": ""
+  },
+  {
+   "carne": "35068",
+   "Nombre": "MATEO DI LORENZO",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "53219",
+   "Nombre": "JOAQUIN LARRAECHA",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "41003",
+   "Nombre": "FEDERICO BARRIOS",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "51886",
+   "Nombre": "LUCAS ALONSO",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "42263",
+   "Nombre": "JUAN MARTIN ROMANIELLO",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "52355",
+   "Nombre": "SANTIAGO PAZ RODRIGUEZ",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "37187",
+   "Nombre": "GUILLERMO DEAL",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "39601",
+   "Nombre": "NICOLAS OEHLER",
+   "camiseta": "9",
+   "Capitan": ""
+  },
+  {
+   "carne": "62462",
+   "Nombre": "JUAN GABRIEL ALVAREZ",
+   "camiseta": "7",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "41722",
+   "Nombre": "NICOLAS FREYER",
+   "camiseta": "12",
+   "Capitan": ""
+  },
+  {
+   "carne": "48958",
+   "Nombre": "MARCOS TUZMAN",
+   "camiseta": "25",
+   "Capitan": ""
+  },
+  {
+   "carne": "45411",
+   "Nombre": "MAXIMILIANO PARODI",
+   "camiseta": "23",
+   "Capitan": ""
+  },
+  {
+   "carne": "52276",
+   "Nombre": "SANTIAGO CARAVIA",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "56280",
+   "Nombre": "SEBASTIAN MACHIN",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "43672",
+   "Nombre": "ALEJO CORRADI",
+   "camiseta": "11",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "45408",
+   "Nombre": "IGNACIO CANEPA",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "40768",
+   "Nombre": "GERMAN PAZOS",
+   "camiseta": "22",
+   "Capitan": ""
+  },
+  {
+   "carne": "42784",
+   "Nombre": "JOSE NICOLAS ROSA",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "42786",
+   "Nombre": "MATEO CORRADI",
+   "camiseta": "10",
+   "Capitan": ""
+  },
+  {
+   "carne": "40561",
+   "Nombre": "AGUSTIN ETCHEGARAY",
+   "camiseta": "9",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "35068",
+   "Jug_Sale": "MATEO DI LORENZO",
+   "CarneEntra": "43762",
+   "Jug_Entra": "ALFONSO MARQUES",
+   "camiseta": "3",
+   "minutos": "55"
+  },
+  {
+   "CarneSale": "53219",
+   "Jug_Sale": "JOAQUIN LARRAECHA",
+   "CarneEntra": "39425",
+   "Jug_Entra": "SANTIAGO MARAFFI",
+   "camiseta": "17",
+   "minutos": "55"
+  },
+  {
+   "CarneSale": "42263",
+   "Jug_Sale": "JUAN MARTIN ROMANIELLO",
+   "CarneEntra": "52396",
+   "Jug_Entra": "TOMAS DI LORENZO",
+   "camiseta": "10",
+   "minutos": "68"
+  },
+  {
+   "CarneSale": "51886",
+   "Jug_Sale": "LUCAS ALONSO",
+   "CarneEntra": "32400",
+   "Jug_Entra": "MATIAS DANIEL RIOS",
+   "camiseta": "96",
+   "minutos": "71"
+  },
+  {
+   "CarneSale": "39601",
+   "Jug_Sale": "NICOLAS OEHLER",
+   "CarneEntra": "63476",
+   "Jug_Entra": "BAUTISTA MARIANO RODRIGUEZ ALEMPARTE",
+   "camiseta": "31",
+   "minutos": "71"
+  },
+  {
+   "CarneSale": "37187",
+   "Jug_Sale": "GUILLERMO DEAL",
+   "CarneEntra": "52688",
+   "Jug_Entra": "FRANCO RAUL CORREA",
+   "camiseta": "25",
+   "minutos": "75"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "56280",
+   "Jug_Sale": "SEBASTIAN MACHIN",
+   "CarneEntra": "56768",
+   "Jug_Entra": "MATIAS DUPUY",
+   "camiseta": "26",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "42786",
+   "Jug_Sale": "MATEO CORRADI",
+   "CarneEntra": "38540",
+   "Jug_Entra": "JOAQUIN SAEZ",
+   "camiseta": "4",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "45408",
+   "Jug_Sale": "IGNACIO CANEPA",
+   "CarneEntra": "48949",
+   "Jug_Entra": "IGNACIO JOSE PALLAS",
+   "camiseta": "8",
+   "minutos": "45"
+  },
+  {
+   "CarneSale": "42784",
+   "Jug_Sale": "JOSE NICOLAS ROSA",
+   "CarneEntra": "41113",
+   "Jug_Entra": "FACUNDO CANEPA",
+   "camiseta": "18",
+   "minutos": "62"
+  },
+  {
+   "CarneSale": "52276",
+   "Jug_Sale": "SANTIAGO CARAVIA",
+   "CarneEntra": "49458",
+   "Jug_Entra": "GUZMAN RODRIGUEZ",
+   "camiseta": "5",
+   "minutos": "62"
+  },
+  {
+   "CarneSale": "45411",
+   "Jug_Sale": "MAXIMILIANO PARODI",
+   "CarneEntra": "55273",
+   "Jug_Entra": "JUAN SARACCO",
+   "camiseta": "24",
+   "minutos": "80"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "41003",
+   "Nombre": "FEDERICO BARRIOS",
+   "minutos": "40",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "38540",
+   "Nombre": "JOAQUIN SAEZ",
+   "minutos": "62",
+   "EnContra": "1"
+  },
+  {
+   "carne": "40561",
+   "Nombre": "AGUSTIN ETCHEGARAY",
+   "minutos": "37",
+   "EnContra": "1"
+  },
+  {
+   "carne": "40561",
+   "Nombre": "AGUSTIN ETCHEGARAY",
+   "minutos": "85",
+   "EnContra": "1"
+  },
+  {
+   "carne": "41113",
+   "Nombre": "FACUNDO CANEPA",
+   "minutos": "90",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": []
+}
