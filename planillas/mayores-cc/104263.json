@@ -1,0 +1,267 @@
+{
+ "id": "104263",
+ "categoria": "mayores-cc",
+ "serie": "FCCM",
+ "fecha": 1,
+ "fechaHora": "2026-12-13 22:08:00",
+ "cancha": "ESTADIO CHARRUA",
+ "local": "CEIBOS CLUB",
+ "visitante": "TENIS EL PINAR",
+ "gl": 1,
+ "gv": 1,
+ "detalle": {
+  "nro_partido": "15",
+  "temporada": "RAFAEL \"CANARIO\" GARCÍA",
+  "deporte": "FÚTBOL",
+  "torneo": "COPA DE CAMPEONES",
+  "categoria": "MAYORES MASCULINO",
+  "rueda": "4",
+  "Divisional": "COPA DE CAMPEONES FINAL",
+  "Cancha": "ESTADIO CHARRUA",
+  "Fecha_Inicio": "2026-12-13 00:10:00",
+  "Fecha_fin": "2026-12-13 00:10:00",
+  "Locatario": "CEIBOS CLUB",
+  "goles_locatario": "1",
+  "puntos_locatario": "1",
+  "Visitante": "TENIS EL PINAR",
+  "goles_visitante": "1",
+  "puntos_visitante": "1",
+  "walk_over": "0",
+  "observaciones": "Partido se define desde el punto penal, ganando el equipo de Ceibos 6-5. "
+ },
+ "titularesL": [
+  {
+   "carne": "48416",
+   "Nombre": "NICOLAS HOBBINS",
+   "camiseta": "1",
+   "Capitan": ""
+  },
+  {
+   "carne": "57406",
+   "Nombre": "JUAN MARTIN SZELAGOWSKI",
+   "camiseta": "15",
+   "Capitan": ""
+  },
+  {
+   "carne": "56663",
+   "Nombre": "IGNACIO SERE",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "56580",
+   "Nombre": "RODRIGO FERNANDEZ",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "56664",
+   "Nombre": "SANTIAGO MIGUEL ROCCA",
+   "camiseta": "6",
+   "Capitan": ""
+  },
+  {
+   "carne": "57114",
+   "Nombre": "JOSE FRANCISCO IRURETA GOYENA",
+   "camiseta": "21",
+   "Capitan": ""
+  },
+  {
+   "carne": "67223",
+   "Nombre": "MARIANO DIAZ",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "60669",
+   "Nombre": "ISMAEL MAESO",
+   "camiseta": "20",
+   "Capitan": ""
+  },
+  {
+   "carne": "50651",
+   "Nombre": "JUAN PEDRO IRURETA-GOYENA",
+   "camiseta": "10",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "55123",
+   "Nombre": "RAFAEL MARIANO BERAMENDI",
+   "camiseta": "17",
+   "Capitan": ""
+  },
+  {
+   "carne": "67617",
+   "Nombre": "RODRIGO LOPEZ",
+   "camiseta": "18",
+   "Capitan": ""
+  }
+ ],
+ "titularesV": [
+  {
+   "carne": "46449",
+   "Nombre": "AGUSTIN LOMBARDO",
+   "camiseta": "99",
+   "Capitan": ""
+  },
+  {
+   "carne": "46828",
+   "Nombre": "CIPRIANO BAROFFIO",
+   "camiseta": "13",
+   "Capitan": ""
+  },
+  {
+   "carne": "36994",
+   "Nombre": "AGUSTIN BAROFFIO",
+   "camiseta": "2",
+   "Capitan": "(C)"
+  },
+  {
+   "carne": "40761",
+   "Nombre": "MAXIMILIANO SIENRA",
+   "camiseta": "4",
+   "Capitan": ""
+  },
+  {
+   "carne": "48796",
+   "Nombre": "MARTIN JAVIER DIAZ",
+   "camiseta": "14",
+   "Capitan": ""
+  },
+  {
+   "carne": "38349",
+   "Nombre": "JUAN PABLO ECHEVERRIARZA",
+   "camiseta": "5",
+   "Capitan": ""
+  },
+  {
+   "carne": "23904",
+   "Nombre": "GASTON ANDRES SUAREZ",
+   "camiseta": "8",
+   "Capitan": ""
+  },
+  {
+   "carne": "54830",
+   "Nombre": "GUILLERMO NIETO",
+   "camiseta": "18",
+   "Capitan": ""
+  },
+  {
+   "carne": "34528",
+   "Nombre": "JOAQUIN ANDRES AMOEDO",
+   "camiseta": "7",
+   "Capitan": ""
+  },
+  {
+   "carne": "51519",
+   "Nombre": "NICOLAS VOMERO",
+   "camiseta": "11",
+   "Capitan": ""
+  },
+  {
+   "carne": "45225",
+   "Nombre": "LAUTARO PEREZ",
+   "camiseta": "17",
+   "Capitan": ""
+  }
+ ],
+ "cambiosL": [
+  {
+   "CarneSale": "55123",
+   "Jug_Sale": "RAFAEL MARIANO BERAMENDI",
+   "CarneEntra": "58164",
+   "Jug_Entra": "SANTIAGO PONS",
+   "camiseta": "8",
+   "minutos": "50"
+  },
+  {
+   "CarneSale": "67617",
+   "Jug_Sale": "RODRIGO LOPEZ",
+   "CarneEntra": "60875",
+   "Jug_Entra": "ALFONSO FERBER",
+   "camiseta": "11",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "57114",
+   "Jug_Sale": "JOSE FRANCISCO IRURETA GOYENA",
+   "CarneEntra": "53507",
+   "Jug_Entra": "PATRICK HOBBINS",
+   "camiseta": "16",
+   "minutos": "11"
+  },
+  {
+   "CarneSale": "56664",
+   "Jug_Sale": "SANTIAGO MIGUEL ROCCA",
+   "CarneEntra": "43274",
+   "Jug_Entra": "RAFAEL MONESTIER",
+   "camiseta": "2",
+   "minutos": "80"
+  }
+ ],
+ "cambiosV": [
+  {
+   "CarneSale": "48796",
+   "Jug_Sale": "MARTIN JAVIER DIAZ",
+   "CarneEntra": "48870",
+   "Jug_Entra": "RENZO FORTI",
+   "camiseta": "30",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "45225",
+   "Jug_Sale": "LAUTARO PEREZ",
+   "CarneEntra": "26339",
+   "Jug_Entra": "JUAN MARTIN OYENARD",
+   "camiseta": "15",
+   "minutos": "65"
+  },
+  {
+   "CarneSale": "34528",
+   "Jug_Sale": "JOAQUIN ANDRES AMOEDO",
+   "CarneEntra": "39703",
+   "Jug_Entra": "GUILLERMO DANIEL TENCA",
+   "camiseta": "25",
+   "minutos": "73"
+  },
+  {
+   "CarneSale": "54830",
+   "Jug_Sale": "GUILLERMO NIETO",
+   "CarneEntra": "34818",
+   "Jug_Entra": "JUAN MANUEL FRANZOSI",
+   "camiseta": "10",
+   "minutos": "85"
+  },
+  {
+   "CarneSale": "38349",
+   "Jug_Sale": "JUAN PABLO ECHEVERRIARZA",
+   "CarneEntra": "39169",
+   "Jug_Entra": "GONZALO FEDERICO PRADA",
+   "camiseta": "80",
+   "minutos": "93"
+  }
+ ],
+ "golesL": [
+  {
+   "carne": "50651",
+   "Nombre": "JUAN PEDRO IRURETA-GOYENA",
+   "minutos": "83",
+   "EnContra": "0"
+  }
+ ],
+ "golesV": [
+  {
+   "carne": "51519",
+   "Nombre": "NICOLAS VOMERO",
+   "minutos": "45",
+   "EnContra": "1"
+  }
+ ],
+ "expulsadosL": [],
+ "expulsadosV": [
+  {
+   "Nombre": "MAXIMILIANO SIENRA",
+   "observaciones": ""
+  }
+ ]
+}
